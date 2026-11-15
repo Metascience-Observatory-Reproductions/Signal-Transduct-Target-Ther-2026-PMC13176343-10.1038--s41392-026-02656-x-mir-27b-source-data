@@ -1,0 +1,107 @@
+group,sheet,panel,row_label,column_header,first_cell,direction,n,seed,offset,mean,sd,abs_applied,decimals,mean_decimals,sd_decimals
+Figure 1!B26,Figure 1,Figure 1G,sham,Hif1α f/f,B26,row,5,3333,0,4.923,0.98,0,6,3,2
+Figure 1!G26,Figure 1,Figure 1G,sham,Hif1α cKO,G26,row,5,3333,5,4.612,0.8,0,6,3,1
+Figure 1!B27,Figure 1,Figure 1G,TAC,Hif1α f/f,B27,row,5,3333,10,0.6986,0.07,0,6,4,2
+Figure 1!G27,Figure 1,Figure 1G,TAC,Hif1α cKO,G27,row,5,3333,15,3.8047,1.19,0,6,4,2
+Figure 1!A31,Figure 1,Figure 1H,,Vhl f/f,A31,col,5,5555,0,6.2104,1.3204,0,6,4,4
+Figure 1!B31,Figure 1,Figure 1H,,Vhl cKO,B31,col,5,5555,5,1.28,0.44,0,6,2,2
+Figure 1!A53,Figure 1,Figure 1L,,sham,A53,col,5,42,0,1.0,0.0943675,0,6,0,7
+Figure 1!B53,Figure 1,Figure 1L,,TAC,B53,col,8,42,5,1.2858371,0.1673483,0,6,7,7
+Figure 1!B64,Figure 1,Figure 1M,miR-27b,sham,B64,row,5,789,0,1.0,0.080603,0,6,0,6
+Figure 1!J64,Figure 1,Figure 1M,miR-27b,TAC,J64,row,8,789,5,2.406899,0.621713,0,6,6,6
+Figure 1!B65,Figure 1,Figure 1M,miR-23b,sham,B65,row,5,789,13,1.0,0.445487,0,6,0,6
+Figure 1!J65,Figure 1,Figure 1M,miR-23b,TAC,J65,row,8,789,18,1.0147246,0.246621,0,6,7,6
+Figure 1!B66,Figure 1,Figure 1M,miR-24,sham,B66,row,5,789,26,1.0,0.2964212,0,6,0,7
+Figure 1!J66,Figure 1,Figure 1M,miR-24,TAC,J66,row,8,789,31,0.9404825,0.396571,0,6,7,6
+Figure 1!B70,Figure 1,Figure 1N,miR-27b,sham,B70,row,5,987,0,1.0,0.180126,0,6,0,6
+Figure 1!J70,Figure 1,Figure 1N,miR-27b,TAC,J70,row,8,987,5,2.553307,0.7641406,0,6,6,7
+Figure 1!B71,Figure 1,Figure 1N,miR-23b,sham,B71,row,5,987,13,1.0,0.3228112,0,6,0,7
+Figure 1!J71,Figure 1,Figure 1N,miR-23b,TAC,J71,row,8,987,18,1.1943546,1.2892472,1,6,7,7
+Figure 1!B72,Figure 1,Figure 1N,miR-24,sham,B72,row,5,987,26,1.0,0.3285264,0,6,0,7
+Figure 1!J72,Figure 1,Figure 1N,miR-24,TAC,J72,row,8,987,31,1.154577,1.2695571,1,6,6,7
+Figure 1!A76,Figure 1,Figure 1O,,empty,A76,col,5,909,0,1.0,0.1232459,0,6,0,7
+Figure 1!B76,Figure 1,Figure 1O,,HIF1αΔODD,B76,col,5,909,5,0.7083797,0.087487,0,6,7,6
+Figure 1!B84,Figure 1,Figure 1P,miR-27b,empty,B84,row,5,2025,0,1.0,0.1378473,0,6,0,7
+Figure 1!G84,Figure 1,Figure 1P,miR-27b,HIF1αΔODD,G84,row,5,606,5,2.276612,0.378475,0,6,6,6
+Figure 1!B85,Figure 1,Figure 1P,miR-23b,empty,B85,row,5,2025,10,1.0,0.206365,0,6,0,6
+Figure 1!G85,Figure 1,Figure 1P,miR-23b,HIF1αΔODD,G85,row,5,2025,15,1.035512,0.1433996,0,6,6,7
+Figure 1!B86,Figure 1,Figure 1P,miR-24,empty,B86,row,5,2025,20,1.0,0.0875582,0,6,0,7
+Figure 1!G86,Figure 1,Figure 1P,miR-24,HIF1αΔODD,G86,row,5,2025,25,0.810946,0.067983,0,6,6,6
+Figure 1!B90,Figure 1,Figure 1Q,miR-27b,empty,B90,row,5,333,0,1.0,0.193259,0,6,0,6
+Figure 1!G90,Figure 1,Figure 1Q,miR-27b,HIF1α ΔODD,G90,row,5,505,5,1.8428193,0.4194386,0,6,7,7
+Figure 1!B91,Figure 1,Figure 1Q,miR-23b,empty,B91,row,5,333,10,1.0,0.2575113,0,6,0,7
+Figure 1!G91,Figure 1,Figure 1Q,miR-23b,HIF1α ΔODD,G91,row,5,333,15,0.9988384,0.13016,0,6,7,5
+Figure 1!B92,Figure 1,Figure 1Q,miR-24,empty,B92,row,5,333,20,1.0,0.217777,0,6,0,6
+Figure 1!G92,Figure 1,Figure 1Q,miR-24,HIF1α ΔODD,G92,row,5,333,25,0.928017,0.240708,0,6,6,6
+Figure 1!B108,Figure 1,Figure 1V,IP:Ig ctrl,nsRNA,B108,row,3,111,0,1.0,0.045946,0,6,0,6
+Figure 1!E108,Figure 1,Figure 1V,IP:Ig ctrl,shVhl,E108,row,3,111,3,0.893458,0.033572,0,6,6,6
+Figure 1!B109,Figure 1,Figure 1V,IP:Hif1α,nsRNA,B109,row,3,111,6,1.0979572,0.108869,0,6,7,6
+Figure 1!E109,Figure 1,Figure 1V,IP:Hif1α,shVhl,E109,row,3,111,9,6.0280037,0.486552,0,6,7,6
+Figure 1!E110,Figure 1,Figure 1V,Input,shVhl,E110,row,3,111,15,24.159205,1.8665971,0,6,6,7
+Figure 2!B36,Figure 2,Figure 2J,mock,scrLNA,B36,row,6,7777,0,1.0,0.1403245,0,6,0,7
+Figure 2!I36,Figure 2,Figure 2J,mock,miR-27b-5p LNA,I36,row,5,7777,6,1.1,0.1399463,0,6,1,7
+Figure 2!B37,Figure 2,Figure 2J,T3,scrLNA,B37,row,7,7777,11,2.587051,0.1624723,0,6,6,7
+Figure 2!I37,Figure 2,Figure 2J,T3,miR-27b-5p LNA,I37,row,5,7777,18,2.7,0.3,0,6,1,1
+Figure 2!B46,Figure 2,Figure 2L,Hif1α,mock + scrLNA,B46,row,6,8888,0,1.0,0.1248454,0,6,0,7
+Figure 2!I46,Figure 2,Figure 2L,Hif1α,mock + miR-27b-5p LNA,I46,row,5,8888,6,0.949961,0.1664371,0,6,6,7
+Figure 2!P46,Figure 2,Figure 2L,Hif1α,T3 + scrLNA,P46,row,7,8888,11,1.785824,0.2355435,0,6,6,7
+Figure 2!W46,Figure 2,Figure 2L,Hif1α,T3 + miR-27b-5p LNA,W46,row,5,8888,18,1.837449,0.24466,0,6,6,5
+Figure 2!B47,Figure 2,Figure 2L,miR-27b,mock + scrLNA,B47,row,6,9999,0,1.0,0.0870343,0,6,0,7
+Figure 2!I47,Figure 2,Figure 2L,miR-27b,mock + miR-27b-5p LNA,I47,row,5,9999,6,0.5528924,0.0134054,0,6,7,7
+Figure 2!P47,Figure 2,Figure 2L,miR-27b,T3 + scrLNA,P47,row,7,9999,11,1.584444,0.078476,0,6,6,6
+Figure 2!W47,Figure 2,Figure 2L,miR-27b,T3 + miR-27b-5p LNA,W47,row,5,9999,18,1.003431,0.1046357,0,6,6,7
+Figure 2!B48,Figure 2,Figure 2L,Atp5a1,mock + scrLNA,B48,row,6,10101,0,1.0,0.0942348,0,6,0,7
+Figure 2!I48,Figure 2,Figure 2L,Atp5a1,mock + miR-27b-5p LNA,I48,row,5,10101,6,1.456645,0.1943676,0,6,6,7
+Figure 2!P48,Figure 2,Figure 2L,Atp5a1,T3 + scrLNA,P48,row,7,10101,11,0.2342607,0.1046358,0,6,7,7
+Figure 2!W48,Figure 2,Figure 2L,Atp5a1,T3 + miR-27b-5p LNA,W48,row,5,10101,18,2.176616,0.4935456,0,6,6,7
+Figure 2!A52,Figure 2,Figure 2N,,mock,A52,col,5,1212,0,1.0,0.0925367,0,6,0,7
+Figure 2!B52,Figure 2,Figure 2N,,miR-27b,B52,col,5,1212,5,0.458984,0.07092,0,6,6,5
+Figure 2!C52,Figure 2,Figure 2N,,nsRNA,C52,col,5,1212,10,1.0,0.06,0,6,0,2
+Figure 2!D52,Figure 2,Figure 2N,,shAtp5a1,D52,col,5,1212,15,0.2868504,0.015039,0,6,7,6
+Figure 2!B60,Figure 2,Figure 2O,empty,scrLNA,B60,row,5,1717,0,1.0,0.0581612,0,6,0,7
+Figure 2!G60,Figure 2,Figure 2O,empty,miR-27b-5p LNA,G60,row,5,1717,5,0.9008765,0.101223,0,6,7,6
+Figure 2!L60,Figure 2,Figure 2O,empty,ATP5A1,L60,row,5,1717,20,1.186904,0.0750686,0,6,6,7
+Figure 2!B61,Figure 2,Figure 2O,HIF1αΔODD,scrLNA,B61,row,5,1717,10,0.3880744,0.043327,0,6,7,6
+Figure 2!G61,Figure 2,Figure 2O,HIF1αΔODD,miR-27b-5p LNA,G61,row,5,1717,15,0.686705,0.0736137,0,6,6,7
+Figure 2!L61,Figure 2,Figure 2O,HIF1αΔODD,ATP5A1,L61,row,5,1717,25,1.2509308,0.144715,0,6,7,6
+Figure 4!B18,Figure 4,Figure 4K,Nppb,"sham, scrLNA",B18,row,5,123,0,1.0,0.0870825,0,6,0,7
+Figure 4!J18,Figure 4,Figure 4K,Nppb,"sham, miR-27b-5p LNA",J18,row,5,123,5,1.0375803,0.1096126,0,6,7,7
+Figure 5!B3,Figure 5,Fig. 5A,empty,scrLNA,B3,row,5,42,0,1.0089915,0.012409,0,6,7,6
+Figure 5!A17,Figure 5,Fig. 5D,,mock,A17,row,5,123,0,1.0,0.0209924,0,6,0,7
+Figure 5!F17,Figure 5,Fig. 5D,,miR-27b,F17,row,5,123,5,1.786189,0.1709094,0,6,6,7
+Figure S1!B24,Figure S1,Figure S1E,miR-27b,mock,B24,row,5,2026,0,1.0,0.104382,0,6,0,6
+Figure S1!G24,Figure S1,Figure S1E,miR-27b,T3,G24,row,5,2026,5,1.9569714,0.0798756,0,6,7,7
+Figure S1!B25,Figure S1,Figure S1E,mirR-23b,mock,B25,row,5,3333,0,1.0,0.0687593,0,6,0,7
+Figure S1!G25,Figure S1,Figure S1E,mirR-23b,T3,G25,row,5,3333,5,0.8674214,0.109876,0,6,7,6
+Figure S1!B26,Figure S1,Figure S1E,miR-24,mock,B26,row,5,4444,0,1.0,0.050775,0,6,0,6
+Figure S1!G26,Figure S1,Figure S1E,miR-24,T3,G26,row,5,4444,5,0.965589,0.1100861,0,6,6,7
+Figure S1!B30,Figure S1,Figure S1F,miR-27b,mock,B30,row,5,5555,0,1.0,0.0809257,0,6,0,7
+Figure S1!G30,Figure S1,Figure S1F,miR-27b,T3,G30,row,5,5555,5,1.924696,0.1874437,0,6,6,7
+Figure S1!B31,Figure S1,Figure S1F,mirR-23b,mock,B31,row,5,6666,0,1.0,0.1016,0,6,0,4
+Figure S1!G31,Figure S1,Figure S1F,mirR-23b,T3,G31,row,5,6666,5,1.0191775,0.2249255,0,6,7,7
+Figure S1!B32,Figure S1,Figure S1F,miR-24,mock,B32,row,5,7777,0,1.0,0.078856,0,6,0,6
+Figure S1!G32,Figure S1,Figure S1F,miR-24,T3,G32,row,5,7777,5,1.0880818,0.240036,0,6,7,6
+Figure S1!B36,Figure S1,Figure S1G,Hif1α,mock + nsRNA,B36,row,3,4242,0,1.0,0.0666523,0,6,0,7
+Figure S1!E36,Figure S1,Figure S1G,Hif1α,mock + shHif1α,E36,row,3,4242,3,0.44405,0.02714,0,6,5,5
+Figure S1!H36,Figure S1,Figure S1G,Hif1α,T3 + nsRNA,H36,row,3,4242,6,1.859113,0.3106135,0,6,6,7
+Figure S1!K36,Figure S1,Figure S1G,Hif1α,T3 + shHif1α,K36,row,3,4242,9,0.340764,0.0204417,0,6,6,7
+Figure S1!B37,Figure S1,Figure S1G,miR-27b,mock + nsRNA,B37,row,3,9090,0,1.0,0.1070584,0,6,0,7
+Figure S1!E37,Figure S1,Figure S1G,miR-27b,mock + shHif1α,E37,row,3,9090,3,0.558432,0.1410611,0,6,6,7
+Figure S1!H37,Figure S1,Figure S1G,miR-27b,T3 + nsRNA,H37,row,3,9090,6,2.121857,0.4887062,0,6,6,7
+Figure S1!K37,Figure S1,Figure S1G,miR-27b,T3 + shHif1α,K37,row,3,9090,9,0.744347,0.0632101,0,6,6,7
+Figure S1!B38,Figure S1,Figure S1G,Slc2a1,mock + nsRNA,B38,row,3,9213,0,1.0,0.185206,0,6,0,6
+Figure S1!E38,Figure S1,Figure S1G,Slc2a1,mock + shHif1α,E38,row,3,9213,3,1.12522,0.327154,0,6,5,6
+Figure S1!H38,Figure S1,Figure S1G,Slc2a1,T3 + nsRNA,H38,row,3,9213,6,2.783383,0.608643,0,6,6,6
+Figure S1!K38,Figure S1,Figure S1G,Slc2a1,T3 + shHif1α,K38,row,3,9213,9,0.9872417,0.035378,0,6,7,6
+Figure S1!B39,Figure S1,Figure S1G,Vegfa,mock + nsRNA,B39,row,3,12345,0,1.0,0.1686155,0,6,0,7
+Figure S1!E39,Figure S1,Figure S1G,Vegfa,mock + shHif1α,E39,row,3,12345,3,0.614479,0.0219307,0,6,6,7
+Figure S1!H39,Figure S1,Figure S1G,Vegfa,T3 + nsRNA,H39,row,3,12345,6,2.277638,0.5406947,0,6,6,7
+Figure S1!K39,Figure S1,Figure S1G,Vegfa,T3 + shHif1α,K39,row,3,12345,9,0.955976,0.0726702,0,6,6,7
+Figure S3!B27,Figure S3,Figure S3I,empty,scrLNA,B27,row,4,2026,0,1.0,0.0697831,0,6,0,7
+Figure S3!F27,Figure S3,Figure S3I,empty,miR-27b-5p LNA,F27,row,4,2026,4,1.043615,0.22839,0,6,6,5
+Figure S3!B28,Figure S3,Figure S3I,HIF1αΔODD,scrLNA,B28,row,4,2026,8,1.4573402,0.077829,0,6,7,6
+Figure S3!F28,Figure S3,Figure S3I,HIF1αΔODD,miR-27b-5p LNA,F28,row,4,2026,12,1.134979,0.1784804,0,6,6,7
+Figure S6!B8,Figure S6,Figure S6B,mock,scrLNA,B8,row,5,3,0,1.0,0.13861,0,4,0,5
+Figure S6!G8,Figure S6,Figure S6B,mock,miR-27b-5p LNA,G8,row,5,4,0,0.94102,0.114,0,4,5,3
+Figure S6!B9,Figure S6,Figure S6B,T3,scrLNA,B9,row,5,1,0,3.4834,0.6888,0,4,4,4
+Figure S6!G9,Figure S6,Figure S6B,T3,miR-27b-5p LNA,G9,row,5,2,0,1.1291,0.07795,0,4,4,5

@@ -1,0 +1,165 @@
+# Reproducing data in "Hypoxia-driven microRNA-27b underlies pathologic cardiac endoreplication in heart disease" with a random number generator
+
+**Summary**
+
+- 517 of the 1,997 numeric cells in the paper's supplementary workbook (Supplementary Data 2, labelled "Raw data", `41392_2026_2656_MOESM2_ESM.xlsx`) equal the output of NumPy's legacy `RandomState` normal generator. They form 106 blocks of 3–8 adjacent cells (a sham, TAC, knockout or treatment group in one panel) across sheets Figure 1, 2, 4, 5, S1, S3 and S6.
+- Recipe: one stream per seed (29 seeds, e.g. 789, 987, 3333); each block is a consecutive slice of `standard_normal`, standardised and rescaled to the block's mean and SD. 516 cells equal the generated value rounded to the block's precision (6 decimals; 4 in Figure S6); one (Figure 1 `K27`) agrees only at its own 4-decimal precision.
+- The paper presents these cells as per-animal or per-replicate measurements ("Data is normalized to sham-operated control mice (set as 1.0). n = 5 for sham and n = 8 for TAC; data shown is mean ± SD"). It does not say they were simulated or generated.
+- The mean and SD of each block were fitted to the published cells. In 9 blocks they are round numbers (for example mean 4.923 and SD 0.98 for five values with six decimals), which a measured sample would not give.
+- 1,480 numeric cells, including every cell of Figures 3 and 6, S5 and S8, are not reproduced (see "Not explained").
+
+## Paper
+
+Mirtschink P, Yuan T, Bischof C, Pham MD, Zhu C, Ware A, Mao Y, Wu M, Rogg E-M, Bottermann K, Gonzalez-Gonoggia S, Berthonneche C, Gercken B, Hagag E, Strassburger K, Sossalla S, Stehr SN, Abplanalp W, Zamboni N, Martelli F, Pedrazzini T, Stoffel M, Dimmeler S, Krishnan J. "Hypoxia-driven microRNA-27b underlies pathologic cardiac endoreplication in heart disease". *Signal Transduction and Targeted Therapy* 11, article 179 (2026). DOI: [10.1038/s41392-026-02656-x](https://doi.org/10.1038/s41392-026-02656-x). Europe PMC: [PMC13176343](https://europepmc.org/article/PMC/PMC13176343).
+
+## Table or Dataset
+
+Supplementary Data 2 is listed in the article as "Raw data". It has one sheet per main or supplementary figure, with the numbers of each panel in rows or columns under a label such as "Figure 1M". `source_data.csv` transcribes all 1,997 numeric cells (sheet, cell, panel, row label, column header, value) and was checked cell by cell against the workbook. Figure 1l–n reports "Relative mRNA expression of Aopep (l), mature miR-27b-3p, miR-23b-3p and miR-24-3p (m), and miR27b-5p, miR23b-5p and miR24-5p (m) from ventricular lysates of wild-type C57BL/6 J mice subjected to sham or TAC surgery", and the Results say "a ~2.5-fold induction of miR-27b-3p/5p was noted (Fig. 1l–n)". The Data availability statement says "The data supporting the findings of this study are available within the article and its Supplementary Information files. Source data underlying the main and supplementary figures are available from the corresponding author upon reasonable request." The text uses "randomly assigned" only for allocating mice to groups.
+
+## Finding
+
+```python
+import numpy as np
+
+rs = np.random.RandomState(789)
+z = rs.standard_normal(39)                 # one stream per seed; blocks are consecutive slices
+
+def block(offset, n, mean, sd):
+    s = z[offset:offset + n]
+    return mean + sd * (s - s.mean()) / s.std()   # sample mean = mean, SD (ddof=0) = sd
+
+mir27b_sham = block(0, 5, 1.0, 0.080603)          # Figure 1M, row miR-27b, B64:F64
+mir27b_TAC  = block(5, 8, 2.406899, 0.621713)     # J64:Q64
+# the next rows (miR-23b, miR-24) follow in order: draws 13-25 and 26-38
+```
+
+- **Layout.** `groups.csv` lists every block: sheet, panel, first cell, direction, size (3–8), seed, stream offset, mean, SD. `replay.py` generates each stream once per seed and slices it. Blocks of one seed follow each other without a gap in most cases: Figure 1M uses seed 789 for draws 0–38 (miR-27b, miR-23b, miR-24, each 5 sham then 8 TAC cells) and Figure 1N uses seed 987 for draws 0–38.
+- **Ranges.** The 517 published values run from 0.065 to 25.7; all are positive.
+- **Sign.** In two blocks (Figure 1N, miR-23b and miR-24, TAC) the published cells are the absolute values of the generated ones; 3 generated values are negative (for example `N71` generates −0.409401, published 0.409401).
+- **Derived values.** None; every reproduced cell is a direct generated value.
+- The paper does not say these cells were simulated or generated.
+
+Run `python replay.py`. It exits non-zero on any mismatch and prints, last:
+
+`517 of 517 cells reproduced (106 groups, 29 seeds; 516 at the block's full precision, 1 at a shorter stored precision).`
+
+## Published vs generated values
+
+Figure 1M, row miR-27b (seed 789, draws 0–12; `compare.csv` has all 517 cells with exact generated values):
+
+<table>
+<tr><th rowspan="2">cell</th><th rowspan="2">panel, row, column</th><th colspan="2">stream</th><th colspan="3">value</th></tr>
+<tr><th>seed</th><th>draw</th><th>published</th><th>generated</th><th>diff</th></tr>
+<tr><td>B64</td><td>Figure 1M, miR-27b, sham</td><td>789</td><td>0</td><td>0.893777</td><td>0.893777</td><td>2.24e-07</td></tr>
+<tr><td>C64</td><td>Figure 1M, miR-27b, sham</td><td>789</td><td>1</td><td>0.930299</td><td>0.930299</td><td>6.15e-08</td></tr>
+<tr><td>D64</td><td>Figure 1M, miR-27b, sham</td><td>789</td><td>2</td><td>1.049545</td><td>1.049545</td><td>1.90e-07</td></tr>
+<tr><td>E64</td><td>Figure 1M, miR-27b, sham</td><td>789</td><td>3</td><td>1.117513</td><td>1.117513</td><td>4.61e-09</td></tr>
+<tr><td>F64</td><td>Figure 1M, miR-27b, sham</td><td>789</td><td>4</td><td>1.008866</td><td>1.008866</td><td>-4.81e-07</td></tr>
+<tr><td>J64</td><td>Figure 1M, miR-27b, TAC</td><td>789</td><td>5</td><td>1.663036</td><td>1.663036</td><td>-1.97e-09</td></tr>
+<tr><td>K64</td><td>Figure 1M, miR-27b, TAC</td><td>789</td><td>6</td><td>2.426046</td><td>2.426046</td><td>2.11e-07</td></tr>
+<tr><td>L64</td><td>Figure 1M, miR-27b, TAC</td><td>789</td><td>7</td><td>1.94891</td><td>1.94891</td><td>4.36e-07</td></tr>
+<tr><td>M64</td><td>Figure 1M, miR-27b, TAC</td><td>789</td><td>8</td><td>1.70364</td><td>1.70364</td><td>-1.66e-07</td></tr>
+<tr><td>N64</td><td>Figure 1M, miR-27b, TAC</td><td>789</td><td>9</td><td>3.140588</td><td>3.140588</td><td>-1.77e-07</td></tr>
+<tr><td>O64</td><td>Figure 1M, miR-27b, TAC</td><td>789</td><td>10</td><td>2.959669</td><td>2.959669</td><td>-1.50e-07</td></tr>
+<tr><td>P64</td><td>Figure 1M, miR-27b, TAC</td><td>789</td><td>11</td><td>3.343296</td><td>3.343296</td><td>-1.02e-07</td></tr>
+<tr><td>Q64</td><td>Figure 1M, miR-27b, TAC</td><td>789</td><td>12</td><td>2.070007</td><td>2.070007</td><td>-5.12e-08</td></tr>
+</table>
+
+Figure 1G sham, Hif1α f/f (`B26:F26`, seed 3333, draws 0–4, block mean 4.923, SD 0.98) is also in `compare.csv`.
+
+Reproduced cells per sheet: Figure 1 206 of 370 numeric cells, Figure 2 142 of 298, Figure 3 0 of 154, Figure 4 10 of 200, Figure 5 15 of 150, Figure 6 0 of 231, Figure S1 108 of 158, Figure S3 16 of 98, Figure S5 0 of 100, Figure S6 20 of 116, Figure S8 0 of 122.
+
+## Supporting observations (`python checks.py`)
+
+1. **Controls.** 36 of 106 blocks have mean 1.0 (largest departure 3.3e-07 from rounding). This is expected from the captions and is not evidence by itself.
+2. **Round parameters.** 9 six-decimal blocks (n ≥ 5) have a mean and SD with at most 4 decimals, for example Figure 1G sham Hif1α f/f (4.923, 0.98), sham Hif1α cKO (4.612, 0.8), TAC Hif1α f/f (0.6986, 0.07), TAC Hif1α cKO (3.8047, 1.19), Figure 1H Vhl cKO (1.28, 0.44), Figure 2J T3 miR-27b-5p LNA (2.7, 0.3). No generator is involved in this observation.
+3. **Absolute values.** The two sign cases above. Their generated blocks have mean 1.1943546, SD 1.2892472 and mean 1.154577, SD 1.2695571 before the sign is dropped.
+4. **Stream layout.** 29 seeds; 6 of them (42, 123, 2026, 3333, 5555, 7777) are used in more than one sheet. Seeds 111, 333, 505, 606 and 2025 have draws that no block uses (for example seed 505 draws 0–4).
+5. **Precision.** 46 cells are stored with fewer decimals than their block (a trailing zero dropped); they still equal the generated value at the block's precision, except `K27`.
+6. **Decimals.** All 517 reproduced cells have 4–6 stored decimals. The unreproduced cells include 513 with seven or more decimals and many integers.
+7. **The paper's statistics.** Recomputed from the sheet, Figure 1M/N (n = 5 sham, n = 8 TAC, two-tailed unpaired t-test): miR-27b-3p TAC/sham ratio 2.41, p = 0.00073; miR-27b-5p 2.55, p = 0.0017; miR-23b and miR-24 p = 0.95, 0.8 (3p) and 0.62, 0.24 (5p). These agree with the caption's group sizes, its star levels and the "~2.5-fold" in the text.
+8. **Other windows.** Of 2,764 windows of 5–9 adjacent unreproduced cells tested against 233 seeds (offsets 0–79, either sign) after standardising, none matches within 1e-3.
+
+## Not explained
+
+- **Where the mean and SD come from.** Each block's mean and SD were chosen to fit its published cells (the roundest values that reproduce them, up to 7 decimals; `groups.csv` lists their decimals). Outside the blocks of check 2 they are not round, so only the standardised pattern is tested there. They may be the summary statistics of original measurements, but this was not checked.
+- **`K27` (Figure 1G, TAC, Hif1α cKO).** Published 2.9686, generated 2.9686051: equal at 4 decimals but not at the block's 6, while the other four cells of the row have six.
+- **Unreproduced cells (1,480).** All of Figures 3, 6, S5 and S8, and the remaining cells of the other sheets. Check 8 found no further stream window; other generators, transformations and groups longer than 9 cells were not searched here.
+- **Unused draws** in seeds 111 (12–14), 333 (5–9), 505 (0–4), 606 (0–4) and 2025 (5–9).
+- **How the values reached the workbook**, and why 29 different seeds (for example 42, 789, 2025, 3333, 12345) were used.
+
+## Open checks
+
+- Compare the values with the authors' original data (offered "upon reasonable request"); not requested.
+- Look for an earlier version (thesis, preprint) with the same panels; none was searched.
+- Check whether the published figures are drawn from these cells.
+- Screen the unreproduced cells with other generators.
+
+## Status
+
+- Found with `rngdetect` version 0.1.0 (PMC Open Access supplementary-spreadsheet screen, 2026-11-13).
+- Reviewer verdict: *pending*.
+- The authors and the journal have not been contacted.
+
+The repository documents a reproducible numerical match and does not establish how or why the values entered the paper.
+
+## Technical notes
+
+- The generator is `numpy_legacy:normal:even` (`np.random.RandomState(seed).standard_normal`, polar method; two normals per pair of uniforms). Offsets count normals, not 32-bit words. Because each block is standardised, its mean and SD are stored in `groups.csv` rather than fixed in code.
+- The generated kit below lists the four TAC rows of Figure 1M/N (seeds 789 and 987) with their fitted maps (`a + b * z`, for example `2.377428 + 0.723126 * z`); they are the same values as the standardised draws above, with the standardisation folded into `a` and `b`. The repo's own `replay.py` covers all 517 cells.
+
+## About this reproduction
+
+This repository documents one paper. A short script reproduces values that the paper presents as data or results exactly from a standard random-number generator with a well-known seed. The scripts are self-contained (NumPy, and MATLAB/GNU Octave or R where the authors probably used that language), so you do not need to trust any detection tool: run them and compare the output with the published values.
+
+The match was replayed independently and reviewed against the paper's text. The scripts and this write-up were prepared with AI assistance (Claude Sonnet 5.5); `replay.py` fails unless every cell it reports as reproduced equals the published value, and any published cell that does not reproduce is listed under "Not explained".
+
+**Reading it.** A reproduced column shows that the published numbers equal a generator's output. It does not show how they got there. There can be innocent explanations, such as a placeholder table left in by mistake, a disclosed simulation we missed, or undisclosed anonymisation. The sections above state what the paper says about the values and what is still unexplained.
+
+<!-- rngdetect-kit:start -->
+## Generator details
+
+Every block the `rngdetect` screen matched in this paper, with the call that regenerates it.
+`rngdetect_replay_kit/` replays each block in a fresh session and checks it cell by cell against the
+published values (`published_values.csv` gives each value's sheet and cell). The kit is
+written automatically from the screen's fits and covers only those blocks; the sections above
+cover the rest of the reproduction.
+
+| block | where | Python (NumPy) | MATLAB / R | stream positions | values reproduced |
+|---|---|---|---|---|---|
+| F1B1 | 41392_2026_2656_MOESM2_ESM.xlsx [Figure 1], row 'miR-27b' | `np.random.seed(789)`, then `np.random.normal(2.377428, 0.723126, 13)` | — | 5–12 | 8 of 8 |
+| F1B2 | 41392_2026_2656_MOESM2_ESM.xlsx [Figure 1], row 'miR-24' | `np.random.seed(789)`, then `np.random.normal(0.7025923, 0.4747214, 39)` | — | 31–38 | 8 of 8 |
+| F1B3 | 41392_2026_2656_MOESM2_ESM.xlsx [Figure 1], row 'miR-23b' | `np.random.seed(789)`, then `np.random.normal(0.9273942, 0.2768505, 26)` | — | 18–25 | 8 of 8 |
+| F2B1 | 41392_2026_2656_MOESM2_ESM.xlsx [Figure 1], row 'miR-27b' | `np.random.seed(987)`, then `np.random.normal(2.4695452, 0.9198605, 13)` | — | 5–12 | 8 of 8 |
+
+- **Stream positions** are 0-based draws after seeding. A block starting at position *k* takes
+  the values that follow the first *k* draws; the code draws through the block's last position
+  and keeps the block's slice (see `replay.py`).
+- **Consecutive blocks.** Blocks under one seed whose positions follow on from each other are
+  consistent with one run of the generator drawing them in order.
+- **Normal draws** count standard-normal values (NumPy's legacy polar method, generated in pairs).
+<!-- rngdetect-kit:end -->
+
+## Files
+
+| file | contents |
+|---|---|
+| `README.md` | this write-up |
+| `source_data.csv` | the workbook's 1,997 numeric cells, transcribed |
+| `groups.csv` | the 106 blocks: seed, stream offset, size, mean, SD, precision |
+| `replay.py` | regenerates the 517 cells with NumPy and compares them; writes `compare.csv` |
+| `compare.csv` | published, generated and difference for each reproduced cell |
+| `checks.py` | the supporting observations above |
+| `requirements.txt` | `numpy`, `scipy` |
+| `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, and the `compare.csv` they write |
+
+## Run
+
+```
+pip install -r requirements.txt
+python replay.py
+python checks.py
+cd rngdetect_replay_kit && python replay.py
+```
+
+**Funding stated** (Acknowledgements). "This work was supported by the Medical Research Council (MRC MCUP1102/4), SFB-TRR 267 (Non-coding RNA in the cardiovascular system) and the European Innovation Council (GA: 822455) to J.K., the LOEWE Center for Cell and Gene Therapy, the Messer Foundation, and the German Research Foundation (Exc2026) to S.D. and J.K., the European Research Council (Angiolnc) to S.D., and the Foundation for Pathobiochemistry and Molecular Diagnostics to P.M., and the DAAD GERLS Scholarship to E.H. F.M. is supported by the Italian Ministry of Health (“Ricerca Corrente”, RF-2019-12368521, The Italian Cardiology Network IRCCS RCR-2021-23671212)."

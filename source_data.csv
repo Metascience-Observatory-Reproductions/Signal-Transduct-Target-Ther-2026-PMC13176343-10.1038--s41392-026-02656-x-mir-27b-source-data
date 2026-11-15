@@ -1,0 +1,1998 @@
+sheet,cell,panel,row_label,column_header,value,group,index_in_group
+Figure 1,A3,Figure 1C,,Healthy,0.7125,,
+Figure 1,B3,Figure 1C,,AS,0.4123,,
+Figure 1,C3,Figure 1C,,HCM,1.8124,,
+Figure 1,A4,Figure 1C,,Healthy,0.7341,,
+Figure 1,B4,Figure 1C,,AS,1.0247,,
+Figure 1,C4,Figure 1C,,HCM,1.7543,,
+Figure 1,A5,Figure 1C,,Healthy,0.9218,,
+Figure 1,B5,Figure 1C,,AS,1.5562,,
+Figure 1,C5,Figure 1C,,HCM,1.6235,,
+Figure 1,A6,Figure 1C,,Healthy,1.1846,,
+Figure 1,B6,Figure 1C,,AS,1.8889,,
+Figure 1,C6,Figure 1C,,HCM,1.8467,,
+Figure 1,A7,Figure 1C,,Healthy,1.1153,,
+Figure 1,B7,Figure 1C,,AS,2.0125,,
+Figure 1,C7,Figure 1C,,HCM,1.5789,,
+Figure 1,B8,Figure 1C,,AS,2.3541,,
+Figure 1,C8,Figure 1C,,HCM,1.8421,,
+Figure 1,B9,Figure 1C,,AS,2.6238,,
+Figure 1,C9,Figure 1C,,HCM,1.9543,,
+Figure 1,B10,Figure 1C,,AS,3.1124,,
+Figure 1,C10,Figure 1C,,HCM,2.1125,,
+Figure 1,B11,Figure 1C,,AS,3.8457,,
+Figure 1,C11,Figure 1C,,HCM,2.4678,,
+Figure 1,B12,Figure 1C,,AS,4.1135,,
+Figure 1,C12,Figure 1C,,HCM,2.3561,,
+Figure 1,C13,Figure 1C,,HCM,2.3785,,
+Figure 1,A17,Figure 1D,,sham,0.64,,
+Figure 1,B17,Figure 1D,,TAC,1.38,,
+Figure 1,A18,Figure 1D,,sham,0.88,,
+Figure 1,B18,Figure 1D,,TAC,1.75,,
+Figure 1,A19,Figure 1D,,sham,1.02,,
+Figure 1,B19,Figure 1D,,TAC,2.03,,
+Figure 1,A20,Figure 1D,,sham,1.17,,
+Figure 1,B20,Figure 1D,,TAC,2.38,,
+Figure 1,A21,Figure 1D,,sham,1.3,,
+Figure 1,B21,Figure 1D,,TAC,2.72,,
+Figure 1,B22,Figure 1D,,TAC,2.74,,
+Figure 1,B26,Figure 1G,sham,Hif1α f/f,5.314627,Figure 1!B26,0
+Figure 1,C26,Figure 1G,sham,Hif1α f/f,5.816105,Figure 1!B26,1
+Figure 1,D26,Figure 1G,sham,Hif1α f/f,5.588802,Figure 1!B26,2
+Figure 1,E26,Figure 1G,sham,Hif1α f/f,3.080148,Figure 1!B26,3
+Figure 1,F26,Figure 1G,sham,Hif1α f/f,4.815318,Figure 1!B26,4
+Figure 1,G26,Figure 1G,sham,Hif1α cKO,5.125285,Figure 1!G26,0
+Figure 1,H26,Figure 1G,sham,Hif1α cKO,3.691571,Figure 1!G26,1
+Figure 1,I26,Figure 1G,sham,Hif1α cKO,4.739763,Figure 1!G26,2
+Figure 1,J26,Figure 1G,sham,Hif1α cKO,3.743227,Figure 1!G26,3
+Figure 1,K26,Figure 1G,sham,Hif1α cKO,5.760155,Figure 1!G26,4
+Figure 1,B27,Figure 1G,TAC,Hif1α f/f,0.604527,Figure 1!B27,0
+Figure 1,C27,Figure 1G,TAC,Hif1α f/f,0.705805,Figure 1!B27,1
+Figure 1,D27,Figure 1G,TAC,Hif1α f/f,0.648525,Figure 1!B27,2
+Figure 1,E27,Figure 1G,TAC,Hif1α f/f,0.810166,Figure 1!B27,3
+Figure 1,F27,Figure 1G,TAC,Hif1α f/f,0.723977,Figure 1!B27,4
+Figure 1,G27,Figure 1G,TAC,Hif1α cKO,4.287924,Figure 1!G27,0
+Figure 1,H27,Figure 1G,TAC,Hif1α cKO,5.938835,Figure 1!G27,1
+Figure 1,I27,Figure 1G,TAC,Hif1α cKO,2.855084,Figure 1!G27,2
+Figure 1,J27,Figure 1G,TAC,Hif1α cKO,2.973052,Figure 1!G27,3
+Figure 1,K27,Figure 1G,TAC,Hif1α cKO,2.9686,Figure 1!G27,4
+Figure 1,A31,Figure 1H,,Vhl f/f,7.114619,Figure 1!A31,0
+Figure 1,B31,Figure 1H,,Vhl cKO,1.11035,Figure 1!B31,0
+Figure 1,A32,Figure 1H,,Vhl f/f,7.655386,Figure 1!A31,1
+Figure 1,B32,Figure 1H,,Vhl cKO,1.284167,Figure 1!B31,1
+Figure 1,A33,Figure 1H,,Vhl f/f,3.86053,Figure 1!A31,2
+Figure 1,B33,Figure 1H,,Vhl cKO,1.450087,Figure 1!B31,2
+Figure 1,A34,Figure 1H,,Vhl f/f,6.591386,Figure 1!A31,3
+Figure 1,B34,Figure 1H,,Vhl cKO,0.603064,Figure 1!B31,3
+Figure 1,A35,Figure 1H,,Vhl f/f,5.830078,Figure 1!A31,4
+Figure 1,B35,Figure 1H,,Vhl cKO,1.952332,Figure 1!B31,4
+Figure 1,B39,Figure 1J,miR27b,"sham, Hif1α f/f",0.873,,
+Figure 1,C39,Figure 1J,miR27b,"sham, Hif1α f/f",1.061,,
+Figure 1,D39,Figure 1J,miR27b,"sham, Hif1α f/f",0.986,,
+Figure 1,E39,Figure 1J,miR27b,"sham, Hif1α f/f",1.152,,
+Figure 1,F39,Figure 1J,miR27b,"sham, Hif1α f/f",0.928,,
+Figure 1,G39,Figure 1J,miR27b,"sham, Hif1α f/f cKO",0.263,,
+Figure 1,H39,Figure 1J,miR27b,"sham, Hif1α f/f cKO",0.63,,
+Figure 1,I39,Figure 1J,miR27b,"sham, Hif1α f/f cKO",0.566,,
+Figure 1,J39,Figure 1J,miR27b,"sham, Hif1α f/f cKO",0.862,,
+Figure 1,K39,Figure 1J,miR27b,"sham, Hif1α f/f cKO",1.452,,
+Figure 1,L39,Figure 1J,miR27b,TAC Hif1α f/f,2.313,,
+Figure 1,M39,Figure 1J,miR27b,TAC Hif1α f/f,2.184,,
+Figure 1,N39,Figure 1J,miR27b,TAC Hif1α f/f,2.026,,
+Figure 1,O39,Figure 1J,miR27b,TAC Hif1α f/f,2.705,,
+Figure 1,P39,Figure 1J,miR27b,TAC Hif1α f/f,2.626,,
+Figure 1,Q39,Figure 1J,miR27b,TAC Hif1α f/f cKO,1.102,,
+Figure 1,R39,Figure 1J,miR27b,TAC Hif1α f/f cKO,0.913,,
+Figure 1,S39,Figure 1J,miR27b,TAC Hif1α f/f cKO,1.489,,
+Figure 1,T39,Figure 1J,miR27b,TAC Hif1α f/f cKO,2.145,,
+Figure 1,U39,Figure 1J,miR27b,TAC Hif1α f/f cKO,1.54,,
+Figure 1,B40,Figure 1J,Vegfa,"sham, Hif1α f/f",0.82,,
+Figure 1,C40,Figure 1J,Vegfa,"sham, Hif1α f/f",1.128,,
+Figure 1,D40,Figure 1J,Vegfa,"sham, Hif1α f/f",1.065,,
+Figure 1,E40,Figure 1J,Vegfa,"sham, Hif1α f/f",0.948,,
+Figure 1,F40,Figure 1J,Vegfa,"sham, Hif1α f/f",1.038,,
+Figure 1,G40,Figure 1J,Vegfa,"sham, Hif1α f/f cKO",0.549,,
+Figure 1,H40,Figure 1J,Vegfa,"sham, Hif1α f/f cKO",0.923,,
+Figure 1,I40,Figure 1J,Vegfa,"sham, Hif1α f/f cKO",0.743,,
+Figure 1,J40,Figure 1J,Vegfa,"sham, Hif1α f/f cKO",1.201,,
+Figure 1,K40,Figure 1J,Vegfa,"sham, Hif1α f/f cKO",1.037,,
+Figure 1,L40,Figure 1J,Vegfa,TAC Hif1α f/f,2.125,,
+Figure 1,M40,Figure 1J,Vegfa,TAC Hif1α f/f,3.045,,
+Figure 1,N40,Figure 1J,Vegfa,TAC Hif1α f/f,2.677,,
+Figure 1,O40,Figure 1J,Vegfa,TAC Hif1α f/f,3.894,,
+Figure 1,P40,Figure 1J,Vegfa,TAC Hif1α f/f,2.901,,
+Figure 1,Q40,Figure 1J,Vegfa,TAC Hif1α f/f cKO,0.752,,
+Figure 1,R40,Figure 1J,Vegfa,TAC Hif1α f/f cKO,1.588,,
+Figure 1,S40,Figure 1J,Vegfa,TAC Hif1α f/f cKO,1.965,,
+Figure 1,T40,Figure 1J,Vegfa,TAC Hif1α f/f cKO,1.471,,
+Figure 1,U40,Figure 1J,Vegfa,TAC Hif1α f/f cKO,2.364,,
+Figure 1,B41,Figure 1J,Ldha,"sham, Hif1α f/f",0.9173,,
+Figure 1,C41,Figure 1J,Ldha,"sham, Hif1α f/f",0.9035,,
+Figure 1,D41,Figure 1J,Ldha,"sham, Hif1α f/f",0.9329,,
+Figure 1,E41,Figure 1J,Ldha,"sham, Hif1α f/f",1.3211,,
+Figure 1,F41,Figure 1J,Ldha,"sham, Hif1α f/f",0.9252,,
+Figure 1,G41,Figure 1J,Ldha,"sham, Hif1α f/f cKO",0.5418,,
+Figure 1,H41,Figure 1J,Ldha,"sham, Hif1α f/f cKO",1.1492,,
+Figure 1,I41,Figure 1J,Ldha,"sham, Hif1α f/f cKO",0.9501,,
+Figure 1,J41,Figure 1J,Ldha,"sham, Hif1α f/f cKO",0.9669,,
+Figure 1,K41,Figure 1J,Ldha,"sham, Hif1α f/f cKO",1.0774,,
+Figure 1,L41,Figure 1J,Ldha,TAC Hif1α f/f,1.9757,,
+Figure 1,M41,Figure 1J,Ldha,TAC Hif1α f/f,2.8435,,
+Figure 1,N41,Figure 1J,Ldha,TAC Hif1α f/f,2.3711,,
+Figure 1,O41,Figure 1J,Ldha,TAC Hif1α f/f,1.8622,,
+Figure 1,P41,Figure 1J,Ldha,TAC Hif1α f/f,1.0712,,
+Figure 1,Q41,Figure 1J,Ldha,TAC Hif1α f/f cKO,0.8942,,
+Figure 1,R41,Figure 1J,Ldha,TAC Hif1α f/f cKO,1.0247,,
+Figure 1,S41,Figure 1J,Ldha,TAC Hif1α f/f cKO,1.1538,,
+Figure 1,T41,Figure 1J,Ldha,TAC Hif1α f/f cKO,1.2789,,
+Figure 1,U41,Figure 1J,Ldha,TAC Hif1α f/f cKO,1.427,,
+Figure 1,A45,Figure 1K,,Vhl f/f,0.950439,,
+Figure 1,B45,Figure 1K,,Vhl cKO,1.868223,,
+Figure 1,A46,Figure 1K,,Vhl f/f,1.001156,,
+Figure 1,B46,Figure 1K,,Vhl cKO,2.10186,,
+Figure 1,A47,Figure 1K,,Vhl f/f,1.05093,,
+Figure 1,B47,Figure 1K,,Vhl cKO,2.123828,,
+Figure 1,A48,Figure 1K,,Vhl f/f,0.914494,,
+Figure 1,B48,Figure 1K,,Vhl cKO,2.455782,,
+Figure 1,A49,Figure 1K,,Vhl f/f,1.201062,,
+Figure 1,B49,Figure 1K,,Vhl cKO,1.762042,,
+Figure 1,A53,Figure 1L,,sham,1.005618,Figure 1!A53,0
+Figure 1,B53,Figure 1L,,TAC,1.184331,Figure 1!B53,0
+Figure 1,A54,Figure 1L,,sham,0.911024,Figure 1!A53,1
+Figure 1,B54,Figure 1L,,TAC,1.621089,Figure 1!B53,1
+Figure 1,A55,Figure 1L,,sham,1.028109,Figure 1!A53,2
+Figure 1,B55,Figure 1L,,TAC,1.425566,Figure 1!B53,2
+Figure 1,A56,Figure 1L,,sham,1.158509,Figure 1!A53,3
+Figure 1,B56,Figure 1L,,TAC,1.127648,Figure 1!B53,3
+Figure 1,A57,Figure 1L,,sham,0.89674,Figure 1!A53,4
+Figure 1,B57,Figure 1L,,TAC,1.371404,Figure 1!B53,4
+Figure 1,B58,Figure 1L,,TAC,1.129107,Figure 1!B53,5
+Figure 1,B59,Figure 1L,,TAC,1.12855,Figure 1!B53,6
+Figure 1,B60,Figure 1L,,TAC,1.299003,Figure 1!B53,7
+Figure 1,B64,Figure 1M,miR-27b,sham,0.893777,Figure 1!B64,0
+Figure 1,C64,Figure 1M,miR-27b,sham,0.930299,Figure 1!B64,1
+Figure 1,D64,Figure 1M,miR-27b,sham,1.049545,Figure 1!B64,2
+Figure 1,E64,Figure 1M,miR-27b,sham,1.117513,Figure 1!B64,3
+Figure 1,F64,Figure 1M,miR-27b,sham,1.008866,Figure 1!B64,4
+Figure 1,J64,Figure 1M,miR-27b,TAC,1.663036,Figure 1!J64,0
+Figure 1,K64,Figure 1M,miR-27b,TAC,2.426046,Figure 1!J64,1
+Figure 1,L64,Figure 1M,miR-27b,TAC,1.94891,Figure 1!J64,2
+Figure 1,M64,Figure 1M,miR-27b,TAC,1.70364,Figure 1!J64,3
+Figure 1,N64,Figure 1M,miR-27b,TAC,3.140588,Figure 1!J64,4
+Figure 1,O64,Figure 1M,miR-27b,TAC,2.959669,Figure 1!J64,5
+Figure 1,P64,Figure 1M,miR-27b,TAC,3.343296,Figure 1!J64,6
+Figure 1,Q64,Figure 1M,miR-27b,TAC,2.070007,Figure 1!J64,7
+Figure 1,B65,Figure 1M,miR-23b,sham,1.278146,Figure 1!B65,0
+Figure 1,C65,Figure 1M,miR-23b,sham,0.921348,Figure 1!B65,1
+Figure 1,D65,Figure 1M,miR-23b,sham,0.340299,Figure 1!B65,2
+Figure 1,E65,Figure 1M,miR-23b,sham,1.658847,Figure 1!B65,3
+Figure 1,F65,Figure 1M,miR-23b,sham,0.80136,Figure 1!B65,4
+Figure 1,J65,Figure 1M,miR-23b,TAC,1.278084,Figure 1!J65,0
+Figure 1,K65,Figure 1M,miR-23b,TAC,0.453961,Figure 1!J65,1
+Figure 1,L65,Figure 1M,miR-23b,TAC,1.066147,Figure 1!J65,2
+Figure 1,M65,Figure 1M,miR-23b,TAC,1.04228,Figure 1!J65,3
+Figure 1,N65,Figure 1M,miR-23b,TAC,1.173053,Figure 1!J65,4
+Figure 1,O65,Figure 1M,miR-23b,TAC,0.92768,Figure 1!J65,5
+Figure 1,P65,Figure 1M,miR-23b,TAC,1.25546,Figure 1!J65,6
+Figure 1,Q65,Figure 1M,miR-23b,TAC,0.921132,Figure 1!J65,7
+Figure 1,B66,Figure 1M,miR-24,sham,0.675317,Figure 1!B66,0
+Figure 1,C66,Figure 1M,miR-24,sham,1.347245,Figure 1!B66,1
+Figure 1,D66,Figure 1M,miR-24,sham,0.787848,Figure 1!B66,2
+Figure 1,E66,Figure 1M,miR-24,sham,0.820615,Figure 1!B66,3
+Figure 1,F66,Figure 1M,miR-24,sham,1.368975,Figure 1!B66,4
+Figure 1,J66,Figure 1M,miR-24,TAC,1.029971,Figure 1!J66,0
+Figure 1,K66,Figure 1M,miR-24,TAC,1.0241,Figure 1!J66,1
+Figure 1,L66,Figure 1M,miR-24,TAC,0.347564,Figure 1!J66,2
+Figure 1,M66,Figure 1M,miR-24,TAC,0.996896,Figure 1!J66,3
+Figure 1,N66,Figure 1M,miR-24,TAC,0.897757,Figure 1!J66,4
+Figure 1,O66,Figure 1M,miR-24,TAC,1.686458,Figure 1!J66,5
+Figure 1,P66,Figure 1M,miR-24,TAC,0.401531,Figure 1!J66,6
+Figure 1,Q66,Figure 1M,miR-24,TAC,1.139584,Figure 1!J66,7
+Figure 1,B70,Figure 1N,miR-27b,sham,0.775136,Figure 1!B70,0
+Figure 1,C70,Figure 1N,miR-27b,sham,0.810351,Figure 1!B70,1
+Figure 1,D70,Figure 1N,miR-27b,sham,1.033195,Figure 1!B70,2
+Figure 1,E70,Figure 1N,miR-27b,sham,1.221424,Figure 1!B70,3
+Figure 1,F70,Figure 1N,miR-27b,sham,1.159893,Figure 1!B70,4
+Figure 1,J70,Figure 1N,miR-27b,TAC,3.281701,Figure 1!J70,0
+Figure 1,K70,Figure 1N,miR-27b,TAC,1.473035,Figure 1!J70,1
+Figure 1,L70,Figure 1N,miR-27b,TAC,1.690302,Figure 1!J70,2
+Figure 1,M70,Figure 1N,miR-27b,TAC,2.615139,Figure 1!J70,3
+Figure 1,N70,Figure 1N,miR-27b,TAC,2.560701,Figure 1!J70,4
+Figure 1,O70,Figure 1N,miR-27b,TAC,2.954138,Figure 1!J70,5
+Figure 1,P70,Figure 1N,miR-27b,TAC,1.98046,Figure 1!J70,6
+Figure 1,Q70,Figure 1N,miR-27b,TAC,3.870981,Figure 1!J70,7
+Figure 1,B71,Figure 1N,miR-23b,sham,0.887887,Figure 1!B71,0
+Figure 1,C71,Figure 1N,miR-23b,sham,1.450467,Figure 1!B71,1
+Figure 1,D71,Figure 1N,miR-23b,sham,1.309315,Figure 1!B71,2
+Figure 1,E71,Figure 1N,miR-23b,sham,0.668021,Figure 1!B71,3
+Figure 1,F71,Figure 1N,miR-23b,sham,0.68431,Figure 1!B71,4
+Figure 1,J71,Figure 1N,miR-23b,TAC,0.469971,Figure 1!J71,0
+Figure 1,K71,Figure 1N,miR-23b,TAC,1.699072,Figure 1!J71,1
+Figure 1,L71,Figure 1N,miR-23b,TAC,0.206847,Figure 1!J71,2
+Figure 1,M71,Figure 1N,miR-23b,TAC,1.45747,Figure 1!J71,3
+Figure 1,N71,Figure 1N,miR-23b,TAC,0.409401,Figure 1!J71,4
+Figure 1,O71,Figure 1N,miR-23b,TAC,0.073661,Figure 1!J71,5
+Figure 1,P71,Figure 1N,miR-23b,TAC,2.351691,Figure 1!J71,6
+Figure 1,Q71,Figure 1N,miR-23b,TAC,3.705526,Figure 1!J71,7
+Figure 1,B72,Figure 1N,miR-24,sham,0.62281,Figure 1!B72,0
+Figure 1,C72,Figure 1N,miR-24,sham,1.169503,Figure 1!B72,1
+Figure 1,D72,Figure 1N,miR-24,sham,0.640035,Figure 1!B72,2
+Figure 1,E72,Figure 1N,miR-24,sham,1.086398,Figure 1!B72,3
+Figure 1,F72,Figure 1N,miR-24,sham,1.481253,Figure 1!B72,4
+Figure 1,J72,Figure 1N,miR-24,TAC,1.221093,Figure 1!J72,0
+Figure 1,K72,Figure 1N,miR-24,TAC,1.497138,Figure 1!J72,1
+Figure 1,L72,Figure 1N,miR-24,TAC,1.388849,Figure 1!J72,2
+Figure 1,M72,Figure 1N,miR-24,TAC,0.563914,Figure 1!J72,3
+Figure 1,N72,Figure 1N,miR-24,TAC,2.366257,Figure 1!J72,4
+Figure 1,O72,Figure 1N,miR-24,TAC,2.213363,Figure 1!J72,5
+Figure 1,P72,Figure 1N,miR-24,TAC,2.651627,Figure 1!J72,6
+Figure 1,Q72,Figure 1N,miR-24,TAC,0.223439,Figure 1!J72,7
+Figure 1,A76,Figure 1O,,empty,0.951578,Figure 1!A76,0
+Figure 1,B76,Figure 1O,,HIF1αΔODD,0.607874,Figure 1!B76,0
+Figure 1,A77,Figure 1O,,empty,1.165578,Figure 1!A76,1
+Figure 1,B77,Figure 1O,,HIF1αΔODD,0.668619,Figure 1!B76,1
+Figure 1,A78,Figure 1O,,empty,0.983126,Figure 1!A76,2
+Figure 1,B78,Figure 1O,,HIF1αΔODD,0.859244,Figure 1!B76,2
+Figure 1,A79,Figure 1O,,empty,0.806901,Figure 1!A76,3
+Figure 1,B79,Figure 1O,,HIF1αΔODD,0.746505,Figure 1!B76,3
+Figure 1,A80,Figure 1O,,empty,1.092817,Figure 1!A76,4
+Figure 1,B80,Figure 1O,,HIF1αΔODD,0.659656,Figure 1!B76,4
+Figure 1,B84,Figure 1P,miR-27b,empty,1.042179,Figure 1!B84,0
+Figure 1,C84,Figure 1P,miR-27b,empty,1.200789,Figure 1!B84,1
+Figure 1,D84,Figure 1P,miR-27b,empty,0.783835,Figure 1!B84,2
+Figure 1,E84,Figure 1P,miR-27b,empty,0.932618,Figure 1!B84,3
+Figure 1,F84,Figure 1P,miR-27b,empty,1.040579,Figure 1!B84,4
+Figure 1,G84,Figure 1P,miR-27b,HIF1αΔODD,2.539395,Figure 1!G84,0
+Figure 1,H84,Figure 1P,miR-27b,HIF1αΔODD,2.087804,Figure 1!G84,1
+Figure 1,I84,Figure 1P,miR-27b,HIF1αΔODD,2.795865,Figure 1!G84,2
+Figure 1,J84,Figure 1P,miR-27b,HIF1αΔODD,1.691962,Figure 1!G84,3
+Figure 1,K84,Figure 1P,miR-27b,HIF1αΔODD,2.268035,Figure 1!G84,4
+Figure 1,B85,Figure 1P,miR-23b,empty,0.808375,Figure 1!B85,0
+Figure 1,C85,Figure 1P,miR-23b,empty,0.895258,Figure 1!B85,1
+Figure 1,D85,Figure 1P,miR-23b,empty,0.803368,Figure 1!B85,2
+Figure 1,E85,Figure 1P,miR-23b,empty,1.196233,Figure 1!B85,3
+Figure 1,F85,Figure 1P,miR-23b,empty,1.296766,Figure 1!B85,4
+Figure 1,G85,Figure 1P,miR-23b,HIF1αΔODD,0.792202,Figure 1!G85,0
+Figure 1,H85,Figure 1P,miR-23b,HIF1αΔODD,1.239101,Figure 1!G85,1
+Figure 1,I85,Figure 1P,miR-23b,HIF1αΔODD,1.078318,Figure 1!G85,2
+Figure 1,J85,Figure 1P,miR-23b,HIF1αΔODD,1.04685,Figure 1!G85,3
+Figure 1,K85,Figure 1P,miR-23b,HIF1αΔODD,1.021089,Figure 1!G85,4
+Figure 1,B86,Figure 1P,miR-24,empty,1.153185,Figure 1!B86,0
+Figure 1,C86,Figure 1P,miR-24,empty,0.926595,Figure 1!B86,1
+Figure 1,D86,Figure 1P,miR-24,empty,0.927494,Figure 1!B86,2
+Figure 1,E86,Figure 1P,miR-24,empty,1.042159,Figure 1!B86,3
+Figure 1,F86,Figure 1P,miR-24,empty,0.950566,Figure 1!B86,4
+Figure 1,G86,Figure 1P,miR-24,HIF1αΔODD,0.86174,Figure 1!G86,0
+Figure 1,H86,Figure 1P,miR-24,HIF1αΔODD,0.765605,Figure 1!G86,1
+Figure 1,I86,Figure 1P,miR-24,HIF1αΔODD,0.762737,Figure 1!G86,2
+Figure 1,J86,Figure 1P,miR-24,HIF1αΔODD,0.9196,Figure 1!G86,3
+Figure 1,K86,Figure 1P,miR-24,HIF1αΔODD,0.745047,Figure 1!G86,4
+Figure 1,B90,Figure 1Q,miR-27b,empty,1.341913,Figure 1!B90,0
+Figure 1,C90,Figure 1Q,miR-27b,empty,0.98294,Figure 1!B90,1
+Figure 1,D90,Figure 1Q,miR-27b,empty,0.776903,Figure 1!B90,2
+Figure 1,E90,Figure 1Q,miR-27b,empty,0.863682,Figure 1!B90,3
+Figure 1,F90,Figure 1Q,miR-27b,empty,1.034562,Figure 1!B90,4
+Figure 1,G90,Figure 1Q,miR-27b,HIF1α ΔODD,1.632854,Figure 1!G90,0
+Figure 1,H90,Figure 1Q,miR-27b,HIF1α ΔODD,1.979034,Figure 1!G90,1
+Figure 1,I90,Figure 1Q,miR-27b,HIF1α ΔODD,2.476169,Figure 1!G90,2
+Figure 1,J90,Figure 1Q,miR-27b,HIF1α ΔODD,1.923088,Figure 1!G90,3
+Figure 1,K90,Figure 1Q,miR-27b,HIF1α ΔODD,1.202953,Figure 1!G90,4
+Figure 1,B91,Figure 1Q,miR-23b,empty,0.790203,Figure 1!B91,0
+Figure 1,C91,Figure 1Q,miR-23b,empty,1.067245,Figure 1!B91,1
+Figure 1,D91,Figure 1Q,miR-23b,empty,0.763607,Figure 1!B91,2
+Figure 1,E91,Figure 1Q,miR-23b,empty,1.468168,Figure 1!B91,3
+Figure 1,F91,Figure 1Q,miR-23b,empty,0.910776,Figure 1!B91,4
+Figure 1,G91,Figure 1Q,miR-23b,HIF1α ΔODD,0.920016,Figure 1!G91,0
+Figure 1,H91,Figure 1Q,miR-23b,HIF1α ΔODD,0.877364,Figure 1!G91,1
+Figure 1,I91,Figure 1Q,miR-23b,HIF1α ΔODD,0.903539,Figure 1!G91,2
+Figure 1,J91,Figure 1Q,miR-23b,HIF1α ΔODD,1.220692,Figure 1!G91,3
+Figure 1,K91,Figure 1Q,miR-23b,HIF1α ΔODD,1.072582,Figure 1!G91,4
+Figure 1,B92,Figure 1Q,miR-24,empty,0.665313,Figure 1!B92,0
+Figure 1,C92,Figure 1Q,miR-24,empty,1.152235,Figure 1!B92,1
+Figure 1,D92,Figure 1Q,miR-24,empty,1.000857,Figure 1!B92,2
+Figure 1,E92,Figure 1Q,miR-24,empty,0.884092,Figure 1!B92,3
+Figure 1,F92,Figure 1Q,miR-24,empty,1.297503,Figure 1!B92,4
+Figure 1,G92,Figure 1Q,miR-24,HIF1α ΔODD,0.912221,Figure 1!G92,0
+Figure 1,H92,Figure 1Q,miR-24,HIF1α ΔODD,1.311391,Figure 1!G92,1
+Figure 1,I92,Figure 1Q,miR-24,HIF1α ΔODD,0.882842,Figure 1!G92,2
+Figure 1,J92,Figure 1Q,miR-24,HIF1α ΔODD,0.97713,Figure 1!G92,3
+Figure 1,K92,Figure 1Q,miR-24,HIF1α ΔODD,0.556501,Figure 1!G92,4
+Figure 1,A96,Figure 1S,,,0,,
+Figure 1,B96,Figure 1S,,miR-27b WT HRE,0.933871,,
+Figure 1,C96,Figure 1S,,miR-27b WT HRE,1.056002,,
+Figure 1,D96,Figure 1S,,miR-27b WT HRE,0.80291,,
+Figure 1,E96,Figure 1S,,miR-27b WT HRE,1.207216,,
+Figure 1,F96,Figure 1S,,miR-27b mut HRE,0.701326,,
+Figure 1,G96,Figure 1S,,miR-27b mut HRE,1.358168,,
+Figure 1,H96,Figure 1S,,miR-27b mut HRE,1.150688,,
+Figure 1,I96,Figure 1S,,miR-27b mut HRE,1.124278,,
+Figure 1,A97,Figure 1S,,,130,,
+Figure 1,B97,Figure 1S,,miR-27b WT HRE,1.378121,,
+Figure 1,C97,Figure 1S,,miR-27b WT HRE,1.510922,,
+Figure 1,D97,Figure 1S,,miR-27b WT HRE,1.394254,,
+Figure 1,E97,Figure 1S,,miR-27b WT HRE,1.524326,,
+Figure 1,F97,Figure 1S,,miR-27b mut HRE,1.039983,,
+Figure 1,G97,Figure 1S,,miR-27b mut HRE,0.699962,,
+Figure 1,H97,Figure 1S,,miR-27b mut HRE,1.29991,,
+Figure 1,I97,Figure 1S,,miR-27b mut HRE,1.100251,,
+Figure 1,A98,Figure 1S,,,260,,
+Figure 1,B98,Figure 1S,,miR-27b WT HRE,1.946154,,
+Figure 1,C98,Figure 1S,,miR-27b WT HRE,1.616803,,
+Figure 1,D98,Figure 1S,,miR-27b WT HRE,2.043514,,
+Figure 1,E98,Figure 1S,,miR-27b WT HRE,1.609165,,
+Figure 1,F98,Figure 1S,,miR-27b mut HRE,1.22025,,
+Figure 1,G98,Figure 1S,,miR-27b mut HRE,1.472277,,
+Figure 1,H98,Figure 1S,,miR-27b mut HRE,1.021565,,
+Figure 1,I98,Figure 1S,,miR-27b mut HRE,1.415459,,
+Figure 1,A102,Figure 1T,,,0,,
+Figure 1,B102,Figure 1T,,miR-23b,0.951397,,
+Figure 1,C102,Figure 1T,,miR-23b,1.036184,,
+Figure 1,D102,Figure 1T,,miR-23b,1.075044,,
+Figure 1,E102,Figure 1T,,miR-23b,0.937375,,
+Figure 1,F102,Figure 1T,,miR-24,1.039189,,
+Figure 1,G102,Figure 1T,,miR-24,0.907098,,
+Figure 1,H102,Figure 1T,,miR-24,0.883539,,
+Figure 1,I102,Figure 1T,,miR-24,1.170175,,
+Figure 1,A103,Figure 1T,,,130,,
+Figure 1,B103,Figure 1T,,miR-23b,0.885331,,
+Figure 1,C103,Figure 1T,,miR-23b,0.972282,,
+Figure 1,D103,Figure 1T,,miR-23b,0.897509,,
+Figure 1,E103,Figure 1T,,miR-23b,0.968648,,
+Figure 1,F103,Figure 1T,,miR-24,1.058184,,
+Figure 1,G103,Figure 1T,,miR-24,0.799453,,
+Figure 1,H103,Figure 1T,,miR-24,1.038859,,
+Figure 1,I103,Figure 1T,,miR-24,1.077978,,
+Figure 1,A104,Figure 1T,,,260,,
+Figure 1,B104,Figure 1T,,miR-23b,0.808785,,
+Figure 1,C104,Figure 1T,,miR-23b,0.748842,,
+Figure 1,D104,Figure 1T,,miR-23b,0.788426,,
+Figure 1,E104,Figure 1T,,miR-23b,0.734538,,
+Figure 1,F104,Figure 1T,,miR-24,0.829596,,
+Figure 1,G104,Figure 1T,,miR-24,0.869522,,
+Figure 1,H104,Figure 1T,,miR-24,1.003179,,
+Figure 1,I104,Figure 1T,,miR-24,0.972291,,
+Figure 1,B108,Figure 1V,IP:Ig ctrl,nsRNA,0.941067,Figure 1!B108,0
+Figure 1,C108,Figure 1V,IP:Ig ctrl,nsRNA,1.005766,Figure 1!B108,1
+Figure 1,D108,Figure 1V,IP:Ig ctrl,nsRNA,1.053167,Figure 1!B108,2
+Figure 1,E108,Figure 1V,IP:Ig ctrl,shVhl,0.926042,Figure 1!E108,0
+Figure 1,F108,Figure 1V,IP:Ig ctrl,shVhl,0.84726,Figure 1!E108,1
+Figure 1,G108,Figure 1V,IP:Ig ctrl,shVhl,0.907072,Figure 1!E108,2
+Figure 1,B109,Figure 1V,IP:Hif1α,nsRNA,1.225275,Figure 1!B109,0
+Figure 1,C109,Figure 1V,IP:Hif1α,nsRNA,1.109275,Figure 1!B109,1
+Figure 1,D109,Figure 1V,IP:Hif1α,nsRNA,0.959322,Figure 1!B109,2
+Figure 1,E109,Figure 1V,IP:Hif1α,shVhl,5.467419,Figure 1!E109,0
+Figure 1,F109,Figure 1V,IP:Hif1α,shVhl,6.65385,Figure 1!E109,1
+Figure 1,G109,Figure 1V,IP:Hif1α,shVhl,5.962742,Figure 1!E109,2
+Figure 1,B110,Figure 1V,Input,nsRNA,18.833065,,
+Figure 1,C110,Figure 1V,Input,nsRNA,24.311384,,
+Figure 1,D110,Figure 1V,Input,nsRNA,23.510276,,
+Figure 1,E110,Figure 1V,Input,shVhl,21.534185,Figure 1!E110,0
+Figure 1,F110,Figure 1V,Input,shVhl,25.713027,Figure 1!E110,1
+Figure 1,G110,Figure 1V,Input,shVhl,25.230403,Figure 1!E110,2
+Figure 2,B3,Figure 2B,Ctrl wt,wt Atp5a1 3’UTR,1.10266751,,
+Figure 2,C3,Figure 2B,Ctrl wt,wt Atp5a1 3’UTR,0.755323,,
+Figure 2,D3,Figure 2B,Ctrl wt,wt Atp5a1 3’UTR,0.98753397,,
+Figure 2,E3,Figure 2B,Ctrl wt,wt Atp5a1 3’UTR,1.066138,,
+Figure 2,F3,Figure 2B,Ctrl wt,wt Atp5a1 3’UTR,1.088338,,
+Figure 2,G3,Figure 2B,Ctrl wt,mut Atp5a1 3’UTR,0.827631,,
+Figure 2,H3,Figure 2B,Ctrl wt,mut Atp5a1 3’UTR,1.275375,,
+Figure 2,I3,Figure 2B,Ctrl wt,mut Atp5a1 3’UTR,0.947723,,
+Figure 2,J3,Figure 2B,Ctrl wt,mut Atp5a1 3’UTR,0.94927,,
+Figure 2,C4,Figure 2B,wt 5p mimic 6.25,wt Atp5a1 3’UTR,0.64308,,
+Figure 2,D4,Figure 2B,wt 5p mimic 6.25,wt Atp5a1 3’UTR,0.604062,,
+Figure 2,E4,Figure 2B,wt 5p mimic 6.25,wt Atp5a1 3’UTR,0.735105,,
+Figure 2,F4,Figure 2B,wt 5p mimic 6.25,wt Atp5a1 3’UTR,0.592236,,
+Figure 2,H4,Figure 2B,wt 5p mimic 6.25,mut Atp5a1 3’UTR,1.05912,,
+Figure 2,I4,Figure 2B,wt 5p mimic 6.25,mut Atp5a1 3’UTR,1.129602,,
+Figure 2,J4,Figure 2B,wt 5p mimic 6.25,mut Atp5a1 3’UTR,1.087748,,
+Figure 2,K4,Figure 2B,wt 5p mimic 6.25,mut Atp5a1 3’UTR,0.865064,,
+Figure 2,B5,Figure 2B,wt 5p mimic 12.5,wt Atp5a1 3’UTR,0.263872726,,
+Figure 2,C5,Figure 2B,wt 5p mimic 12.5,wt Atp5a1 3’UTR,0.334284,,
+Figure 2,D5,Figure 2B,wt 5p mimic 12.5,wt Atp5a1 3’UTR,0.23842,,
+Figure 2,E5,Figure 2B,wt 5p mimic 12.5,wt Atp5a1 3’UTR,0.241944,,
+Figure 2,F5,Figure 2B,wt 5p mimic 12.5,wt Atp5a1 3’UTR,0.352099,,
+Figure 2,G5,Figure 2B,wt 5p mimic 12.5,mut Atp5a1 3’UTR,0.834908,,
+Figure 2,H5,Figure 2B,wt 5p mimic 12.5,mut Atp5a1 3’UTR,0.792123,,
+Figure 2,I5,Figure 2B,wt 5p mimic 12.5,mut Atp5a1 3’UTR,0.942655,,
+Figure 2,J5,Figure 2B,wt 5p mimic 12.5,mut Atp5a1 3’UTR,1.036425,,
+Figure 2,B6,Figure 2B,wt 3p mimic 6.25,wt Atp5a1 3’UTR,1.04923243,,
+Figure 2,C6,Figure 2B,wt 3p mimic 6.25,wt Atp5a1 3’UTR,0.91394,,
+Figure 2,D6,Figure 2B,wt 3p mimic 6.25,wt Atp5a1 3’UTR,1.068908,,
+Figure 2,E6,Figure 2B,wt 3p mimic 6.25,wt Atp5a1 3’UTR,0.876442,,
+Figure 2,F6,Figure 2B,wt 3p mimic 6.25,wt Atp5a1 3’UTR,0.802293,,
+Figure 2,G6,Figure 2B,wt 3p mimic 6.25,mut Atp5a1 3’UTR,0.896982,,
+Figure 2,H6,Figure 2B,wt 3p mimic 6.25,mut Atp5a1 3’UTR,0.938669,,
+Figure 2,I6,Figure 2B,wt 3p mimic 6.25,mut Atp5a1 3’UTR,0.851448,,
+Figure 2,J6,Figure 2B,wt 3p mimic 6.25,mut Atp5a1 3’UTR,1.245062,,
+Figure 2,B7,Figure 2B,wt 3p mimic 12.5,wt Atp5a1 3’UTR,0.785994,,
+Figure 2,C7,Figure 2B,wt 3p mimic 12.5,wt Atp5a1 3’UTR,0.763837,,
+Figure 2,D7,Figure 2B,wt 3p mimic 12.5,wt Atp5a1 3’UTR,0.889115,,
+Figure 2,E7,Figure 2B,wt 3p mimic 12.5,wt Atp5a1 3’UTR,1.121439,,
+Figure 2,F7,Figure 2B,wt 3p mimic 12.5,wt Atp5a1 3’UTR,1.159517,,
+Figure 2,G7,Figure 2B,wt 3p mimic 12.5,mut Atp5a1 3’UTR,0.985331,,
+Figure 2,H7,Figure 2B,wt 3p mimic 12.5,mut Atp5a1 3’UTR,0.980778,,
+Figure 2,I7,Figure 2B,wt 3p mimic 12.5,mut Atp5a1 3’UTR,0.99342,,
+Figure 2,J7,Figure 2B,wt 3p mimic 12.5,mut Atp5a1 3’UTR,0.955813,,
+Figure 2,K7,Figure 2B,wt 3p mimic 12.5,mut Atp5a1 3’UTR,1.028963,,
+Figure 2,A11,Figure 2D,,mock,0.94575545,,
+Figure 2,B11,Figure 2D,,mir27b,7.8845559,,
+Figure 2,A12,Figure 2D,,mock,1.1310949,,
+Figure 2,B12,Figure 2D,,mir27b,8.467393,,
+Figure 2,A13,Figure 2D,,mock,0.923173,,
+Figure 2,B13,Figure 2D,,mir27b,9.1144905,,
+Figure 2,B16,Figure 2E,mirR-27b-3p,mock,0.70117764,,
+Figure 2,C16,Figure 2E,mirR-27b-3p,mock,1.29616093,,
+Figure 2,D16,Figure 2E,mirR-27b-3p,mock,1.00399215,,
+Figure 2,F16,Figure 2E,mirR-27b-3p,miR-27b,2.33620431,,
+Figure 2,G16,Figure 2E,mirR-27b-3p,miR-27b,3.23777314,,
+Figure 2,H16,Figure 2E,mirR-27b-3p,miR-27b,2.59270697,,
+Figure 2,B17,Figure 2E,mirR-27b-5p,mock,1.02221228,,
+Figure 2,C17,Figure 2E,mirR-27b-5p,mock,1.12341958,,
+Figure 2,D17,Figure 2E,mirR-27b-5p,mock,0.85436814,,
+Figure 2,F17,Figure 2E,mirR-27b-5p,miR-27b,4.7226759,,
+Figure 2,G17,Figure 2E,mirR-27b-5p,miR-27b,4.66174747,,
+Figure 2,H17,Figure 2E,mirR-27b-5p,miR-27b,3.7583338,,
+Figure 2,B21,Figure 2F,6.25 nM Mimics,Ctrl.,1.00905108,,
+Figure 2,C21,Figure 2F,6.25 nM Mimics,Ctrl.,0.97284675,,
+Figure 2,D21,Figure 2F,6.25 nM Mimics,Ctrl.,0.79406754,,
+Figure 2,E21,Figure 2F,6.25 nM Mimics,Ctrl.,1.2159605,,
+Figure 2,F21,Figure 2F,6.25 nM Mimics,Ctrl.,1.0093569,,
+Figure 2,H21,Figure 2F,6.25 nM Mimics,miR-27b-3p,0.97580053,,
+Figure 2,I21,Figure 2F,6.25 nM Mimics,miR-27b-3p,0.73441029,,
+Figure 2,J21,Figure 2F,6.25 nM Mimics,miR-27b-3p,0.81505542,,
+Figure 2,K21,Figure 2F,6.25 nM Mimics,miR-27b-3p,1.16850036,,
+Figure 2,L21,Figure 2F,6.25 nM Mimics,miR-27b-3p,0.85539233,,
+Figure 2,N21,Figure 2F,6.25 nM Mimics,miR-27b-5p,0.56070705,,
+Figure 2,O21,Figure 2F,6.25 nM Mimics,miR-27b-5p,0.64323153,,
+Figure 2,P21,Figure 2F,6.25 nM Mimics,miR-27b-5p,0.90423976,,
+Figure 2,Q21,Figure 2F,6.25 nM Mimics,miR-27b-5p,0.57024673,,
+Figure 2,R21,Figure 2F,6.25 nM Mimics,miR-27b-5p,0.49299953,,
+Figure 2,B22,Figure 2F,12.5 nM mimics,Ctrl.,1.14849877,,
+Figure 2,C22,Figure 2F,12.5 nM mimics,Ctrl.,0.90100082,,
+Figure 2,D22,Figure 2F,12.5 nM mimics,Ctrl.,0.79080975,,
+Figure 2,E22,Figure 2F,12.5 nM mimics,Ctrl.,1.13145002,,
+Figure 2,F22,Figure 2F,12.5 nM mimics,Ctrl.,1.07774023,,
+Figure 2,H22,Figure 2F,12.5 nM mimics,miR-27b-3p,0.87591826,,
+Figure 2,I22,Figure 2F,12.5 nM mimics,miR-27b-3p,1.12408174,,
+Figure 2,J22,Figure 2F,12.5 nM mimics,miR-27b-3p,0.81230167,,
+Figure 2,K22,Figure 2F,12.5 nM mimics,miR-27b-3p,0.63349387,,
+Figure 2,L22,Figure 2F,12.5 nM mimics,miR-27b-3p,1.04094718,,
+Figure 2,N22,Figure 2F,12.5 nM mimics,miR-27b-5p,0.22194693,,
+Figure 2,O22,Figure 2F,12.5 nM mimics,miR-27b-5p,0.34331028,,
+Figure 2,P22,Figure 2F,12.5 nM mimics,miR-27b-5p,0.39163591,,
+Figure 2,Q22,Figure 2F,12.5 nM mimics,miR-27b-5p,0.13608547,,
+Figure 2,R22,Figure 2F,12.5 nM mimics,miR-27b-5p,0.15204655,,
+Figure 2,B26,Figure 2G,empty,scrLNA,0.91458226,,
+Figure 2,C26,Figure 2G,empty,scrLNA,1.05145333,,
+Figure 2,D26,Figure 2G,empty,scrLNA,0.68567642,,
+Figure 2,E26,Figure 2G,empty,scrLNA,1.20262332,,
+Figure 2,F26,Figure 2G,empty,scrLNA,1.14566467,,
+Figure 2,G26,Figure 2G,empty,miR-27b-5p LNA,0.29041439,,
+Figure 2,H26,Figure 2G,empty,miR-27b-5p LNA,0.24761744,,
+Figure 2,I26,Figure 2G,empty,miR-27b-5p LNA,0.53262234,,
+Figure 2,J26,Figure 2G,empty,miR-27b-5p LNA,0.44788021,,
+Figure 2,K26,Figure 2G,empty,miR-27b-5p LNA,0.15616952,,
+Figure 2,B27,Figure 2G,Hif1α,scrLNA,1.58386482,,
+Figure 2,C27,Figure 2G,Hif1α,scrLNA,1.51128164,,
+Figure 2,D27,Figure 2G,Hif1α,scrLNA,2.58304172,,
+Figure 2,E27,Figure 2G,Hif1α,scrLNA,2.08664452,,
+Figure 2,F27,Figure 2G,Hif1α,scrLNA,2.07223101,,
+Figure 2,G27,Figure 2G,Hif1α,miR-27b-5p LNA,0.32112009,,
+Figure 2,H27,Figure 2G,Hif1α,miR-27b-5p LNA,0.41213384,,
+Figure 2,I27,Figure 2G,Hif1α,miR-27b-5p LNA,0.30485283,,
+Figure 2,J27,Figure 2G,Hif1α,miR-27b-5p LNA,0.43023217,,
+Figure 2,K27,Figure 2G,Hif1α,miR-27b-5p LNA,0.31216757,,
+Figure 2,B31,Figure 2H,empty,scrLNA,0.782,,
+Figure 2,C31,Figure 2H,empty,scrLNA,0.921,,
+Figure 2,D31,Figure 2H,empty,scrLNA,1.102,,
+Figure 2,E31,Figure 2H,empty,scrLNA,1.213,,
+Figure 2,F31,Figure 2H,empty,scrLNA,0.982,,
+Figure 2,G31,Figure 2H,empty,miR-27b-5p-LNA,0.215,,
+Figure 2,H31,Figure 2H,empty,miR-27b-5p-LNA,1.427,,
+Figure 2,I31,Figure 2H,empty,miR-27b-5p-LNA,0.448,,
+Figure 2,J31,Figure 2H,empty,miR-27b-5p-LNA,1.198,,
+Figure 2,K31,Figure 2H,empty,miR-27b-5p-LNA,0.961,,
+Figure 2,B32,Figure 2H,Hif1α,scrLNA,2.079,,
+Figure 2,C32,Figure 2H,Hif1α,scrLNA,2.153,,
+Figure 2,D32,Figure 2H,Hif1α,scrLNA,2.285,,
+Figure 2,E32,Figure 2H,Hif1α,scrLNA,2.02,,
+Figure 2,F32,Figure 2H,Hif1α,scrLNA,2.226,,
+Figure 2,G32,Figure 2H,Hif1α,miR-27b-5p-LNA,1.011,,
+Figure 2,H32,Figure 2H,Hif1α,miR-27b-5p-LNA,3.01,,
+Figure 2,I32,Figure 2H,Hif1α,miR-27b-5p-LNA,2.875,,
+Figure 2,J32,Figure 2H,Hif1α,miR-27b-5p-LNA,1.924,,
+Figure 2,K32,Figure 2H,Hif1α,miR-27b-5p-LNA,2.98,,
+Figure 2,B36,Figure 2J,mock,scrLNA,0.951473,Figure 2!B36,0
+Figure 2,C36,Figure 2J,mock,scrLNA,1.005839,Figure 2!B36,1
+Figure 2,D36,Figure 2J,mock,scrLNA,0.877732,Figure 2!B36,2
+Figure 2,E36,Figure 2J,mock,scrLNA,0.862404,Figure 2!B36,3
+Figure 2,F36,Figure 2J,mock,scrLNA,1.285638,Figure 2!B36,4
+Figure 2,G36,Figure 2J,mock,scrLNA,1.016914,Figure 2!B36,5
+Figure 2,I36,Figure 2J,mock,miR-27b-5p LNA,0.963417,Figure 2!I36,0
+Figure 2,J36,Figure 2J,mock,miR-27b-5p LNA,1.2779,Figure 2!I36,1
+Figure 2,K36,Figure 2J,mock,miR-27b-5p LNA,1.117943,Figure 2!I36,2
+Figure 2,L36,Figure 2J,mock,miR-27b-5p LNA,1.221274,Figure 2!I36,3
+Figure 2,M36,Figure 2J,mock,miR-27b-5p LNA,0.919466,Figure 2!I36,4
+Figure 2,B37,Figure 2J,T3,scrLNA,2.554009,Figure 2!B37,0
+Figure 2,C37,Figure 2J,T3,scrLNA,2.844654,Figure 2!B37,1
+Figure 2,D37,Figure 2J,T3,scrLNA,2.602914,Figure 2!B37,2
+Figure 2,E37,Figure 2J,T3,scrLNA,2.437143,Figure 2!B37,3
+Figure 2,F37,Figure 2J,T3,scrLNA,2.309396,Figure 2!B37,4
+Figure 2,G37,Figure 2J,T3,scrLNA,2.679399,Figure 2!B37,5
+Figure 2,H37,Figure 2J,T3,miR-27b-5p LNA,2.681841,Figure 2!B37,6
+Figure 2,I37,Figure 2J,T3,miR-27b-5p LNA,2.626633,Figure 2!I37,0
+Figure 2,J37,Figure 2J,T3,miR-27b-5p LNA,2.148826,Figure 2!I37,1
+Figure 2,K37,Figure 2J,T3,miR-27b-5p LNA,2.968547,Figure 2!I37,2
+Figure 2,L37,Figure 2J,T3,miR-27b-5p LNA,2.929675,Figure 2!I37,3
+Figure 2,M37,Figure 2J,T3,miR-27b-5p LNA,2.826319,Figure 2!I37,4
+Figure 2,B41,Figure 2K,mock,scrLNA,1.39590313,,
+Figure 2,C41,Figure 2K,mock,scrLNA,0.90827358,,
+Figure 2,D41,Figure 2K,mock,scrLNA,0.96006156,,
+Figure 2,E41,Figure 2K,mock,scrLNA,0.87936387,,
+Figure 2,F41,Figure 2K,mock,scrLNA,1.01480239,,
+Figure 2,G41,Figure 2K,mock,scrLNA,0.84159546,,
+Figure 2,I41,Figure 2K,mock,miR-27b-5p LNA,0.381882,,
+Figure 2,J41,Figure 2K,mock,miR-27b-5p LNA,0.3538473,,
+Figure 2,K41,Figure 2K,mock,miR-27b-5p LNA,0.40086791,,
+Figure 2,L41,Figure 2K,mock,miR-27b-5p LNA,0.3514031,,
+Figure 2,M41,Figure 2K,mock,miR-27b-5p LNA,0.34776842,,
+Figure 2,B42,Figure 2K,T3,scrLNA,2.2364319,,
+Figure 2,C42,Figure 2K,T3,scrLNA,1.84190522,,
+Figure 2,D42,Figure 2K,T3,scrLNA,1.93347864,,
+Figure 2,E42,Figure 2K,T3,scrLNA,1.98783612,,
+Figure 2,F42,Figure 2K,T3,scrLNA,1.89368823,,
+Figure 2,G42,Figure 2K,T3,scrLNA,2.05793701,,
+Figure 2,H42,Figure 2K,T3,miR-27b-5p LNA,3.48509704,,
+Figure 2,I42,Figure 2K,T3,miR-27b-5p LNA,0.59835246,,
+Figure 2,J42,Figure 2K,T3,miR-27b-5p LNA,0.62902917,,
+Figure 2,K42,Figure 2K,T3,miR-27b-5p LNA,0.62036914,,
+Figure 2,L42,Figure 2K,T3,miR-27b-5p LNA,0.631213,,
+Figure 2,M42,Figure 2K,T3,miR-27b-5p LNA,0.61182833,,
+Figure 2,B46,Figure 2L,Hif1α,mock + scrLNA,0.929734,Figure 2!B46,0
+Figure 2,C46,Figure 2L,Hif1α,mock + scrLNA,0.97042,Figure 2!B46,1
+Figure 2,D46,Figure 2L,Hif1α,mock + scrLNA,0.996607,Figure 2!B46,2
+Figure 2,E46,Figure 2L,Hif1α,mock + scrLNA,1.256167,Figure 2!B46,3
+Figure 2,F46,Figure 2L,Hif1α,mock + scrLNA,0.995577,Figure 2!B46,4
+Figure 2,G46,Figure 2L,Hif1α,mock + scrLNA,0.851496,Figure 2!B46,5
+Figure 2,I46,Figure 2L,Hif1α,mock + miR-27b-5p LNA,0.704917,Figure 2!I46,0
+Figure 2,J46,Figure 2L,Hif1α,mock + miR-27b-5p LNA,0.866471,Figure 2!I46,1
+Figure 2,K46,Figure 2L,Hif1α,mock + miR-27b-5p LNA,1.112633,Figure 2!I46,2
+Figure 2,L46,Figure 2L,Hif1α,mock + miR-27b-5p LNA,0.907847,Figure 2!I46,3
+Figure 2,M46,Figure 2L,Hif1α,mock + miR-27b-5p LNA,1.157937,Figure 2!I46,4
+Figure 2,P46,Figure 2L,Hif1α,T3 + scrLNA,1.964581,Figure 2!P46,0
+Figure 2,Q46,Figure 2L,Hif1α,T3 + scrLNA,1.358414,Figure 2!P46,1
+Figure 2,R46,Figure 2L,Hif1α,T3 + scrLNA,1.839676,Figure 2!P46,2
+Figure 2,S46,Figure 2L,Hif1α,T3 + scrLNA,2.034088,Figure 2!P46,3
+Figure 2,T46,Figure 2L,Hif1α,T3 + scrLNA,1.965718,Figure 2!P46,4
+Figure 2,U46,Figure 2L,Hif1α,T3 + scrLNA,1.511654,Figure 2!P46,5
+Figure 2,V46,Figure 2L,Hif1α,T3 + scrLNA,1.826637,Figure 2!P46,6
+Figure 2,W46,Figure 2L,Hif1α,T3 + miR-27b-5p LNA,1.529531,Figure 2!W46,0
+Figure 2,X46,Figure 2L,Hif1α,T3 + miR-27b-5p LNA,2.038627,Figure 2!W46,1
+Figure 2,Y46,Figure 2L,Hif1α,T3 + miR-27b-5p LNA,2.181073,Figure 2!W46,2
+Figure 2,Z46,Figure 2L,Hif1α,T3 + miR-27b-5p LNA,1.624477,Figure 2!W46,3
+Figure 2,AA46,Figure 2L,Hif1α,T3 + miR-27b-5p LNA,1.813537,Figure 2!W46,4
+Figure 2,B47,Figure 2L,miR-27b,mock + scrLNA,0.927072,Figure 2!B47,0
+Figure 2,C47,Figure 2L,miR-27b,mock + scrLNA,1.171723,Figure 2!B47,1
+Figure 2,D47,Figure 2L,miR-27b,mock + scrLNA,1.051485,Figure 2!B47,2
+Figure 2,E47,Figure 2L,miR-27b,mock + scrLNA,0.932959,Figure 2!B47,3
+Figure 2,F47,Figure 2L,miR-27b,mock + scrLNA,0.962454,Figure 2!B47,4
+Figure 2,G47,Figure 2L,miR-27b,mock + scrLNA,0.954307,Figure 2!B47,5
+Figure 2,I47,Figure 2L,miR-27b,mock + miR-27b-5p LNA,0.566186,Figure 2!I47,0
+Figure 2,J47,Figure 2L,miR-27b,mock + miR-27b-5p LNA,0.533602,Figure 2!I47,1
+Figure 2,K47,Figure 2L,miR-27b,mock + miR-27b-5p LNA,0.569832,Figure 2!I47,2
+Figure 2,L47,Figure 2L,miR-27b,mock + miR-27b-5p LNA,0.546223,Figure 2!I47,3
+Figure 2,M47,Figure 2L,miR-27b,mock + miR-27b-5p LNA,0.54862,Figure 2!I47,4
+Figure 2,P47,Figure 2L,miR-27b,T3 + scrLNA,1.672696,Figure 2!P47,0
+Figure 2,Q47,Figure 2L,miR-27b,T3 + scrLNA,1.598263,Figure 2!P47,1
+Figure 2,R47,Figure 2L,miR-27b,T3 + scrLNA,1.510707,Figure 2!P47,2
+Figure 2,S47,Figure 2L,miR-27b,T3 + scrLNA,1.555406,Figure 2!P47,3
+Figure 2,T47,Figure 2L,miR-27b,T3 + scrLNA,1.529055,Figure 2!P47,4
+Figure 2,U47,Figure 2L,miR-27b,T3 + scrLNA,1.72251,Figure 2!P47,5
+Figure 2,V47,Figure 2L,miR-27b,T3 + scrLNA,1.502471,Figure 2!P47,6
+Figure 2,W47,Figure 2L,miR-27b,T3 + miR-27b-5p LNA,0.947152,Figure 2!W47,0
+Figure 2,X47,Figure 2L,miR-27b,T3 + miR-27b-5p LNA,0.913788,Figure 2!W47,1
+Figure 2,Y47,Figure 2L,miR-27b,T3 + miR-27b-5p LNA,0.955235,Figure 2!W47,2
+Figure 2,Z47,Figure 2L,miR-27b,T3 + miR-27b-5p LNA,0.994717,Figure 2!W47,3
+Figure 2,AA47,Figure 2L,miR-27b,T3 + miR-27b-5p LNA,1.206264,Figure 2!W47,4
+Figure 2,B48,Figure 2L,Atp5a1,mock + scrLNA,0.879685,Figure 2!B48,0
+Figure 2,C48,Figure 2L,Atp5a1,mock + scrLNA,0.905688,Figure 2!B48,1
+Figure 2,D48,Figure 2L,Atp5a1,mock + scrLNA,1.091879,Figure 2!B48,2
+Figure 2,E48,Figure 2L,Atp5a1,mock + scrLNA,1.09921,Figure 2!B48,3
+Figure 2,F48,Figure 2L,Atp5a1,mock + scrLNA,0.936437,Figure 2!B48,4
+Figure 2,G48,Figure 2L,Atp5a1,mock + scrLNA,1.087099,Figure 2!B48,5
+Figure 2,I48,Figure 2L,Atp5a1,mock + miR-27b-5p LNA,1.357256,Figure 2!I48,0
+Figure 2,J48,Figure 2L,Atp5a1,mock + miR-27b-5p LNA,1.191809,Figure 2!I48,1
+Figure 2,K48,Figure 2L,Atp5a1,mock + miR-27b-5p LNA,1.773558,Figure 2!I48,2
+Figure 2,L48,Figure 2L,Atp5a1,mock + miR-27b-5p LNA,1.419783,Figure 2!I48,3
+Figure 2,M48,Figure 2L,Atp5a1,mock + miR-27b-5p LNA,1.540818,Figure 2!I48,4
+Figure 2,P48,Figure 2L,Atp5a1,T3 + scrLNA,0.168761,Figure 2!P48,0
+Figure 2,Q48,Figure 2L,Atp5a1,T3 + scrLNA,0.065229,Figure 2!P48,1
+Figure 2,R48,Figure 2L,Atp5a1,T3 + scrLNA,0.409328,Figure 2!P48,2
+Figure 2,S48,Figure 2L,Atp5a1,T3 + scrLNA,0.306643,Figure 2!P48,3
+Figure 2,T48,Figure 2L,Atp5a1,T3 + scrLNA,0.166342,Figure 2!P48,4
+Figure 2,U48,Figure 2L,Atp5a1,T3 + scrLNA,0.232052,Figure 2!P48,5
+Figure 2,V48,Figure 2L,Atp5a1,T3 + scrLNA,0.291471,Figure 2!P48,6
+Figure 2,W48,Figure 2L,Atp5a1,T3 + miR-27b-5p LNA,3.137704,Figure 2!W48,0
+Figure 2,X48,Figure 2L,Atp5a1,T3 + miR-27b-5p LNA,1.854253,Figure 2!W48,1
+Figure 2,Y48,Figure 2L,Atp5a1,T3 + miR-27b-5p LNA,2.081734,Figure 2!W48,2
+Figure 2,Z48,Figure 2L,Atp5a1,T3 + miR-27b-5p LNA,1.775381,Figure 2!W48,3
+Figure 2,AA48,Figure 2L,Atp5a1,T3 + miR-27b-5p LNA,2.034009,Figure 2!W48,4
+Figure 2,A52,Figure 2N,,mock,1.073718,Figure 2!A52,0
+Figure 2,B52,Figure 2N,,miR-27b,0.376638,Figure 2!B52,0
+Figure 2,C52,Figure 2N,,nsRNA,0.998005,Figure 2!C52,0
+Figure 2,D52,Figure 2N,,shAtp5a1,0.287337,Figure 2!D52,0
+Figure 2,A53,Figure 2N,,mock,0.871437,Figure 2!A52,1
+Figure 2,B53,Figure 2N,,miR-27b,0.39087,Figure 2!B52,1
+Figure 2,C53,Figure 2N,,nsRNA,1.029836,Figure 2!C52,1
+Figure 2,D53,Figure 2N,,shAtp5a1,0.280675,Figure 2!D52,1
+Figure 2,A54,Figure 2N,,mock,1.03274,Figure 2!A52,2
+Figure 2,B54,Figure 2N,,miR-27b,0.571114,Figure 2!B52,2
+Figure 2,C54,Figure 2N,,nsRNA,0.984762,Figure 2!C52,2
+Figure 2,D54,Figure 2N,,shAtp5a1,0.30244,Figure 2!D52,2
+Figure 2,A55,Figure 2N,,mock,0.912218,Figure 2!A52,3
+Figure 2,B55,Figure 2N,,miR-27b,0.463654,Figure 2!B52,3
+Figure 2,C55,Figure 2N,,nsRNA,1.085334,Figure 2!C52,3
+Figure 2,D55,Figure 2N,,shAtp5a1,0.261895,Figure 2!D52,3
+Figure 2,A56,Figure 2N,,mock,1.109886,Figure 2!A52,4
+Figure 2,B56,Figure 2N,,miR-27b,0.492644,Figure 2!B52,4
+Figure 2,C56,Figure 2N,,nsRNA,0.902063,Figure 2!C52,4
+Figure 2,D56,Figure 2N,,shAtp5a1,0.301906,Figure 2!D52,4
+Figure 2,B60,Figure 2O,empty,scrLNA,0.913511,Figure 2!B60,0
+Figure 2,C60,Figure 2O,empty,scrLNA,0.97811,Figure 2!B60,1
+Figure 2,D60,Figure 2O,empty,scrLNA,0.995971,Figure 2!B60,2
+Figure 2,E60,Figure 2O,empty,scrLNA,1.092399,Figure 2!B60,3
+Figure 2,F60,Figure 2O,empty,scrLNA,1.020009,Figure 2!B60,4
+Figure 2,G60,Figure 2O,empty,miR-27b-5p LNA,0.818204,Figure 2!G60,0
+Figure 2,H60,Figure 2O,empty,miR-27b-5p LNA,1.074532,Figure 2!G60,1
+Figure 2,I60,Figure 2O,empty,miR-27b-5p LNA,0.79169,Figure 2!G60,2
+Figure 2,J60,Figure 2O,empty,miR-27b-5p LNA,0.877176,Figure 2!G60,3
+Figure 2,K60,Figure 2O,empty,miR-27b-5p LNA,0.94278,Figure 2!G60,4
+Figure 2,L60,Figure 2O,empty,ATP5A1,1.166328,Figure 2!L60,0
+Figure 2,M60,Figure 2O,empty,ATP5A1,1.290615,Figure 2!L60,1
+Figure 2,N60,Figure 2O,empty,ATP5A1,1.062318,Figure 2!L60,2
+Figure 2,O60,Figure 2O,empty,ATP5A1,1.225185,Figure 2!L60,3
+Figure 2,P60,Figure 2O,empty,ATP5A1,1.190073,Figure 2!L60,4
+Figure 2,B61,Figure 2O,HIF1αΔODD,scrLNA,0.400429,Figure 2!B61,0
+Figure 2,C61,Figure 2O,HIF1αΔODD,scrLNA,0.322182,Figure 2!B61,1
+Figure 2,D61,Figure 2O,HIF1αΔODD,scrLNA,0.384973,Figure 2!B61,2
+Figure 2,E61,Figure 2O,HIF1αΔODD,scrLNA,0.37591,Figure 2!B61,3
+Figure 2,F61,Figure 2O,HIF1αΔODD,scrLNA,0.456879,Figure 2!B61,4
+Figure 2,G61,Figure 2O,HIF1αΔODD,miR-27b-5p LNA,0.676927,Figure 2!G61,0
+Figure 2,H61,Figure 2O,HIF1αΔODD,miR-27b-5p LNA,0.739071,Figure 2!G61,1
+Figure 2,I61,Figure 2O,HIF1αΔODD,miR-27b-5p LNA,0.581561,Figure 2!G61,2
+Figure 2,J61,Figure 2O,HIF1αΔODD,miR-27b-5p LNA,0.642999,Figure 2!G61,3
+Figure 2,K61,Figure 2O,HIF1αΔODD,miR-27b-5p LNA,0.792967,Figure 2!G61,4
+Figure 2,L61,Figure 2O,HIF1αΔODD,ATP5A1,1.165523,Figure 2!L61,0
+Figure 2,M61,Figure 2O,HIF1αΔODD,ATP5A1,1.505864,Figure 2!L61,1
+Figure 2,N61,Figure 2O,HIF1αΔODD,ATP5A1,1.159071,Figure 2!L61,2
+Figure 2,O61,Figure 2O,HIF1αΔODD,ATP5A1,1.109695,Figure 2!L61,3
+Figure 2,P61,Figure 2O,HIF1αΔODD,ATP5A1,1.314501,Figure 2!L61,4
+Figure 3,B3,Figure 3 E,LVW/BW,Mlc2v-Cre-,2.98,,
+Figure 3,C3,Figure 3 E,LVW/BW,Mlc2v-Cre-,2.48,,
+Figure 3,D3,Figure 3 E,LVW/BW,Mlc2v-Cre-,2.86,,
+Figure 3,E3,Figure 3 E,LVW/BW,Mlc2v-Cre-,2.9,,
+Figure 3,F3,Figure 3 E,LVW/BW,Mlc2v-Cre-,3.14,,
+Figure 3,G3,Figure 3 E,LVW/BW,Mlc2v-Cre-,2.48,,
+Figure 3,J3,Figure 3 E,LVW/BW,Mlc2v-Cre+,3.24,,
+Figure 3,K3,Figure 3 E,LVW/BW,Mlc2v-Cre+,3.26,,
+Figure 3,L3,Figure 3 E,LVW/BW,Mlc2v-Cre+,3.12,,
+Figure 3,M3,Figure 3 E,LVW/BW,Mlc2v-Cre+,3.18,,
+Figure 3,N3,Figure 3 E,LVW/BW,Mlc2v-Cre+,4.08,,
+Figure 3,O3,Figure 3 E,LVW/BW,Mlc2v-Cre+,3.13,,
+Figure 3,P3,Figure 3 E,LVW/BW,Mlc2v-Cre+,3.68,,
+Figure 3,Q3,Figure 3 E,LVW/BW,Mlc2v-Cre+,3.02,,
+Figure 3,B7,Figure 3 F,EF,Mlc2v-Cre-,68.12,,
+Figure 3,C7,Figure 3 F,EF,Mlc2v-Cre-,62.42,,
+Figure 3,D7,Figure 3 F,EF,Mlc2v-Cre-,64.98,,
+Figure 3,E7,Figure 3 F,EF,Mlc2v-Cre-,61.44,,
+Figure 3,F7,Figure 3 F,EF,Mlc2v-Cre-,61.26,,
+Figure 3,G7,Figure 3 F,EF,Mlc2v-Cre-,67.2,,
+Figure 3,J7,Figure 3 F,EF,Mlc2v-Cre+,54.26,,
+Figure 3,K7,Figure 3 F,EF,Mlc2v-Cre+,50.04,,
+Figure 3,L7,Figure 3 F,EF,Mlc2v-Cre+,51.82,,
+Figure 3,M7,Figure 3 F,EF,Mlc2v-Cre+,57.7,,
+Figure 3,N7,Figure 3 F,EF,Mlc2v-Cre+,55.4,,
+Figure 3,O7,Figure 3 F,EF,Mlc2v-Cre+,54.85,,
+Figure 3,P7,Figure 3 F,EF,Mlc2v-Cre+,51.98,,
+Figure 3,Q7,Figure 3 F,EF,Mlc2v-Cre+,53.74,,
+Figure 3,B11,Figure 3G,LVID;s (mm),Mlc2v-Cre-,2.34,,
+Figure 3,C11,Figure 3G,LVID;s (mm),Mlc2v-Cre-,2.35,,
+Figure 3,D11,Figure 3G,LVID;s (mm),Mlc2v-Cre-,2.34,,
+Figure 3,E11,Figure 3G,LVID;s (mm),Mlc2v-Cre-,2.54,,
+Figure 3,F11,Figure 3G,LVID;s (mm),Mlc2v-Cre-,2.29,,
+Figure 3,G11,Figure 3G,LVID;s (mm),Mlc2v-Cre-,2.49,,
+Figure 3,J11,Figure 3G,LVID;s (mm),Mlc2v-Cre+,2.64,,
+Figure 3,K11,Figure 3G,LVID;s (mm),Mlc2v-Cre+,2.89,,
+Figure 3,L11,Figure 3G,LVID;s (mm),Mlc2v-Cre+,2.88,,
+Figure 3,M11,Figure 3G,LVID;s (mm),Mlc2v-Cre+,3.1,,
+Figure 3,N11,Figure 3G,LVID;s (mm),Mlc2v-Cre+,2.63,,
+Figure 3,O11,Figure 3G,LVID;s (mm),Mlc2v-Cre+,2.75,,
+Figure 3,P11,Figure 3G,LVID;s (mm),Mlc2v-Cre+,2.64,,
+Figure 3,Q11,Figure 3G,LVID;s (mm),Mlc2v-Cre+,2.96,,
+Figure 3,B15,Figure 3H,miR-27b-3p,Mlc2v-Cre-,0.97360458,,
+Figure 3,C15,Figure 3H,miR-27b-3p,Mlc2v-Cre-,1.32421732,,
+Figure 3,D15,Figure 3H,miR-27b-3p,Mlc2v-Cre-,0.9163884,,
+Figure 3,E15,Figure 3H,miR-27b-3p,Mlc2v-Cre-,0.8607046,,
+Figure 3,F15,Figure 3H,miR-27b-3p,Mlc2v-Cre-,0.96730477,,
+Figure 3,G15,Figure 3H,miR-27b-3p,Mlc2v-Cre-,0.96320942,,
+Figure 3,J15,Figure 3H,miR-27b-3p,Mlc2v-Cre+,1.87861345,,
+Figure 3,K15,Figure 3H,miR-27b-3p,Mlc2v-Cre+,1.72867689,,
+Figure 3,L15,Figure 3H,miR-27b-3p,Mlc2v-Cre+,1.60547653,,
+Figure 3,M15,Figure 3H,miR-27b-3p,Mlc2v-Cre+,1.9136605,,
+Figure 3,N15,Figure 3H,miR-27b-3p,Mlc2v-Cre+,2.13317389,,
+Figure 3,O15,Figure 3H,miR-27b-3p,Mlc2v-Cre+,1.57721515,,
+Figure 3,P15,Figure 3H,miR-27b-3p,Mlc2v-Cre+,1.78138774,,
+Figure 3,Q15,Figure 3H,miR-27b-3p,Mlc2v-Cre+,2.77598847,,
+Figure 3,B16,Figure 3H,miR-27b-5p,Mlc2v-Cre-,0.55455959,,
+Figure 3,C16,Figure 3H,miR-27b-5p,Mlc2v-Cre-,1.45173417,,
+Figure 3,D16,Figure 3H,miR-27b-5p,Mlc2v-Cre-,1.61079992,,
+Figure 3,E16,Figure 3H,miR-27b-5p,Mlc2v-Cre-,0.48111176,,
+Figure 3,F16,Figure 3H,miR-27b-5p,Mlc2v-Cre-,0.59643796,,
+Figure 3,G16,Figure 3H,miR-27b-5p,Mlc2v-Cre-,1.30535659,,
+Figure 3,J16,Figure 3H,miR-27b-5p,Mlc2v-Cre+,3.36863256,,
+Figure 3,K16,Figure 3H,miR-27b-5p,Mlc2v-Cre+,3.32284212,,
+Figure 3,L16,Figure 3H,miR-27b-5p,Mlc2v-Cre+,3.41487504,,
+Figure 3,M16,Figure 3H,miR-27b-5p,Mlc2v-Cre+,6.98432492,,
+Figure 3,N16,Figure 3H,miR-27b-5p,Mlc2v-Cre+,7.88228103,,
+Figure 3,O16,Figure 3H,miR-27b-5p,Mlc2v-Cre+,6.77994274,,
+Figure 3,P16,Figure 3H,miR-27b-5p,Mlc2v-Cre+,5.24723084,,
+Figure 3,Q16,Figure 3H,miR-27b-5p,Mlc2v-Cre+,2.58823173,,
+Figure 3,A20,Figure 3I,,Mlc2v-Cre-,1.18860432,,
+Figure 3,B20,Figure 3I,,Mlc2v-Cre+,0.68074855,,
+Figure 3,A21,Figure 3I,,Mlc2v-Cre-,0.97892384,,
+Figure 3,B21,Figure 3I,,Mlc2v-Cre+,0.57243619,,
+Figure 3,A22,Figure 3I,,Mlc2v-Cre-,0.86409901,,
+Figure 3,B22,Figure 3I,,Mlc2v-Cre+,0.47729595,,
+Figure 3,A23,Figure 3I,,Mlc2v-Cre-,0.73676096,,
+Figure 3,B23,Figure 3I,,Mlc2v-Cre+,0.4268187,,
+Figure 3,A24,Figure 3I,,Mlc2v-Cre-,1.19687171,,
+Figure 3,B24,Figure 3I,,Mlc2v-Cre+,0.61662852,,
+Figure 3,A25,Figure 3I,,Mlc2v-Cre-,1.03474016,,
+Figure 3,B25,Figure 3I,,Mlc2v-Cre+,0.38828662,,
+Figure 3,B26,Figure 3I,,Mlc2v-Cre+,0.55678564,,
+Figure 3,B27,Figure 3I,,Mlc2v-Cre+,0.52130294,,
+Figure 3,B31,Figure 3L,Col1a1,Mlc2v-Cre-,0.7862444,,
+Figure 3,C31,Figure 3L,Col1a1,Mlc2v-Cre-,1.20860423,,
+Figure 3,D31,Figure 3L,Col1a1,Mlc2v-Cre-,1.09136824,,
+Figure 3,E31,Figure 3L,Col1a1,Mlc2v-Cre-,0.87343657,,
+Figure 3,F31,Figure 3L,Col1a1,Mlc2v-Cre-,1.07384282,,
+Figure 3,G31,Figure 3L,Col1a1,Mlc2v-Cre-,0.96654947,,
+Figure 3,J31,Figure 3L,Col1a1,Mlc2v-Cre+,1.60803413,,
+Figure 3,K31,Figure 3L,Col1a1,Mlc2v-Cre+,2.98457112,,
+Figure 3,L31,Figure 3L,Col1a1,Mlc2v-Cre+,2.53213284,,
+Figure 3,M31,Figure 3L,Col1a1,Mlc2v-Cre+,1.52892366,,
+Figure 3,N31,Figure 3L,Col1a1,Mlc2v-Cre+,2.0651603,,
+Figure 3,O31,Figure 3L,Col1a1,Mlc2v-Cre+,2.25835295,,
+Figure 3,P31,Figure 3L,Col1a1,Mlc2v-Cre+,3.19424712,,
+Figure 3,Q31,Figure 3L,Col1a1,Mlc2v-Cre+,4.142836,,
+Figure 3,B32,Figure 3L,Col3a1,Mlc2v-Cre-,0.58189544,,
+Figure 3,C32,Figure 3L,Col3a1,Mlc2v-Cre-,1.94922406,,
+Figure 3,D32,Figure 3L,Col3a1,Mlc2v-Cre-,0.97116847,,
+Figure 3,E32,Figure 3L,Col3a1,Mlc2v-Cre-,1.14526124,,
+Figure 3,F32,Figure 3L,Col3a1,Mlc2v-Cre-,1.22042294,,
+Figure 3,G32,Figure 3L,Col3a1,Mlc2v-Cre-,0.13202785,,
+Figure 3,J32,Figure 3L,Col3a1,Mlc2v-Cre+,0.85600055,,
+Figure 3,K32,Figure 3L,Col3a1,Mlc2v-Cre+,1.94013548,,
+Figure 3,L32,Figure 3L,Col3a1,Mlc2v-Cre+,3.15725637,,
+Figure 3,M32,Figure 3L,Col3a1,Mlc2v-Cre+,1.66597507,,
+Figure 3,N32,Figure 3L,Col3a1,Mlc2v-Cre+,2.33072596,,
+Figure 3,O32,Figure 3L,Col3a1,Mlc2v-Cre+,2.11924029,,
+Figure 3,P32,Figure 3L,Col3a1,Mlc2v-Cre+,2.2050524,,
+Figure 3,Q32,Figure 3L,Col3a1,Mlc2v-Cre+,3.25733278,,
+Figure 3,B33,Figure 3L,Tgfb1,Mlc2v-Cre-,0.74778945,,
+Figure 3,C33,Figure 3L,Tgfb1,Mlc2v-Cre-,1.08346786,,
+Figure 3,D33,Figure 3L,Tgfb1,Mlc2v-Cre-,1.31439218,,
+Figure 3,E33,Figure 3L,Tgfb1,Mlc2v-Cre-,1.31883433,,
+Figure 3,F33,Figure 3L,Tgfb1,Mlc2v-Cre-,1.32696447,,
+Figure 3,G33,Figure 3L,Tgfb1,Mlc2v-Cre-,0.20855171,,
+Figure 3,J33,Figure 3L,Tgfb1,Mlc2v-Cre+,1.10751962,,
+Figure 3,K33,Figure 3L,Tgfb1,Mlc2v-Cre+,2.92957713,,
+Figure 3,L33,Figure 3L,Tgfb1,Mlc2v-Cre+,1.63488159,,
+Figure 3,M33,Figure 3L,Tgfb1,Mlc2v-Cre+,1.38942957,,
+Figure 3,N33,Figure 3L,Tgfb1,Mlc2v-Cre+,1.93880305,,
+Figure 3,O33,Figure 3L,Tgfb1,Mlc2v-Cre+,1.96061036,,
+Figure 3,P33,Figure 3L,Tgfb1,Mlc2v-Cre+,1.64439744,,
+Figure 3,Q33,Figure 3L,Tgfb1,Mlc2v-Cre+,2.05538637,,
+Figure 3,B37,Figure 3M,Nppa,Mlc2v-Cre-,1.1060778,,
+Figure 3,C37,Figure 3M,Nppa,Mlc2v-Cre-,0.80969634,,
+Figure 3,D37,Figure 3M,Nppa,Mlc2v-Cre-,1.37121317,,
+Figure 3,E37,Figure 3M,Nppa,Mlc2v-Cre-,1.09843756,,
+Figure 3,F37,Figure 3M,Nppa,Mlc2v-Cre-,0.83246001,,
+Figure 3,G37,Figure 3M,Nppa,Mlc2v-Cre-,0.78211511,,
+Figure 3,J37,Figure 3M,Nppa,Mlc2v-Cre+,1.29071571,,
+Figure 3,K37,Figure 3M,Nppa,Mlc2v-Cre+,3.97773164,,
+Figure 3,L37,Figure 3M,Nppa,Mlc2v-Cre+,5.4794519,,
+Figure 3,M37,Figure 3M,Nppa,Mlc2v-Cre+,6.07203866,,
+Figure 3,N37,Figure 3M,Nppa,Mlc2v-Cre+,2.13090503,,
+Figure 3,O37,Figure 3M,Nppa,Mlc2v-Cre+,1.12741452,,
+Figure 3,P37,Figure 3M,Nppa,Mlc2v-Cre+,3.38274726,,
+Figure 3,Q37,Figure 3M,Nppa,Mlc2v-Cre+,4.68766988,,
+Figure 3,B38,Figure 3M,Nppb,Mlc2v-Cre-,1.82726192,,
+Figure 3,C38,Figure 3M,Nppb,Mlc2v-Cre-,1.54722546,,
+Figure 3,D38,Figure 3M,Nppb,Mlc2v-Cre-,0.57025672,,
+Figure 3,E38,Figure 3M,Nppb,Mlc2v-Cre-,0.55466302,,
+Figure 3,F38,Figure 3M,Nppb,Mlc2v-Cre-,0.81772261,,
+Figure 3,G38,Figure 3M,Nppb,Mlc2v-Cre-,0.68287028,,
+Figure 3,J38,Figure 3M,Nppb,Mlc2v-Cre+,3.37880375,,
+Figure 3,K38,Figure 3M,Nppb,Mlc2v-Cre+,4.28512204,,
+Figure 3,L38,Figure 3M,Nppb,Mlc2v-Cre+,1.74007221,,
+Figure 3,M38,Figure 3M,Nppb,Mlc2v-Cre+,1.95237056,,
+Figure 3,N38,Figure 3M,Nppb,Mlc2v-Cre+,2.53974463,,
+Figure 3,O38,Figure 3M,Nppb,Mlc2v-Cre+,1.96520994,,
+Figure 3,P38,Figure 3M,Nppb,Mlc2v-Cre+,2.09171086,,
+Figure 3,Q38,Figure 3M,Nppb,Mlc2v-Cre+,1.54187247,,
+Figure 4,B2,Fig 4H,sham,,1.09935,,
+Figure 4,C2,Fig 4H,sham,,1.250466,,
+Figure 4,D2,Fig 4H,sham,,0.90542,,
+Figure 4,E2,Fig 4H,sham,,0.702764,,
+Figure 4,F2,Fig 4H,sham,,1.055893,,
+Figure 4,J2,Fig 4H,sham,,0.490239,,
+Figure 4,K2,Fig 4H,sham,,0.569135,,
+Figure 4,L2,Fig 4H,sham,,0.444404,,
+Figure 4,M2,Fig 4H,sham,,0.50881,,
+Figure 4,N2,Fig 4H,sham,,0.514768,,
+Figure 4,B3,Fig 4H,TAC,,3.79586353,,
+Figure 4,C3,Fig 4H,TAC,,1.574155,,
+Figure 4,D3,Fig 4H,TAC,,2.29679,,
+Figure 4,E3,Fig 4H,TAC,,2.866803,,
+Figure 4,F3,Fig 4H,TAC,,2.30992,,
+Figure 4,G3,Fig 4H,TAC,,1.189791,,
+Figure 4,H3,Fig 4H,TAC,,1.9875,,
+Figure 4,J3,Fig 4H,TAC,,1.077439,,
+Figure 4,K3,Fig 4H,TAC,,0.899563,,
+Figure 4,L3,Fig 4H,TAC,,0.752784,,
+Figure 4,M3,Fig 4H,TAC,,0.7246575,,
+Figure 4,N3,Fig 4H,TAC,,1.084765,,
+Figure 4,O3,Fig 4H,TAC,,0.657384,,
+Figure 4,P3,Fig 4H,TAC,,0.734429,,
+Figure 4,Q3,Fig 4H,TAC,,0.847358,,
+Figure 4,B7,Fig 4I,sham,scrLNA,0.96809905,,
+Figure 4,C7,Fig 4I,sham,scrLNA,0.86647292,,
+Figure 4,D7,Fig 4I,sham,scrLNA,0.88467936,,
+Figure 4,E7,Fig 4I,sham,scrLNA,1.21691345,,
+Figure 4,F7,Fig 4I,sham,scrLNA,1.06383522,,
+Figure 4,J7,Fig 4I,sham,miR-27b-5p-LNA,0.76131209,,
+Figure 4,K7,Fig 4I,sham,miR-27b-5p-LNA,0.95697948,,
+Figure 4,L7,Fig 4I,sham,miR-27b-5p-LNA,0.99761835,,
+Figure 4,M7,Fig 4I,sham,miR-27b-5p-LNA,0.83695767,,
+Figure 4,N7,Fig 4I,sham,miR-27b-5p-LNA,0.96661311,,
+Figure 4,B8,Fig 4I,TAC,scrLNA,1.07169415,,
+Figure 4,C8,Fig 4I,TAC,scrLNA,4.31138112,,
+Figure 4,D8,Fig 4I,TAC,scrLNA,1.46279805,,
+Figure 4,E8,Fig 4I,TAC,scrLNA,3.40820837,,
+Figure 4,F8,Fig 4I,TAC,scrLNA,2.59218897,,
+Figure 4,G8,Fig 4I,TAC,scrLNA,2.74457546,,
+Figure 4,H8,Fig 4I,TAC,scrLNA,2.65299023,,
+Figure 4,J8,Fig 4I,TAC,miR-27b-5p-LNA,2.38925345,,
+Figure 4,K8,Fig 4I,TAC,miR-27b-5p-LNA,3.36333675,,
+Figure 4,L8,Fig 4I,TAC,miR-27b-5p-LNA,4.16074489,,
+Figure 4,M8,Fig 4I,TAC,miR-27b-5p-LNA,5.69369546,,
+Figure 4,N8,Fig 4I,TAC,miR-27b-5p-LNA,3.66288258,,
+Figure 4,O8,Fig 4I,TAC,miR-27b-5p-LNA,1.8871326,,
+Figure 4,P8,Fig 4I,TAC,miR-27b-5p-LNA,1.46059875,,
+Figure 4,Q8,Fig 4I,TAC,miR-27b-5p-LNA,1.14640305,,
+Figure 4,B12,Figure 4J,sham,scrLNA,0.91652129,,
+Figure 4,C12,Figure 4J,sham,scrLNA,0.94500997,,
+Figure 4,D12,Figure 4J,sham,scrLNA,1.07227016,,
+Figure 4,E12,Figure 4J,sham,scrLNA,0.97342614,,
+Figure 4,F12,Figure 4J,sham,scrLNA,1.09277244,,
+Figure 4,J12,Figure 4J,sham,miR-27b-5p LNA,1.05207071,,
+Figure 4,K12,Figure 4J,sham,miR-27b-5p LNA,0.70245042,,
+Figure 4,L12,Figure 4J,sham,miR-27b-5p LNA,0.84318081,,
+Figure 4,M12,Figure 4J,sham,miR-27b-5p LNA,0.99171192,,
+Figure 4,N12,Figure 4J,sham,miR-27b-5p LNA,0.69640236,,
+Figure 4,B13,Figure 4J,TAC,scrLNA,0.33680734,,
+Figure 4,C13,Figure 4J,TAC,scrLNA,0.4169635,,
+Figure 4,D13,Figure 4J,TAC,scrLNA,0.32041043,,
+Figure 4,E13,Figure 4J,TAC,scrLNA,0.42693001,,
+Figure 4,F13,Figure 4J,TAC,scrLNA,0.29178811,,
+Figure 4,G13,Figure 4J,TAC,scrLNA,0.27319311,,
+Figure 4,H13,Figure 4J,TAC,scrLNA,0.18324887,,
+Figure 4,J13,Figure 4J,TAC,miR-27b-5p LNA,0.91890842,,
+Figure 4,K13,Figure 4J,TAC,miR-27b-5p LNA,0.76736932,,
+Figure 4,L13,Figure 4J,TAC,miR-27b-5p LNA,0.68207061,,
+Figure 4,M13,Figure 4J,TAC,miR-27b-5p LNA,0.68207061,,
+Figure 4,N13,Figure 4J,TAC,miR-27b-5p LNA,0.60206577,,
+Figure 4,O13,Figure 4J,TAC,miR-27b-5p LNA,0.55980373,,
+Figure 4,P13,Figure 4J,TAC,miR-27b-5p LNA,0.48733745,,
+Figure 4,Q13,Figure 4J,TAC,miR-27b-5p LNA,0.8455494,,
+Figure 4,B17,Figure 4K,Nppa,"sham, scrLNA",1.37008692,,
+Figure 4,C17,Figure 4K,Nppa,"sham, scrLNA",0.93246973,,
+Figure 4,D17,Figure 4K,Nppa,"sham, scrLNA",0.98563733,,
+Figure 4,E17,Figure 4K,Nppa,"sham, scrLNA",0.87077754,,
+Figure 4,F17,Figure 4K,Nppa,"sham, scrLNA",0.8266658,,
+Figure 4,J17,Figure 4K,Nppa,"sham, miR-27b-5p LNA",0.83130352,,
+Figure 4,K17,Figure 4K,Nppa,"sham, miR-27b-5p LNA",0.7796853,,
+Figure 4,L17,Figure 4K,Nppa,"sham, miR-27b-5p LNA",1.42033854,,
+Figure 4,M17,Figure 4K,Nppa,"sham, miR-27b-5p LNA",0.99631499,,
+Figure 4,N17,Figure 4K,Nppa,"sham, miR-27b-5p LNA",0.8554072,,
+Figure 4,R17,Figure 4K,Nppa,"TAC, scrLNA",12.8143043,,
+Figure 4,S17,Figure 4K,Nppa,"TAC, scrLNA",20.0306519,,
+Figure 4,T17,Figure 4K,Nppa,"TAC, scrLNA",26.6779208,,
+Figure 4,U17,Figure 4K,Nppa,"TAC, scrLNA",18.8191401,,
+Figure 4,V17,Figure 4K,Nppa,"TAC, scrLNA",14.4691693,,
+Figure 4,W17,Figure 4K,Nppa,"TAC, scrLNA",15.6247582,,
+Figure 4,X17,Figure 4K,Nppa,"TAC, scrLNA",11.7871046,,
+Figure 4,Z17,Figure 4K,Nppa,"TAC,miR-27b-5 LNA",9.3770154,,
+Figure 4,AA17,Figure 4K,Nppa,"TAC,miR-27b-5 LNA",11.2287763,,
+Figure 4,AB17,Figure 4K,Nppa,"TAC,miR-27b-5 LNA",8.53936505,,
+Figure 4,AC17,Figure 4K,Nppa,"TAC,miR-27b-5 LNA",7.85781827,,
+Figure 4,AD17,Figure 4K,Nppa,"TAC,miR-27b-5 LNA",10.2612089,,
+Figure 4,AE17,Figure 4K,Nppa,"TAC,miR-27b-5 LNA",9.24791926,,
+Figure 4,AF17,Figure 4K,Nppa,"TAC,miR-27b-5 LNA",14.7141143,,
+Figure 4,AG17,Figure 4K,Nppa,"TAC,miR-27b-5 LNA",12.2027026,,
+Figure 4,B18,Figure 4K,Nppb,"sham, scrLNA",0.932303,Figure 4!B18,0
+Figure 4,C18,Figure 4K,Nppb,"sham, scrLNA",1.131586,Figure 4!B18,1
+Figure 4,D18,Figure 4K,Nppb,"sham, scrLNA",1.063241,Figure 4!B18,2
+Figure 4,E18,Figure 4K,Nppb,"sham, scrLNA",0.892058,Figure 4!B18,3
+Figure 4,F18,Figure 4K,Nppb,"sham, scrLNA",0.980812,Figure 4!B18,4
+Figure 4,J18,Figure 4K,Nppb,"sham, miR-27b-5p LNA",1.171373,Figure 4!J18,0
+Figure 4,K18,Figure 4K,Nppb,"sham, miR-27b-5p LNA",0.870328,Figure 4!J18,1
+Figure 4,L18,Figure 4K,Nppb,"sham, miR-27b-5p LNA",1.017803,Figure 4!J18,2
+Figure 4,M18,Figure 4K,Nppb,"sham, miR-27b-5p LNA",1.142916,Figure 4!J18,3
+Figure 4,N18,Figure 4K,Nppb,"sham, miR-27b-5p LNA",0.985482,Figure 4!J18,4
+Figure 4,R18,Figure 4K,Nppb,"TAC, scrLNA",4.431475,,
+Figure 4,S18,Figure 4K,Nppb,"TAC, scrLNA",4.051452,,
+Figure 4,T18,Figure 4K,Nppb,"TAC, scrLNA",4.734751,,
+Figure 4,U18,Figure 4K,Nppb,"TAC, scrLNA",4.473909,,
+Figure 4,V18,Figure 4K,Nppb,"TAC, scrLNA",4.680775,,
+Figure 4,W18,Figure 4K,Nppb,"TAC, scrLNA",3.690996,,
+Figure 4,X18,Figure 4K,Nppb,"TAC, scrLNA",5.493081,,
+Figure 4,Z18,Figure 4K,Nppb,"TAC,miR-27b-5 LNA",1.87799,,
+Figure 4,AA18,Figure 4K,Nppb,"TAC,miR-27b-5 LNA",2.151123,,
+Figure 4,AB18,Figure 4K,Nppb,"TAC,miR-27b-5 LNA",1.771403,,
+Figure 4,AC18,Figure 4K,Nppb,"TAC,miR-27b-5 LNA",1.987227,,
+Figure 4,AD18,Figure 4K,Nppb,"TAC,miR-27b-5 LNA",1.450219,,
+Figure 4,AE18,Figure 4K,Nppb,"TAC,miR-27b-5 LNA",1.958934,,
+Figure 4,AF18,Figure 4K,Nppb,"TAC,miR-27b-5 LNA",2.25669,,
+Figure 4,AG18,Figure 4K,Nppb,"TAC,miR-27b-5 LNA",1.763473,,
+Figure 4,B22,Figure 4S,Col1a1,"sham, scrLNA",0.69630924,,
+Figure 4,C22,Figure 4S,Col1a1,"sham, scrLNA",0.77839187,,
+Figure 4,D22,Figure 4S,Col1a1,"sham, scrLNA",1.71293109,,
+Figure 4,E22,Figure 4S,Col1a1,"sham, scrLNA",0.62645309,,
+Figure 4,F22,Figure 4S,Col1a1,"sham, scrLNA",1.18591472,,
+Figure 4,J22,Figure 4S,Col1a1,"sham, miR-27b-5p LNA",1.74773021,,
+Figure 4,K22,Figure 4S,Col1a1,"sham, miR-27b-5p LNA",1.47881952,,
+Figure 4,L22,Figure 4S,Col1a1,"sham, miR-27b-5p LNA",1.20681414,,
+Figure 4,M22,Figure 4S,Col1a1,"sham, miR-27b-5p LNA",1.09839513,,
+Figure 4,N22,Figure 4S,Col1a1,"sham, miR-27b-5p LNA",1.21545745,,
+Figure 4,R22,Figure 4S,Col1a1,"TAC, scrLNA",7.62786748,,
+Figure 4,S22,Figure 4S,Col1a1,"TAC, scrLNA",7.77514114,,
+Figure 4,T22,Figure 4S,Col1a1,"TAC, scrLNA",1.90135508,,
+Figure 4,U22,Figure 4S,Col1a1,"TAC, scrLNA",18.443286,,
+Figure 4,V22,Figure 4S,Col1a1,"TAC, scrLNA",3.20077507,,
+Figure 4,W22,Figure 4S,Col1a1,"TAC, scrLNA",5.12246546,,
+Figure 4,X22,Figure 4S,Col1a1,"TAC, scrLNA",11.0351254,,
+Figure 4,Z22,Figure 4S,Col1a1,"TAC, miR-27b-5 LNA",3.80663031,,
+Figure 4,AA22,Figure 4S,Col1a1,"TAC, miR-27b-5 LNA",4.95254781,,
+Figure 4,AB22,Figure 4S,Col1a1,"TAC, miR-27b-5 LNA",6.63224939,,
+Figure 4,AC22,Figure 4S,Col1a1,"TAC, miR-27b-5 LNA",6.48069875,,
+Figure 4,AD22,Figure 4S,Col1a1,"TAC, miR-27b-5 LNA",2.7127924,,
+Figure 4,AE22,Figure 4S,Col1a1,"TAC, miR-27b-5 LNA",5.10388369,,
+Figure 4,AF22,Figure 4S,Col1a1,"TAC, miR-27b-5 LNA",4.12356829,,
+Figure 4,AG22,Figure 4S,Col1a1,"TAC, miR-27b-5 LNA",3.66638552,,
+Figure 4,B23,Figure 4S,Col3a1,"sham, scrLNA",0.73134093,,
+Figure 4,C23,Figure 4S,Col3a1,"sham, scrLNA",1.08118518,,
+Figure 4,D23,Figure 4S,Col3a1,"sham, scrLNA",1.19104601,,
+Figure 4,E23,Figure 4S,Col3a1,"sham, scrLNA",1.19955898,,
+Figure 4,F23,Figure 4S,Col3a1,"sham, scrLNA",0.7968689,,
+Figure 4,J23,Figure 4S,Col3a1,"sham, miR-27b-5p LNA",0.8767086,,
+Figure 4,K23,Figure 4S,Col3a1,"sham, miR-27b-5p LNA",1.02334121,,
+Figure 4,L23,Figure 4S,Col3a1,"sham, miR-27b-5p LNA",1.16148604,,
+Figure 4,M23,Figure 4S,Col3a1,"sham, miR-27b-5p LNA",0.94489113,,
+Figure 4,N23,Figure 4S,Col3a1,"sham, miR-27b-5p LNA",0.54901153,,
+Figure 4,R23,Figure 4S,Col3a1,"TAC, scrLNA",5.28377003,,
+Figure 4,S23,Figure 4S,Col3a1,"TAC, scrLNA",3.34058676,,
+Figure 4,T23,Figure 4S,Col3a1,"TAC, scrLNA",8.13824183,,
+Figure 4,U23,Figure 4S,Col3a1,"TAC, scrLNA",2.09180482,,
+Figure 4,V23,Figure 4S,Col3a1,"TAC, scrLNA",2.63199111,,
+Figure 4,W23,Figure 4S,Col3a1,"TAC, scrLNA",5.25930955,,
+Figure 4,X23,Figure 4S,Col3a1,"TAC, scrLNA",3.58908322,,
+Figure 4,Z23,Figure 4S,Col3a1,"TAC, miR-27b-5 LNA",1.56065971,,
+Figure 4,AA23,Figure 4S,Col3a1,"TAC, miR-27b-5 LNA",1.70135124,,
+Figure 4,AB23,Figure 4S,Col3a1,"TAC, miR-27b-5 LNA",1.32302939,,
+Figure 4,AC23,Figure 4S,Col3a1,"TAC, miR-27b-5 LNA",1.76524764,,
+Figure 4,AD23,Figure 4S,Col3a1,"TAC, miR-27b-5 LNA",1.87835039,,
+Figure 4,AE23,Figure 4S,Col3a1,"TAC, miR-27b-5 LNA",2.1422436,,
+Figure 4,AF23,Figure 4S,Col3a1,"TAC, miR-27b-5 LNA",1.53866129,,
+Figure 4,AG23,Figure 4S,Col3a1,"TAC, miR-27b-5 LNA",1.68391443,,
+Figure 4,B24,Figure 4S,TGFb1,"sham, scrLNA",0.71153603,,
+Figure 4,C24,Figure 4S,TGFb1,"sham, scrLNA",0.98745069,,
+Figure 4,D24,Figure 4S,TGFb1,"sham, scrLNA",1.20948997,,
+Figure 4,E24,Figure 4S,TGFb1,"sham, scrLNA",0.9266766,,
+Figure 4,F24,Figure 4S,TGFb1,"sham, scrLNA",1.16484672,,
+Figure 4,J24,Figure 4S,TGFb1,"sham, miR-27b-5p LNA",0.94635194,,
+Figure 4,K24,Figure 4S,TGFb1,"sham, miR-27b-5p LNA",1.22207147,,
+Figure 4,L24,Figure 4S,TGFb1,"sham, miR-27b-5p LNA",1.19165464,,
+Figure 4,M24,Figure 4S,TGFb1,"sham, miR-27b-5p LNA",0.87609803,,
+Figure 4,N24,Figure 4S,TGFb1,"sham, miR-27b-5p LNA",0.56715655,,
+Figure 4,R24,Figure 4S,TGFb1,"TAC, scrLNA",3.61815684,,
+Figure 4,S24,Figure 4S,TGFb1,"TAC, scrLNA",3.77431324,,
+Figure 4,T24,Figure 4S,TGFb1,"TAC, scrLNA",3.96809399,,
+Figure 4,U24,Figure 4S,TGFb1,"TAC, scrLNA",4.04029115,,
+Figure 4,V24,Figure 4S,TGFb1,"TAC, scrLNA",4.9365785,,
+Figure 4,W24,Figure 4S,TGFb1,"TAC, scrLNA",3.71502254,,
+Figure 4,X24,Figure 4S,TGFb1,"TAC, scrLNA",3.98948913,,
+Figure 4,Z24,Figure 4S,TGFb1,"TAC, miR-27b-5 LNA",2.48010765,,
+Figure 4,AA24,Figure 4S,TGFb1,"TAC, miR-27b-5 LNA",2.13748293,,
+Figure 4,AB24,Figure 4S,TGFb1,"TAC, miR-27b-5 LNA",1.69020227,,
+Figure 4,AC24,Figure 4S,TGFb1,"TAC, miR-27b-5 LNA",1.85205,,
+Figure 4,AD24,Figure 4S,TGFb1,"TAC, miR-27b-5 LNA",1.28414339,,
+Figure 4,AE24,Figure 4S,TGFb1,"TAC, miR-27b-5 LNA",1.87728564,,
+Figure 4,AF24,Figure 4S,TGFb1,"TAC, miR-27b-5 LNA",2.33743723,,
+Figure 4,AG24,Figure 4S,TGFb1,"TAC, miR-27b-5 LNA",2.09264995,,
+Figure 5,B3,Fig. 5A,empty,scrLNA,1.00973,Figure 5!B3,0
+Figure 5,C3,Fig. 5A,empty,scrLNA,0.997292,Figure 5!B3,1
+Figure 5,D3,Fig. 5A,empty,scrLNA,1.012688,Figure 5!B3,2
+Figure 5,E3,Fig. 5A,empty,scrLNA,1.029835,Figure 5!B3,3
+Figure 5,F3,Fig. 5A,empty,scrLNA,0.995413,Figure 5!B3,4
+Figure 5,G3,Fig. 5A,empty,miR-27b-5p LNA,0.958805,,
+Figure 5,H3,Fig. 5A,empty,miR-27b-5p LNA,1.101164,,
+Figure 5,I3,Fig. 5A,empty,miR-27b-5p LNA,1.072088,,
+Figure 5,J3,Fig. 5A,empty,miR-27b-5p LNA,0.927001,,
+Figure 5,K3,Fig. 5A,empty,miR-27b-5p LNA,1.109711,,
+Figure 5,B4,Fig. 5A,HIF1α,scrLNA,1.829865,,
+Figure 5,C4,Fig. 5A,HIF1α,scrLNA,1.629605,,
+Figure 5,D4,Fig. 5A,HIF1α,scrLNA,1.709006,,
+Figure 5,E4,Fig. 5A,HIF1α,scrLNA,1.752195,,
+Figure 5,F4,Fig. 5A,HIF1α,scrLNA,1.488329,,
+Figure 5,G4,Fig. 5A,HIF1α,miR-27b-5p LNA,0.994859,,
+Figure 5,H4,Fig. 5A,HIF1α,miR-27b-5p LNA,1.197558,,
+Figure 5,I4,Fig. 5A,HIF1α,miR-27b-5p LNA,1.250342,,
+Figure 5,J4,Fig. 5A,HIF1α,miR-27b-5p LNA,1.096476,,
+Figure 5,K4,Fig. 5A,HIF1α,miR-27b-5p LNA,1.099223,,
+Figure 5,B8,Fig. 5B,empty,scrLNA,0.9948,,
+Figure 5,C8,Fig. 5B,empty,scrLNA,1.0076,,
+Figure 5,D8,Fig. 5B,empty,scrLNA,0.7404,,
+Figure 5,E8,Fig. 5B,empty,scrLNA,0.952,,
+Figure 5,F8,Fig. 5B,empty,scrLNA,1.3052,,
+Figure 5,G8,Fig. 5B,empty,miR-27b-5p LNA,1.1614,,
+Figure 5,H8,Fig. 5B,empty,miR-27b-5p LNA,1.1038,,
+Figure 5,I8,Fig. 5B,empty,miR-27b-5p LNA,1.1901,,
+Figure 5,J8,Fig. 5B,empty,miR-27b-5p LNA,1.1326,,
+Figure 5,K8,Fig. 5B,empty,miR-27b-5p LNA,1.2189,,
+Figure 5,B9,Fig. 5B,HIF1α,scrLNA,2.5333,,
+Figure 5,C9,Fig. 5B,HIF1α,scrLNA,2.6494,,
+Figure 5,D9,Fig. 5B,HIF1α,scrLNA,3.1881,,
+Figure 5,E9,Fig. 5B,HIF1α,scrLNA,2.472,,
+Figure 5,F9,Fig. 5B,HIF1α,scrLNA,2.7107,,
+Figure 5,G9,Fig. 5B,HIF1α,miR-27b-5p LNA,0.8564,,
+Figure 5,H9,Fig. 5B,HIF1α,miR-27b-5p LNA,0.7855,,
+Figure 5,I9,Fig. 5B,HIF1α,miR-27b-5p LNA,0.9983,,
+Figure 5,J9,Fig. 5B,HIF1α,miR-27b-5p LNA,0.7146,,
+Figure 5,K9,Fig. 5B,HIF1α,miR-27b-5p LNA,0.9274,,
+Figure 5,B13,Fig. 5C,Formate abundance,mock,0.806248,,
+Figure 5,C13,Fig. 5C,Formate abundance,mock,0.903124,,
+Figure 5,D13,Fig. 5C,Formate abundance,mock,1.01043578,,
+Figure 5,E13,Fig. 5C,Formate abundance,mock,0.96876,,
+Figure 5,F13,Fig. 5C,Formate abundance,mock,1.193752,,
+Figure 5,G13,Fig. 5C,Formate abundance,miR-27b,1.863067,,
+Figure 5,H13,Fig. 5C,Formate abundance,miR-27b,1.890148,,
+Figure 5,I13,Fig. 5C,Formate abundance,miR-27b,2.017229,,
+Figure 5,J13,Fig. 5C,Formate abundance,miR-27b,2.04431,,
+Figure 5,K13,Fig. 5C,Formate abundance,miR-27b,2.271391,,
+Figure 5,A17,Fig. 5D,,mock,0.983681,Figure 5!A17,0
+Figure 5,B17,Fig. 5D,,,1.031721,Figure 5!A17,1
+Figure 5,C17,Fig. 5D,,,1.015245,Figure 5!A17,2
+Figure 5,D17,Fig. 5D,,,0.973979,Figure 5!A17,3
+Figure 5,E17,Fig. 5D,,,0.995374,Figure 5!A17,4
+Figure 5,F17,Fig. 5D,,miR-27b,1.9948,Figure 5!F17,0
+Figure 5,G17,Fig. 5D,,miR-27b,1.525407,Figure 5!F17,1
+Figure 5,H17,Fig. 5D,,miR-27b,1.755351,Figure 5!F17,2
+Figure 5,I17,Fig. 5D,,miR-27b,1.950429,Figure 5!F17,3
+Figure 5,J17,Fig. 5D,,miR-27b,1.704957,Figure 5!F17,4
+Figure 5,B21,Figure 5H,[14C]glucose,"empty, scrLNA",0.718,,
+Figure 5,C21,Figure 5H,[14C]glucose,"empty, scrLNA",0.972,,
+Figure 5,D21,Figure 5H,[14C]glucose,"empty, scrLNA",1.159,,
+Figure 5,E21,Figure 5H,[14C]glucose,"empty, scrLNA",0.837,,
+Figure 5,F21,Figure 5H,[14C]glucose,"empty, scrLNA",1.314,,
+Figure 5,G21,Figure 5H,[14C]glucose,"empty, miR-27b-5p LNA",1.037,,
+Figure 5,H21,Figure 5H,[14C]glucose,"empty, miR-27b-5p LNA",0.868,,
+Figure 5,I21,Figure 5H,[14C]glucose,"empty, miR-27b-5p LNA",0.988,,
+Figure 5,J21,Figure 5H,[14C]glucose,"empty, miR-27b-5p LNA",1.028,,
+Figure 5,K21,Figure 5H,[14C]glucose,"empty, miR-27b-5p LNA",1.02,,
+Figure 5,L21,Figure 5H,[14C]glucose,"HIF1αΔODD, scrLNA",2.921,,
+Figure 5,M21,Figure 5H,[14C]glucose,"HIF1αΔODD, scrLNA",2.501,,
+Figure 5,N21,Figure 5H,[14C]glucose,"HIF1αΔODD, scrLNA",2.201,,
+Figure 5,O21,Figure 5H,[14C]glucose,"HIF1αΔODD, scrLNA",2.602,,
+Figure 5,P21,Figure 5H,[14C]glucose,"HIF1αΔODD, scrLNA",3.198,,
+Figure 5,Q21,Figure 5H,[14C]glucose,"HIF1αΔODD, miR-27b-5p LNA",0.334,,
+Figure 5,R21,Figure 5H,[14C]glucose,"HIF1αΔODD, miR-27b-5p LNA",0.716,,
+Figure 5,S21,Figure 5H,[14C]glucose,"HIF1αΔODD, miR-27b-5p LNA",0.875,,
+Figure 5,T21,Figure 5H,[14C]glucose,"HIF1αΔODD, miR-27b-5p LNA",0.939,,
+Figure 5,U21,Figure 5H,[14C]glucose,"HIF1αΔODD, miR-27b-5p LNA",0.96,,
+Figure 5,B22,Figure 5H,[14C]serine,"empty, scrLNA",0.885,,
+Figure 5,C22,Figure 5H,[14C]serine,"empty, scrLNA",1.14,,
+Figure 5,D22,Figure 5H,[14C]serine,"empty, scrLNA",1.059,,
+Figure 5,E22,Figure 5H,[14C]serine,"empty, scrLNA",1.061,,
+Figure 5,F22,Figure 5H,[14C]serine,"empty, scrLNA",0.855,,
+Figure 5,G22,Figure 5H,[14C]serine,"empty, miR-27b-5p LNA",0.829,,
+Figure 5,H22,Figure 5H,[14C]serine,"empty, miR-27b-5p LNA",0.911,,
+Figure 5,I22,Figure 5H,[14C]serine,"empty, miR-27b-5p LNA",0.993,,
+Figure 5,J22,Figure 5H,[14C]serine,"empty, miR-27b-5p LNA",0.997,,
+Figure 5,K22,Figure 5H,[14C]serine,"empty, miR-27b-5p LNA",0.993,,
+Figure 5,L22,Figure 5H,[14C]serine,"HIF1αΔODD, scrLNA",2.383,,
+Figure 5,M22,Figure 5H,[14C]serine,"HIF1αΔODD, scrLNA",2.103,,
+Figure 5,N22,Figure 5H,[14C]serine,"HIF1αΔODD, scrLNA",2.849,,
+Figure 5,O22,Figure 5H,[14C]serine,"HIF1αΔODD, scrLNA",2.397,,
+Figure 5,P22,Figure 5H,[14C]serine,"HIF1αΔODD, scrLNA",3.372,,
+Figure 5,Q22,Figure 5H,[14C]serine,"HIF1αΔODD, miR-27b-5p LNA",1.267,,
+Figure 5,R22,Figure 5H,[14C]serine,"HIF1αΔODD, miR-27b-5p LNA",1.234,,
+Figure 5,S22,Figure 5H,[14C]serine,"HIF1αΔODD, miR-27b-5p LNA",1.253,,
+Figure 5,T22,Figure 5H,[14C]serine,"HIF1αΔODD, miR-27b-5p LNA",1.95,,
+Figure 5,U22,Figure 5H,[14C]serine,"HIF1αΔODD, miR-27b-5p LNA",1.157,,
+Figure 5,B23,Figure 5H,[14C]glycine,"empty, scrLNA",0.794,,
+Figure 5,C23,Figure 5H,[14C]glycine,"empty, scrLNA",1.224,,
+Figure 5,D23,Figure 5H,[14C]glycine,"empty, scrLNA",1.129,,
+Figure 5,E23,Figure 5H,[14C]glycine,"empty, scrLNA",1.018,,
+Figure 5,F23,Figure 5H,[14C]glycine,"empty, scrLNA",0.936,,
+Figure 5,G23,Figure 5H,[14C]glycine,"empty, miR-27b-5p LNA",1.113,,
+Figure 5,H23,Figure 5H,[14C]glycine,"empty, miR-27b-5p LNA",0.993,,
+Figure 5,I23,Figure 5H,[14C]glycine,"empty, miR-27b-5p LNA",1.045,,
+Figure 5,J23,Figure 5H,[14C]glycine,"empty, miR-27b-5p LNA",1.131,,
+Figure 5,K23,Figure 5H,[14C]glycine,"empty, miR-27b-5p LNA",0.992,,
+Figure 5,L23,Figure 5H,[14C]glycine,"HIF1αΔODD, scrLNA",1.925,,
+Figure 5,M23,Figure 5H,[14C]glycine,"HIF1αΔODD, scrLNA",1.342,,
+Figure 5,N23,Figure 5H,[14C]glycine,"HIF1αΔODD, scrLNA",1.739,,
+Figure 5,O23,Figure 5H,[14C]glycine,"HIF1αΔODD, scrLNA",1.37,,
+Figure 5,P23,Figure 5H,[14C]glycine,"HIF1αΔODD, scrLNA",1.516,,
+Figure 5,Q23,Figure 5H,[14C]glycine,"HIF1αΔODD, miR-27b-5p LNA",1.498,,
+Figure 5,R23,Figure 5H,[14C]glycine,"HIF1αΔODD, miR-27b-5p LNA",0.954,,
+Figure 5,S23,Figure 5H,[14C]glycine,"HIF1αΔODD, miR-27b-5p LNA",1.063,,
+Figure 5,T23,Figure 5H,[14C]glycine,"HIF1αΔODD, miR-27b-5p LNA",0.635,,
+Figure 5,U23,Figure 5H,[14C]glycine,"HIF1αΔODD, miR-27b-5p LNA",1.3,,
+Figure 5,B27,Figure 5I,[14C]glucose,empty,0.76,,
+Figure 5,C27,Figure 5I,[14C]glucose,empty,1.129,,
+Figure 5,D27,Figure 5I,[14C]glucose,empty,0.926,,
+Figure 5,E27,Figure 5I,[14C]glucose,empty,1.035,,
+Figure 5,F27,Figure 5I,[14C]glucose,empty,1.148,,
+Figure 5,G27,Figure 5I,[14C]glucose,miR-27b,4.751,,
+Figure 5,H27,Figure 5I,[14C]glucose,miR-27b,5.371,,
+Figure 5,I27,Figure 5I,[14C]glucose,miR-27b,5.674,,
+Figure 5,J27,Figure 5I,[14C]glucose,miR-27b,5.166,,
+Figure 5,K27,Figure 5I,[14C]glucose,miR-27b,5.985,,
+Figure 5,B28,Figure 5I,[14C]serine,empty,1.043,,
+Figure 5,C28,Figure 5I,[14C]serine,empty,0.916,,
+Figure 5,D28,Figure 5I,[14C]serine,empty,1.101,,
+Figure 5,E28,Figure 5I,[14C]serine,empty,0.891,,
+Figure 5,F28,Figure 5I,[14C]serine,empty,1.048,,
+Figure 5,G28,Figure 5I,[14C]serine,miR-27b,2.459,,
+Figure 5,H28,Figure 5I,[14C]serine,miR-27b,2.471,,
+Figure 5,I28,Figure 5I,[14C]serine,miR-27b,1.789,,
+Figure 5,J28,Figure 5I,[14C]serine,miR-27b,2.193,,
+Figure 5,K28,Figure 5I,[14C]serine,miR-27b,2.243,,
+Figure 5,B29,Figure 5I,[14C]glycine,empty,0.871,,
+Figure 5,C29,Figure 5I,[14C]glycine,empty,1.132,,
+Figure 5,D29,Figure 5I,[14C]glycine,empty,1.036,,
+Figure 5,E29,Figure 5I,[14C]glycine,empty,0.989,,
+Figure 5,F29,Figure 5I,[14C]glycine,empty,0.972,,
+Figure 5,G29,Figure 5I,[14C]glycine,miR-27b,1.354,,
+Figure 5,H29,Figure 5I,[14C]glycine,miR-27b,1.812,,
+Figure 5,I29,Figure 5I,[14C]glycine,miR-27b,1.603,,
+Figure 5,J29,Figure 5I,[14C]glycine,miR-27b,1.4,,
+Figure 5,K29,Figure 5I,[14C]glycine,miR-27b,1.371,,
+Figure 6,B3,Figure 6A,miR-27b,mock,0.649933152,,
+Figure 6,C3,Figure 6A,miR-27b,mock,1.506424098,,
+Figure 6,D3,Figure 6A,miR-27b,mock,0.843642751,,
+Figure 6,E3,Figure 6A,miR-27b,miR-27b,4.793167267,,
+Figure 6,F3,Figure 6A,miR-27b,miR-27b,5.019022861,,
+Figure 6,G3,Figure 6A,miR-27b,miR-27b,4.970251448,,
+Figure 6,B7,Figure 6B,Cell viability,DMSO_mock,96.01402,,
+Figure 6,C7,Figure 6B,Cell viability,DMSO_mock,98.03531,,
+Figure 6,D7,Figure 6B,Cell viability,DMSO_mock,101.7909,,
+Figure 6,E7,Figure 6B,Cell viability,DMSO_mock,104.5355,,
+Figure 6,F7,Figure 6B,Cell viability,DMSO_mock,99.62425,,
+Figure 6,G7,Figure 6B,Cell viability,DMSO_miR27b,71.85606,,
+Figure 6,H7,Figure 6B,Cell viability,DMSO_miR27b,72.78391,,
+Figure 6,I7,Figure 6B,Cell viability,DMSO_miR27b,63.45474,,
+Figure 6,J7,Figure 6B,Cell viability,DMSO_miR27b,74.42031,,
+Figure 6,K7,Figure 6B,Cell viability,DMSO_miR27b,73.84022,,
+Figure 6,L7,Figure 6B,Cell viability,Methotrexate,153.6479,,
+Figure 6,M7,Figure 6B,Cell viability,Methotrexate,155.4535,,
+Figure 6,N7,Figure 6B,Cell viability,Methotrexate,136.3141,,
+Figure 6,O7,Figure 6B,Cell viability,Methotrexate,127.7917,,
+Figure 6,P7,Figure 6B,Cell viability,Methotrexate,122.3748,,
+Figure 6,Q7,Figure 6B,Cell viability,Pargyline,96.22971,,
+Figure 6,R7,Figure 6B,Cell viability,Pargyline,145.7033,,
+Figure 6,S7,Figure 6B,Cell viability,Pargyline,81.92931,,
+Figure 6,T7,Figure 6B,Cell viability,Pargyline,103.9577,,
+Figure 6,U7,Figure 6B,Cell viability,Pargyline,86.47944,,
+Figure 6,V7,Figure 6B,Cell viability,Clofibrate,116.4525,,
+Figure 6,W7,Figure 6B,Cell viability,Clofibrate,121.2915,,
+Figure 6,X7,Figure 6B,Cell viability,Clofibrate,75.79025,,
+Figure 6,Y7,Figure 6B,Cell viability,Clofibrate,134.5086,,
+Figure 6,Z7,Figure 6B,Cell viability,Clofibrate,116.5969,,
+Figure 6,AA7,Figure 6B,Cell viability,Brinzolamide,99.98536,,
+Figure 6,AB7,Figure 6B,Cell viability,Brinzolamide,65.67888,,
+Figure 6,AC7,Figure 6B,Cell viability,Brinzolamide,89.51286,,
+Figure 6,AD7,Figure 6B,Cell viability,Brinzolamide,69.29008,,
+Figure 6,AE7,Figure 6B,Cell viability,Brinzolamide,128.514,,
+Figure 6,AF7,Figure 6B,Cell viability,Anagrelide,87.34614,,
+Figure 6,AG7,Figure 6B,Cell viability,Anagrelide,88.06837,,
+Figure 6,AH7,Figure 6B,Cell viability,Anagrelide,130.5363,,
+Figure 6,AI7,Figure 6B,Cell viability,Anagrelide,122.0137,,
+Figure 6,AJ7,Figure 6B,Cell viability,Anagrelide,105.6188,,
+Figure 6,AK7,Figure 6B,Cell viability,Cilostazol,147.87,,
+Figure 6,AL7,Figure 6B,Cell viability,Cilostazol,146.7866,,
+Figure 6,AM7,Figure 6B,Cell viability,Cilostazol,85.03496,,
+Figure 6,AN7,Figure 6B,Cell viability,Cilostazol,67.8456,,
+Figure 6,AO7,Figure 6B,Cell viability,Cilostazol,68.42339,,
+Figure 6,AP7,Figure 6B,Cell viability,Clofibric acid,141.8754,,
+Figure 6,AQ7,Figure 6B,Cell viability,Clofibric acid,173.654,,
+Figure 6,AR7,Figure 6B,Cell viability,Clofibric acid,85.03496,,
+Figure 6,AS7,Figure 6B,Cell viability,Clofibric acid,137.5419,,
+Figure 6,AT7,Figure 6B,Cell viability,Clofibric acid,133.2084,,
+Figure 6,AU7,Figure 6B,Cell viability,Fenofibrate,153.7924,,
+Figure 6,AV7,Figure 6B,Cell viability,Fenofibrate,138.4809,,
+Figure 6,AW7,Figure 6B,Cell viability,Fenofibrate,95.14635,,
+Figure 6,AX7,Figure 6B,Cell viability,Fenofibrate,116.9581,,
+Figure 6,AY7,Figure 6B,Cell viability,Fenofibrate,108.5078,,
+Figure 6,AZ7,Figure 6B,Cell viability,Phenylindione,161.7371,,
+Figure 6,BA7,Figure 6B,Cell viability,Phenylindione,66.04,,
+Figure 6,BB7,Figure 6B,Cell viability,Phenylindione,122.736,,
+Figure 6,BC7,Figure 6B,Cell viability,Phenylindione,106.7022,,
+Figure 6,BD7,Figure 6B,Cell viability,Phenylindione,110.819,,
+Figure 6,BE7,Figure 6B,Cell viability,Dorzolamide hydrochloride,102.1521,,
+Figure 6,BF7,Figure 6B,Cell viability,Dorzolamide hydrochloride,131.764,,
+Figure 6,BG7,Figure 6B,Cell viability,Dorzolamide hydrochloride,112.8412,,
+Figure 6,BH7,Figure 6B,Cell viability,Dorzolamide hydrochloride,96.95195,,
+Figure 6,BI7,Figure 6B,Cell viability,Dorzolamide hydrochloride,130.6807,,
+Figure 6,BJ7,Figure 6B,Cell viability,Mafenide hydrochloride,48.56175,,
+Figure 6,BK7,Figure 6B,Cell viability,Mafenide hydrochloride,60.83985,,
+Figure 6,BL7,Figure 6B,Cell viability,Mafenide hydrochloride,73.11797,,
+Figure 6,BM7,Figure 6B,Cell viability,Mafenide hydrochloride,46.39501,,
+Figure 6,BN7,Figure 6B,Cell viability,Mafenide hydrochloride,52.53407,,
+Figure 6,BO7,Figure 6B,Cell viability,Sildenafil citrate,74.92357,,
+Figure 6,BP7,Figure 6B,Cell viability,Sildenafil citrate,59.90094,,
+Figure 6,BQ7,Figure 6B,Cell viability,Sildenafil citrate,92.40182,,
+Figure 6,BR7,Figure 6B,Cell viability,Sildenafil citrate,77.81254,,
+Figure 6,BS7,Figure 6B,Cell viability,Sildenafil citrate,108.2912,,
+Figure 6,BT7,Figure 6B,Cell viability,Milrinone,106.4855,,
+Figure 6,BU7,Figure 6B,Cell viability,Milrinone,99.98536,,
+Figure 6,BV7,Figure 6B,Cell viability,Milrinone,75.64581,,
+Figure 6,BW7,Figure 6B,Cell viability,Milrinone,68.92896,,
+Figure 6,BX7,Figure 6B,Cell viability,Milrinone,131.0417,,
+Figure 6,BY7,Figure 6B,Cell viability,Lovastatin,70.37345,,
+Figure 6,BZ7,Figure 6B,Cell viability,Lovastatin,117.1747,,
+Figure 6,CA7,Figure 6B,Cell viability,Lovastatin,113.7079,,
+Figure 6,CB7,Figure 6B,Cell viability,Lovastatin,74.56245,,
+Figure 6,CC7,Figure 6B,Cell viability,Lovastatin,118.9804,,
+Figure 6,CD7,Figure 6B,Cell viability,Benzthiazide,61.34543,,
+Figure 6,CE7,Figure 6B,Cell viability,Benzthiazide,85.17941,,
+Figure 6,CF7,Figure 6B,Cell viability,Benzthiazide,86.6239,,
+Figure 6,CG7,Figure 6B,Cell viability,Benzthiazide,104.8966,,
+Figure 6,CH7,Figure 6B,Cell viability,Benzthiazide,73.47909,,
+Figure 6,CI7,Figure 6B,Cell viability,Acetazolamide,110.0968,,
+Figure 6,CJ7,Figure 6B,Cell viability,Acetazolamide,94.4241,,
+Figure 6,CK7,Figure 6B,Cell viability,Acetazolamide,98.902,,
+Figure 6,CL7,Figure 6B,Cell viability,Acetazolamide,86.26277,,
+Figure 6,CM7,Figure 6B,Cell viability,Acetazolamide,79.40148,,
+Figure 6,CN7,Figure 6B,Cell viability,L(-)-Carnitine,93.34074,,
+Figure 6,CO7,Figure 6B,Cell viability,L(-)-Carnitine,136.8197,,
+Figure 6,CP7,Figure 6B,Cell viability,L(-)-Carnitine,180.732,,
+Figure 6,CQ7,Figure 6B,Cell viability,L(-)-Carnitine,195.3213,,
+Figure 6,CR7,Figure 6B,Cell viability,L(-)-Carnitine,226.3777,,
+Figure 6,CS7,Figure 6B,Cell viability,Tadalafil,91.89626,,
+Figure 6,CT7,Figure 6B,Cell viability,Tadalafil,128.7306,,
+Figure 6,CU7,Figure 6B,Cell viability,Tadalafil,136.6753,,
+Figure 6,CV7,Figure 6B,Cell viability,Tadalafil,144.4033,,
+Figure 6,CW7,Figure 6B,Cell viability,Tadalafil,158.1258,,
+Figure 6,CX7,Figure 6B,Cell viability,Pravastatin sodium,95.14635,,
+Figure 6,CY7,Figure 6B,Cell viability,Pravastatin sodium,110.4579,,
+Figure 6,CZ7,Figure 6B,Cell viability,Pravastatin sodium,82.14599,,
+Figure 6,DA7,Figure 6B,Cell viability,Pravastatin sodium,80.12372,,
+Figure 6,DB7,Figure 6B,Cell viability,Pravastatin sodium,97.31307,,
+Figure 6,DC7,Figure 6B,Cell viability,Hydralazine hydrochloride,87.5628,,
+Figure 6,DD7,Figure 6B,Cell viability,Hydralazine hydrochloride,63.87327,,
+Figure 6,DE7,Figure 6B,Cell viability,Hydralazine hydrochloride,57.37309,,
+Figure 6,DF7,Figure 6B,Cell viability,Hydralazine hydrochloride,57.22864,,
+Figure 6,DG7,Figure 6B,Cell viability,Hydralazine hydrochloride,56.14528,,
+Figure 6,DH7,Figure 6B,Cell viability,Chlorothiazide,164.626,,
+Figure 6,DI7,Figure 6B,Cell viability,Chlorothiazide,85.90165,,
+Figure 6,DJ7,Figure 6B,Cell viability,Chlorothiazide,138.842,,
+Figure 6,DK7,Figure 6B,Cell viability,Chlorothiazide,71.09568,,
+Figure 6,DL7,Figure 6B,Cell viability,Chlorothiazide,78.89589,,
+Figure 6,DM7,Figure 6B,Cell viability,Methocarbamol,110.819,,
+Figure 6,DN7,Figure 6B,Cell viability,Methocarbamol,82.86823,,
+Figure 6,DO7,Figure 6B,Cell viability,Methocarbamol,130.1751,,
+Figure 6,DP7,Figure 6B,Cell viability,Methocarbamol,92.04071,,
+Figure 6,DQ7,Figure 6B,Cell viability,Methocarbamol,109.5912,,
+Figure 6,DR7,Figure 6B,Cell viability,Aminophylline,127.4306,,
+Figure 6,DS7,Figure 6B,Cell viability,Aminophylline,46.17834,,
+Figure 6,DT7,Figure 6B,Cell viability,Aminophylline,70.73457,,
+Figure 6,DU7,Figure 6B,Cell viability,Aminophylline,67.12336,,
+Figure 6,DV7,Figure 6B,Cell viability,Aminophylline,51.95627,,
+Figure 6,DW7,Figure 6B,Cell viability,Rosuvastatin,198.9325,,
+Figure 6,DX7,Figure 6B,Cell viability,Rosuvastatin,66.04,,
+Figure 6,DY7,Figure 6B,Cell viability,Rosuvastatin,188.8211,,
+Figure 6,DZ7,Figure 6B,Cell viability,Rosuvastatin,122.3748,,
+Figure 6,EA7,Figure 6B,Cell viability,Rosuvastatin,115.1524,,
+Figure 6,EB7,Figure 6B,Cell viability,Beta-Carotene,246.6005,,
+Figure 6,EC7,Figure 6B,Cell viability,Beta-Carotene,182.6821,,
+Figure 6,ED7,Figure 6B,Cell viability,Beta-Carotene,64.95664,,
+Figure 6,EE7,Figure 6B,Cell viability,Beta-Carotene,92.6185,,
+Figure 6,EF7,Figure 6B,Cell viability,Beta-Carotene,167.7317,,
+Figure 6,EG7,Figure 6B,Cell viability,Pargyline hydrochloride,66.04,,
+Figure 6,EH7,Figure 6B,Cell viability,Pargyline hydrochloride,81.42374,,
+Figure 6,EI7,Figure 6B,Cell viability,Pargyline hydrochloride,124.036,,
+Figure 6,EJ7,Figure 6B,Cell viability,Pargyline hydrochloride,87.5628,,
+Figure 6,EK7,Figure 6B,Cell viability,Pargyline hydrochloride,80.70151,,
+Figure 6,EL7,Figure 6B,Cell viability,Dypyridamole,68.78452,,
+Figure 6,EM7,Figure 6B,Cell viability,Dypyridamole,189.5433,,
+Figure 6,EN7,Figure 6B,Cell viability,Dypyridamole,53.25632,,
+Figure 6,EO7,Figure 6B,Cell viability,Dypyridamole,75.06802,,
+Figure 6,EP7,Figure 6B,Cell viability,Dypyridamole,62.64546,,
+Figure 6,EQ7,Figure 6B,Cell viability,Atorvastatin Calcium,97.6742,,
+Figure 6,ER7,Figure 6B,Cell viability,Atorvastatin Calcium,80.48483,,
+Figure 6,ES7,Figure 6B,Cell viability,Atorvastatin Calcium,82.65156,,
+Figure 6,ET7,Figure 6B,Cell viability,Atorvastatin Calcium,55.20637,,
+Figure 6,EU7,Figure 6B,Cell viability,Atorvastatin Calcium,59.75649,,
+Figure 6,EV7,Figure 6B,Cell viability,Methazolamide,168.2372,,
+Figure 6,EW7,Figure 6B,Cell viability,Methazolamide,56.14528,,
+Figure 6,EX7,Figure 6B,Cell viability,Methazolamide,70.95124,,
+Figure 6,EY7,Figure 6B,Cell viability,Methazolamide,55.42304,,
+Figure 6,EZ7,Figure 6B,Cell viability,Methazolamide,48.92286,,
+Figure 6,FA7,Figure 6B,Cell viability,Apixaban,72.75684,,
+Figure 6,FB7,Figure 6B,Cell viability,Apixaban,94.20743,,
+Figure 6,FC7,Figure 6B,Cell viability,Apixaban,48.56175,,
+Figure 6,FD7,Figure 6B,Cell viability,Apixaban,57.01197,,
+Figure 6,FE7,Figure 6B,Cell viability,Apixaban,43.65049,,
+Figure 6,FF7,Figure 6B,Cell viability,Fluvastatin sodium salt,105.4022,,
+Figure 6,FG7,Figure 6B,Cell viability,Fluvastatin sodium salt,94.4241,,
+Figure 6,FH7,Figure 6B,Cell viability,Fluvastatin sodium salt,77.23474,,
+Figure 6,FI7,Figure 6B,Cell viability,Fluvastatin sodium salt,71.31237,,
+Figure 6,FJ7,Figure 6B,Cell viability,Fluvastatin sodium salt,135.3753,,
+Figure 6,FK7,Figure 6B,Cell viability,Roflumilast,66.40111,,
+Figure 6,FL7,Figure 6B,Cell viability,Roflumilast,124.5416,,
+Figure 6,FM7,Figure 6B,Cell viability,Roflumilast,116.5969,,
+Figure 6,FN7,Figure 6B,Cell viability,Roflumilast,75.28469,,
+Figure 6,FO7,Figure 6B,Cell viability,Roflumilast,62.64546,,
+Figure 6,B11,Figure 6E,sham,Placebo,4.06,,
+Figure 6,C11,Figure 6E,sham,Placebo,3.92,,
+Figure 6,D11,Figure 6E,sham,Placebo,3.91,,
+Figure 6,E11,Figure 6E,sham,Placebo,4.32,,
+Figure 6,M11,Figure 6E,sham,MTX,3.86,,
+Figure 6,N11,Figure 6E,sham,MTX,3.42,,
+Figure 6,O11,Figure 6E,sham,MTX,3.85,,
+Figure 6,P11,Figure 6E,sham,MTX,3.66,,
+Figure 6,Q11,Figure 6E,sham,MTX,3.41,,
+Figure 6,B12,Figure 6E,TAC,Placebo,7.01,,
+Figure 6,C12,Figure 6E,TAC,Placebo,9.75,,
+Figure 6,D12,Figure 6E,TAC,Placebo,8.78,,
+Figure 6,E12,Figure 6E,TAC,Placebo,6.41,,
+Figure 6,F12,Figure 6E,TAC,Placebo,7.62,,
+Figure 6,M12,Figure 6E,TAC,MTX,5.78,,
+Figure 6,N12,Figure 6E,TAC,MTX,4.71,,
+Figure 6,O12,Figure 6E,TAC,MTX,5.58,,
+Figure 6,P12,Figure 6E,TAC,MTX,6.74,,
+Figure 6,Q12,Figure 6E,TAC,MTX,6.43,,
+Figure 6,B16,Figure 6H,Nppa,sham+Placedo,1.108307,,
+Figure 6,C16,Figure 6H,Nppa,sham+Placedo,0.939163,,
+Figure 6,D16,Figure 6H,Nppa,sham+Placedo,0.960725,,
+Figure 6,E16,Figure 6H,Nppa,sham+MTX,1.078655,,
+Figure 6,F16,Figure 6H,Nppa,sham+MTX,0.986275,,
+Figure 6,G16,Figure 6H,Nppa,sham+MTX,1.816753,,
+Figure 6,H16,Figure 6H,Nppa,TAC+Placedo,7.388808,,
+Figure 6,I16,Figure 6H,Nppa,TAC+Placedo,4.405287,,
+Figure 6,J16,Figure 6H,Nppa,TAC+Placedo,5.535782,,
+Figure 6,K16,Figure 6H,Nppa,TAC+MTX,2.090567,,
+Figure 6,L16,Figure 6H,Nppa,TAC+MTX,2.136352,,
+Figure 6,M16,Figure 6H,Nppa,TAC+MTX,2.13069325,,
+Figure 6,B17,Figure 6H,Nppb,sham+Placedo,0.946243,,
+Figure 6,C17,Figure 6H,Nppb,sham+Placedo,1.086946,,
+Figure 6,D17,Figure 6H,Nppb,sham+Placedo,0.972275,,
+Figure 6,E17,Figure 6H,Nppb,sham+MTX,1.994116,,
+Figure 6,F17,Figure 6H,Nppb,sham+MTX,0.932219,,
+Figure 6,G17,Figure 6H,Nppb,sham+MTX,1.552922,,
+Figure 6,H17,Figure 6H,Nppb,TAC+Placedo,5.143385,,
+Figure 6,I17,Figure 6H,Nppb,TAC+Placedo,4.714301,,
+Figure 6,J17,Figure 6H,Nppb,TAC+Placedo,7.05307,,
+Figure 6,K17,Figure 6H,Nppb,TAC+MTX,1.90143,,
+Figure 6,L17,Figure 6H,Nppb,TAC+MTX,2.338871,,
+Figure 6,M17,Figure 6H,Nppb,TAC+MTX,2.84777799,,
+Figure 6,B21,Figure 6I,miR-27b,sham+Placedo,1.013405,,
+Figure 6,C21,Figure 6I,miR-27b,sham+Placedo,1.005103,,
+Figure 6,D21,Figure 6I,miR-27b,sham+Placedo,0.981762,,
+Figure 6,E21,Figure 6I,miR-27b,sham+MTX,1.136813,,
+Figure 6,F21,Figure 6I,miR-27b,sham+MTX,0.604157,,
+Figure 6,G21,Figure 6I,miR-27b,sham+MTX,0.873491,,
+Figure 6,H21,Figure 6I,miR-27b,TAC+Placedo,1.623438,,
+Figure 6,I21,Figure 6I,miR-27b,TAC+Placedo,1.759624,,
+Figure 6,J21,Figure 6I,miR-27b,TAC+Placedo,1.440517,,
+Figure 6,K21,Figure 6I,miR-27b,TAC+MTX,0.704528,,
+Figure 6,L21,Figure 6I,miR-27b,TAC+MTX,0.703129,,
+Figure 6,M21,Figure 6I,miR-27b,TAC+MTX,1.104338,,
+Figure S1,B3,Figure S1A,sham,Hif1α f/f,57,,
+Figure S1,C3,Figure S1A,sham,Hif1α f/f,49.1,,
+Figure S1,D3,Figure S1A,sham,Hif1α f/f,57.2,,
+Figure S1,E3,Figure S1A,sham,Hif1α f/f,47.3,,
+Figure S1,F3,Figure S1A,sham,Hif1α f/f,53.4,,
+Figure S1,G3,Figure S1A,sham,Hif1α cKO,52.7,,
+Figure S1,H3,Figure S1A,sham,Hif1α cKO,64.3,,
+Figure S1,I3,Figure S1A,sham,Hif1α cKO,39.9,,
+Figure S1,J3,Figure S1A,sham,Hif1α cKO,49.2,,
+Figure S1,K3,Figure S1A,sham,Hif1α cKO,52.8,,
+Figure S1,B4,Figure S1A,TAC,Hif1α f/f,45.7,,
+Figure S1,C4,Figure S1A,TAC,Hif1α f/f,37,,
+Figure S1,D4,Figure S1A,TAC,Hif1α f/f,38.1,,
+Figure S1,E4,Figure S1A,TAC,Hif1α f/f,45.4,,
+Figure S1,F4,Figure S1A,TAC,Hif1α f/f,33.9,,
+Figure S1,G4,Figure S1A,TAC,Hif1α cKO,58.1,,
+Figure S1,H4,Figure S1A,TAC,Hif1α cKO,67.7,,
+Figure S1,I4,Figure S1A,TAC,Hif1α cKO,67.7,,
+Figure S1,J4,Figure S1A,TAC,Hif1α cKO,61.6,,
+Figure S1,K4,Figure S1A,TAC,Hif1α cKO,55.9,,
+Figure S1,A8,Figure S1B,,Vhl f/f,66.4,,
+Figure S1,B8,Figure S1B,,Vhl cKO,44.8,,
+Figure S1,A9,Figure S1B,,Vhl f/f,65.1,,
+Figure S1,B9,Figure S1B,,Vhl cKO,46.3,,
+Figure S1,A10,Figure S1B,,Vhl f/f,48.5,,
+Figure S1,B10,Figure S1B,,Vhl cKO,39.5,,
+Figure S1,A11,Figure S1B,,Vhl f/f,62.3,,
+Figure S1,B11,Figure S1B,,Vhl cKO,53,,
+Figure S1,A12,Figure S1B,,Vhl f/f,55.2,,
+Figure S1,B12,Figure S1B,,Vhl cKO,26.3,,
+Figure S1,A16,Figure S1C,,Mock,1.05469609,,
+Figure S1,B16,Figure S1C,,,0.98760906,,
+Figure S1,C16,Figure S1C,,,0.993108,,
+Figure S1,D16,Figure S1C,,,0.95938119,,
+Figure S1,E16,Figure S1C,,,1.00520566,,
+Figure S1,F16,Figure S1C,,T3,1.72596175,,
+Figure S1,G16,Figure S1C,,T3,1.6286388,,
+Figure S1,H16,Figure S1C,,T3,1.68997253,,
+Figure S1,I16,Figure S1C,,T3,1.78425414,,
+Figure S1,J16,Figure S1C,,T3,1.86535661,,
+Figure S1,B20,Figure S1D,Aopep,mock,1.10309287,,
+Figure S1,C20,Figure S1D,Aopep,mock,1.00315402,,
+Figure S1,D20,Figure S1D,Aopep,mock,0.8613805,,
+Figure S1,E20,Figure S1D,Aopep,mock,1.132135,,
+Figure S1,F20,Figure S1D,Aopep,mock,0.90071,,
+Figure S1,G20,Figure S1D,Aopep,T3,1.98341811,,
+Figure S1,H20,Figure S1D,Aopep,T3,1.860381,,
+Figure S1,I20,Figure S1D,Aopep,T3,2.28807553,,
+Figure S1,J20,Figure S1D,Aopep,T3,2.14969901,,
+Figure S1,K20,Figure S1D,Aopep,T3,2.76376935,,
+Figure S1,B24,Figure S1E,miR-27b,mock,0.953261,Figure S1!B24,0
+Figure S1,C24,Figure S1E,miR-27b,mock,0.845379,Figure S1!B24,1
+Figure S1,D24,Figure S1E,miR-27b,mock,1.03669,Figure S1!B24,2
+Figure S1,E24,Figure S1E,miR-27b,mock,1.000233,Figure S1!B24,3
+Figure S1,F24,Figure S1E,miR-27b,mock,1.164437,Figure S1!B24,4
+Figure S1,G24,Figure S1E,miR-27b,T3,2.024049,Figure S1!G24,0
+Figure S1,H24,Figure S1E,miR-27b,T3,1.91019,Figure S1!G24,1
+Figure S1,I24,Figure S1E,miR-27b,T3,1.832847,Figure S1!G24,2
+Figure S1,J24,Figure S1E,miR-27b,T3,2.055873,Figure S1!G24,3
+Figure S1,K24,Figure S1E,miR-27b,T3,1.961899,Figure S1!G24,4
+Figure S1,B25,Figure S1E,mirR-23b,mock,1.027478,Figure S1!B25,0
+Figure S1,C25,Figure S1E,mirR-23b,mock,1.062663,Figure S1!B25,1
+Figure S1,D25,Figure S1E,mirR-23b,mock,1.046714,Figure S1!B25,2
+Figure S1,E25,Figure S1E,mirR-23b,mock,0.870701,Figure S1!B25,3
+Figure S1,F25,Figure S1E,mirR-23b,mock,0.992445,Figure S1!B25,4
+Figure S1,G25,Figure S1E,mirR-23b,T3,0.937919,Figure S1!G25,0
+Figure S1,H25,Figure S1E,mirR-23b,T3,0.741005,Figure S1!G25,1
+Figure S1,I25,Figure S1E,mirR-23b,T3,0.884969,Figure S1!G25,2
+Figure S1,J25,Figure S1E,mirR-23b,T3,0.7481,Figure S1!G25,3
+Figure S1,K25,Figure S1E,mirR-23b,T3,1.025115,Figure S1!G25,4
+Figure S1,B26,Figure S1E,miR-24,mock,1.082061,Figure S1!B26,0
+Figure S1,C26,Figure S1E,miR-24,mock,0.948596,Figure S1!B26,1
+Figure S1,D26,Figure S1E,miR-24,mock,1.030281,Figure S1!B26,2
+Figure S1,E26,Figure S1E,miR-24,mock,0.988771,Figure S1!B26,3
+Figure S1,F26,Figure S1E,miR-24,mock,0.95029,Figure S1!B26,4
+Figure S1,G26,Figure S1E,miR-24,T3,0.995085,Figure S1!G26,0
+Figure S1,H26,Figure S1E,miR-24,T3,1.103483,Figure S1!G26,1
+Figure S1,I26,Figure S1E,miR-24,T3,0.772438,Figure S1!G26,2
+Figure S1,J26,Figure S1E,miR-24,T3,0.939284,Figure S1!G26,3
+Figure S1,K26,Figure S1E,miR-24,T3,1.017654,Figure S1!G26,4
+Figure S1,B30,Figure S1F,miR-27b,mock,1.055418,Figure S1!B30,0
+Figure S1,C30,Figure S1F,miR-27b,mock,1.088561,Figure S1!B30,1
+Figure S1,D30,Figure S1F,miR-27b,mock,0.855979,Figure S1!B30,2
+Figure S1,E30,Figure S1F,miR-27b,mock,1.02335,Figure S1!B30,3
+Figure S1,F30,Figure S1F,miR-27b,mock,0.976691,Figure S1!B30,4
+Figure S1,G30,Figure S1F,miR-27b,T3,1.852424,Figure S1!G30,0
+Figure S1,H30,Figure S1F,miR-27b,T3,1.926471,Figure S1!G30,1
+Figure S1,I30,Figure S1F,miR-27b,T3,1.997155,Figure S1!G30,2
+Figure S1,J30,Figure S1F,miR-27b,T3,1.636316,Figure S1!G30,3
+Figure S1,K30,Figure S1F,miR-27b,T3,2.211115,Figure S1!G30,4
+Figure S1,B31,Figure S1F,mirR-23b,mock,1.032343,Figure S1!B31,0
+Figure S1,C31,Figure S1F,mirR-23b,mock,0.886664,Figure S1!B31,1
+Figure S1,D31,Figure S1F,mirR-23b,mock,1.171487,Figure S1!B31,2
+Figure S1,E31,Figure S1F,mirR-23b,mock,1.000683,Figure S1!B31,3
+Figure S1,F31,Figure S1F,mirR-23b,mock,0.908823,Figure S1!B31,4
+Figure S1,G31,Figure S1F,mirR-23b,T3,0.943504,Figure S1!G31,0
+Figure S1,H31,Figure S1F,mirR-23b,T3,1.144588,Figure S1!G31,1
+Figure S1,I31,Figure S1F,mirR-23b,T3,1.329784,Figure S1!G31,2
+Figure S1,J31,Figure S1F,mirR-23b,T3,1.026227,Figure S1!G31,3
+Figure S1,K31,Figure S1F,mirR-23b,T3,0.651785,Figure S1!G31,4
+Figure S1,B32,Figure S1F,miR-24,mock,0.976808,Figure S1!B32,0
+Figure S1,C32,Figure S1F,miR-24,mock,1.004738,Figure S1!B32,1
+Figure S1,D32,Figure S1F,miR-24,mock,0.938924,Figure S1!B32,2
+Figure S1,E32,Figure S1F,miR-24,mock,0.931049,Figure S1!B32,3
+Figure S1,F32,Figure S1F,miR-24,mock,1.148481,Figure S1!B32,4
+Figure S1,G32,Figure S1F,miR-24,T3,1.449718,Figure S1!G32,0
+Figure S1,H32,Figure S1F,miR-24,T3,0.729428,Figure S1!G32,1
+Figure S1,I32,Figure S1F,miR-24,T3,1.193659,Figure S1!G32,2
+Figure S1,J32,Figure S1F,miR-24,T3,0.957535,Figure S1!G32,3
+Figure S1,K32,Figure S1F,miR-24,T3,1.110069,Figure S1!G32,4
+Figure S1,B36,Figure S1G,Hif1α,mock + nsRNA,1.093801,Figure S1!B36,0
+Figure S1,C36,Figure S1G,Hif1α,mock + nsRNA,0.961154,Figure S1!B36,1
+Figure S1,D36,Figure S1G,Hif1α,mock + nsRNA,0.945045,Figure S1!B36,2
+Figure S1,E36,Figure S1G,Hif1α,mock + shHif1α,0.417386,Figure S1!E36,0
+Figure S1,F36,Figure S1G,Hif1α,mock + shHif1α,0.433473,Figure S1!E36,1
+Figure S1,G36,Figure S1G,Hif1α,mock + shHif1α,0.481291,Figure S1!E36,2
+Figure S1,H36,Figure S1G,Hif1α,T3 + nsRNA,1.420424,Figure S1!H36,0
+Figure S1,I36,Figure S1G,Hif1α,T3 + nsRNA,2.098088,Figure S1!H36,1
+Figure S1,J36,Figure S1G,Hif1α,T3 + nsRNA,2.058826,Figure S1!H36,2
+Figure S1,K36,Figure S1G,Hif1α,T3 + shHif1α,0.366482,Figure S1!K36,0
+Figure S1,L36,Figure S1G,Hif1α,T3 + shHif1α,0.316471,Figure S1!K36,1
+Figure S1,M36,Figure S1G,Hif1α,T3 + shHif1α,0.339338,Figure S1!K36,2
+Figure S1,B37,Figure S1G,miR-27b,mock + nsRNA,1.14004,Figure S1!B37,0
+Figure S1,C37,Figure S1G,miR-27b,mock + nsRNA,0.880141,Figure S1!B37,1
+Figure S1,D37,Figure S1G,miR-27b,mock + nsRNA,0.979819,Figure S1!B37,2
+Figure S1,E37,Figure S1G,miR-27b,mock + shHif1α,0.687448,Figure S1!E37,0
+Figure S1,F37,Figure S1G,miR-27b,mock + shHif1α,0.362153,Figure S1!E37,1
+Figure S1,G37,Figure S1G,miR-27b,mock + shHif1α,0.625694,Figure S1!E37,2
+Figure S1,H37,Figure S1G,miR-27b,T3 + nsRNA,1.873964,Figure S1!H37,0
+Figure S1,I37,Figure S1G,miR-27b,T3 + nsRNA,1.687089,Figure S1!H37,1
+Figure S1,J37,Figure S1G,miR-27b,T3 + nsRNA,2.804519,Figure S1!H37,2
+Figure S1,K37,Figure S1G,miR-27b,T3 + shHif1α,0.661764,Figure S1!K37,0
+Figure S1,L37,Figure S1G,miR-27b,T3 + shHif1α,0.815276,Figure S1!K37,1
+Figure S1,M37,Figure S1G,miR-27b,T3 + shHif1α,0.756001,Figure S1!K37,2
+Figure S1,B38,Figure S1G,Slc2a1,mock + nsRNA,0.781481,Figure S1!B38,0
+Figure S1,C38,Figure S1G,Slc2a1,mock + nsRNA,1.234315,Figure S1!B38,1
+Figure S1,D38,Figure S1G,Slc2a1,mock + nsRNA,0.984204,Figure S1!B38,2
+Figure S1,E38,Figure S1G,Slc2a1,mock + shHif1α,0.806933,Figure S1!E38,0
+Figure S1,F38,Figure S1G,Slc2a1,mock + shHif1α,0.993564,Figure S1!E38,1
+Figure S1,G38,Figure S1G,Slc2a1,mock + shHif1α,1.575163,Figure S1!E38,2
+Figure S1,H38,Figure S1G,Slc2a1,T3 + nsRNA,1.948454,Figure S1!H38,0
+Figure S1,I38,Figure S1G,Slc2a1,T3 + nsRNA,3.382063,Figure S1!H38,1
+Figure S1,J38,Figure S1G,Slc2a1,T3 + nsRNA,3.019632,Figure S1!H38,2
+Figure S1,K38,Figure S1G,Slc2a1,T3 + shHif1α,0.975964,Figure S1!K38,0
+Figure S1,L38,Figure S1G,Slc2a1,T3 + shHif1α,1.035094,Figure S1!K38,1
+Figure S1,M38,Figure S1G,Slc2a1,T3 + shHif1α,0.950667,Figure S1!K38,2
+Figure S1,B39,Figure S1G,Vegfa,mock + nsRNA,0.950247,Figure S1!B39,0
+Figure S1,C39,Figure S1G,Vegfa,mock + nsRNA,1.226843,Figure S1!B39,1
+Figure S1,D39,Figure S1G,Vegfa,mock + nsRNA,0.822911,Figure S1!B39,2
+Figure S1,E39,Figure S1G,Vegfa,mock + shHif1α,0.5842,Figure S1!E39,0
+Figure S1,F39,Figure S1G,Vegfa,mock + shHif1α,0.635434,Figure S1!E39,1
+Figure S1,G39,Figure S1G,Vegfa,mock + shHif1α,0.623804,Figure S1!E39,2
+Figure S1,H39,Figure S1G,Vegfa,T3 + nsRNA,1.730351,Figure S1!H39,0
+Figure S1,I39,Figure S1G,Vegfa,T3 + nsRNA,2.088805,Figure S1!H39,1
+Figure S1,J39,Figure S1G,Vegfa,T3 + nsRNA,3.013757,Figure S1!H39,2
+Figure S1,K39,Figure S1G,Vegfa,T3 + shHif1α,1.014758,Figure S1!K39,0
+Figure S1,L39,Figure S1G,Vegfa,T3 + shHif1α,0.999592,Figure S1!K39,1
+Figure S1,M39,Figure S1G,Vegfa,T3 + shHif1α,0.853578,Figure S1!K39,2
+Figure S3,B3,Figure S3B,empty,scrLNA,5.06,,
+Figure S3,C3,Figure S3B,empty,scrLNA,7.3,,
+Figure S3,D3,Figure S3B,empty,scrLNA,6.8,,
+Figure S3,E3,Figure S3B,empty,mirR-27b-5p LNA,4.3,,
+Figure S3,F3,Figure S3B,empty,mirR-27b-5p LNA,5,,
+Figure S3,G3,Figure S3B,empty,mirR-27b-5p LNA,6.1,,
+Figure S3,B4,Figure S3B,HIF1αΔODD,scrLNA,10.21,,
+Figure S3,C4,Figure S3B,HIF1αΔODD,scrLNA,13.4,,
+Figure S3,D4,Figure S3B,HIF1αΔODD,scrLNA,10.56,,
+Figure S3,E4,Figure S3B,HIF1αΔODD,mirR-27b-5p LNA,7.96,,
+Figure S3,F4,Figure S3B,HIF1αΔODD,mirR-27b-5p LNA,7.45,,
+Figure S3,G4,Figure S3B,HIF1αΔODD,mirR-27b-5p LNA,5.47,,
+Figure S3,A8,Figure S3D,,mock,4.65,,
+Figure S3,B8,Figure S3D,,miR-27b,6.93,,
+Figure S3,C8,Figure S3D,,ATP5A1,4.48,,
+Figure S3,D8,Figure S3D,,miR-27b+ATP5A1,2.99,,
+Figure S3,A9,Figure S3D,,mock,3.17,,
+Figure S3,B9,Figure S3D,,miR-27b,9.04,,
+Figure S3,C9,Figure S3D,,ATP5A1,4.23,,
+Figure S3,D9,Figure S3D,,miR-27b+ATP5A1,4.52,,
+Figure S3,A10,Figure S3D,,mock,5.34,,
+Figure S3,B10,Figure S3D,,miR-27b,6.97,,
+Figure S3,C10,Figure S3D,,ATP5A1,5.86,,
+Figure S3,D10,Figure S3D,,miR-27b+ATP5A1,3.6,,
+Figure S3,B14,Figure S3F,empty,scrLNA,2.985074627,,
+Figure S3,C14,Figure S3F,empty,scrLNA,7.407407407,,
+Figure S3,D14,Figure S3F,empty,scrLNA,6.557377049,,
+Figure S3,E14,Figure S3F,empty,scrLNA,3.225806452,,
+Figure S3,F14,Figure S3F,empty,scrLNA,5.479452055,,
+Figure S3,H14,Figure S3F,empty,miR-27b-5p LNA,3.75,,
+Figure S3,I14,Figure S3F,empty,miR-27b-5p LNA,5,,
+Figure S3,J14,Figure S3F,empty,miR-27b-5p LNA,4.08163265,,
+Figure S3,K14,Figure S3F,empty,miR-27b-5p LNA,5.40540541,,
+Figure S3,L14,Figure S3F,empty,miR-27b-5p LNA,3.61445783,,
+Figure S3,M14,Figure S3F,empty,miR-27b-5p LNA,7.20720721,,
+Figure S3,B15,Figure S3F,HIF1αΔODD,scrLNA,10,,
+Figure S3,C15,Figure S3F,HIF1αΔODD,scrLNA,8.5106383,,
+Figure S3,D15,Figure S3F,HIF1αΔODD,scrLNA,14.2857143,,
+Figure S3,E15,Figure S3F,HIF1αΔODD,scrLNA,9.09090909,,
+Figure S3,F15,Figure S3F,HIF1αΔODD,scrLNA,16.2162162,,
+Figure S3,G15,Figure S3F,HIF1αΔODD,scrLNA,14.1176471,,
+Figure S3,H15,Figure S3F,HIF1αΔODD,miR-27b-5p LNA,4.83870968,,
+Figure S3,I15,Figure S3F,HIF1αΔODD,miR-27b-5p LNA,7.07070707,,
+Figure S3,K15,Figure S3F,HIF1αΔODD,miR-27b-5p LNA,5.88235294,,
+Figure S3,L15,Figure S3F,HIF1αΔODD,miR-27b-5p LNA,3.33333333,,
+Figure S3,M15,Figure S3F,HIF1αΔODD,miR-27b-5p LNA,3.84615385,,
+Figure S3,A19,Figure S3H,,mock,3.22580645,,
+Figure S3,B19,Figure S3H,,miR-27b,12.5,,
+Figure S3,C19,Figure S3H,,ATP5A1,5.81395349,,
+Figure S3,D19,Figure S3H,,miR-27b+ATP5A1,5.88235294,,
+Figure S3,A20,Figure S3H,,mock,4.76190476,,
+Figure S3,B20,Figure S3H,,miR-27b,13.0952381,,
+Figure S3,C20,Figure S3H,,ATP5A1,9.85968034,,
+Figure S3,D20,Figure S3H,,miR-27b+ATP5A1,5.33333333,,
+Figure S3,A21,Figure S3H,,mock,7.89473684,,
+Figure S3,B21,Figure S3H,,miR-27b,18.4615385,,
+Figure S3,C21,Figure S3H,,ATP5A1,6.66666667,,
+Figure S3,D21,Figure S3H,,miR-27b+ATP5A1,5.17241379,,
+Figure S3,A22,Figure S3H,,mock,5.88235294,,
+Figure S3,B22,Figure S3H,,miR-27b,5.66037736,,
+Figure S3,C22,Figure S3H,,ATP5A1,3.57142857,,
+Figure S3,D22,Figure S3H,,miR-27b+ATP5A1,5.55555556,,
+Figure S3,A23,Figure S3H,,mock,4.76190476,,
+Figure S3,B23,Figure S3H,,miR-27b,8,,
+Figure S3,C23,Figure S3H,,ATP5A1,4.83870968,,
+Figure S3,D23,Figure S3H,,miR-27b+ATP5A1,5.71428571,,
+Figure S3,B27,Figure S3I,empty,scrLNA,0.994536,Figure S3!B27,0
+Figure S3,C27,Figure S3I,empty,scrLNA,0.88983,Figure S3!B27,1
+Figure S3,D27,Figure S3I,empty,scrLNA,1.075508,Figure S3!B27,2
+Figure S3,E27,Figure S3I,empty,scrLNA,1.040125,Figure S3!B27,3
+Figure S3,F27,Figure S3I,empty,miR-27b-5p LNA,1.364532,Figure S3!F27,0
+Figure S3,G27,Figure S3I,empty,miR-27b-5p LNA,1.136308,Figure S3!F27,1
+Figure S3,H27,Figure S3I,empty,miR-27b-5p LNA,0.912742,Figure S3!F27,2
+Figure S3,I27,Figure S3I,empty,miR-27b-5p LNA,0.760878,Figure S3!F27,3
+Figure S3,B28,Figure S3I,HIF1αΔODD,scrLNA,1.579732,Figure S3!B28,0
+Figure S3,C28,Figure S3I,HIF1αΔODD,scrLNA,1.419268,Figure S3!B28,1
+Figure S3,D28,Figure S3I,HIF1αΔODD,scrLNA,1.461253,Figure S3!B28,2
+Figure S3,E28,Figure S3I,HIF1αΔODD,scrLNA,1.369108,Figure S3!B28,3
+Figure S3,F28,Figure S3I,HIF1αΔODD,miR-27b-5p LNA,0.833249,Figure S3!F28,0
+Figure S3,G28,Figure S3I,HIF1αΔODD,miR-27b-5p LNA,1.294301,Figure S3!F28,1
+Figure S3,H28,Figure S3I,HIF1αΔODD,miR-27b-5p LNA,1.22688,Figure S3!F28,2
+Figure S3,I28,Figure S3I,HIF1αΔODD,miR-27b-5p LNA,1.185485,Figure S3!F28,3
+Figure S3,A32,Figure S3J,,mock,1.176539,,
+Figure S3,B32,Figure S3J,,miR-27b,1.351331,,
+Figure S3,C32,Figure S3J,,ATP5A1,1.220205,,
+Figure S3,D32,Figure S3J,,miR-27b+ATP5A1,0.696846,,
+Figure S3,A33,Figure S3J,,mock,1.136634,,
+Figure S3,B33,Figure S3J,,miR-27b,1.937248,,
+Figure S3,C33,Figure S3J,,ATP5A1,0.573194,,
+Figure S3,D33,Figure S3J,,miR-27b+ATP5A1,1.016962,,
+Figure S3,A34,Figure S3J,,mock,0.635802,,
+Figure S3,B34,Figure S3J,,miR-27b,2.075749,,
+Figure S3,C34,Figure S3J,,ATP5A1,1.146273,,
+Figure S3,D34,Figure S3J,,miR-27b+ATP5A1,1.110932,,
+Figure S3,A35,Figure S3J,,mock,1.051025,,
+Figure S3,B35,Figure S3J,,miR-27b,1.456221,,
+Figure S3,C35,Figure S3J,,ATP5A1,0.930558,,
+Figure S3,D35,Figure S3J,,miR-27b+ATP5A1,0.762777,,
+Figure S5,B3,Figure S5A,empty,scrLNA,36,,
+Figure S5,C3,Figure S5A,empty,scrLNA,35,,
+Figure S5,D3,Figure S5A,empty,scrLNA,29,,
+Figure S5,E3,Figure S5A,empty,scrLNA,33,,
+Figure S5,F3,Figure S5A,empty,scrLNA,32,,
+Figure S5,G3,Figure S5A,empty,miR-27b-5p LNA,33,,
+Figure S5,H3,Figure S5A,empty,miR-27b-5p LNA,28,,
+Figure S5,I3,Figure S5A,empty,miR-27b-5p LNA,28,,
+Figure S5,J3,Figure S5A,empty,miR-27b-5p LNA,33,,
+Figure S5,K3,Figure S5A,empty,miR-27b-5p LNA,34,,
+Figure S5,L3,Figure S5A,empty,ATP5A1,35,,
+Figure S5,M3,Figure S5A,empty,ATP5A1,30,,
+Figure S5,N3,Figure S5A,empty,ATP5A1,25,,
+Figure S5,O3,Figure S5A,empty,ATP5A1,36,,
+Figure S5,P3,Figure S5A,empty,ATP5A1,33,,
+Figure S5,B4,Figure S5A,HIF1αΔODD,scrLNA,21,,
+Figure S5,C4,Figure S5A,HIF1αΔODD,scrLNA,25,,
+Figure S5,D4,Figure S5A,HIF1αΔODD,scrLNA,24,,
+Figure S5,E4,Figure S5A,HIF1αΔODD,scrLNA,23,,
+Figure S5,F4,Figure S5A,HIF1αΔODD,scrLNA,26,,
+Figure S5,G4,Figure S5A,HIF1αΔODD,miR-27b-5p LNA,29,,
+Figure S5,H4,Figure S5A,HIF1αΔODD,miR-27b-5p LNA,40,,
+Figure S5,I4,Figure S5A,HIF1αΔODD,miR-27b-5p LNA,27,,
+Figure S5,J4,Figure S5A,HIF1αΔODD,miR-27b-5p LNA,38,,
+Figure S5,K4,Figure S5A,HIF1αΔODD,miR-27b-5p LNA,35,,
+Figure S5,L4,Figure S5A,HIF1αΔODD,ATP5A1,31,,
+Figure S5,M4,Figure S5A,HIF1αΔODD,ATP5A1,35,,
+Figure S5,N4,Figure S5A,HIF1αΔODD,ATP5A1,23,,
+Figure S5,O4,Figure S5A,HIF1αΔODD,ATP5A1,29,,
+Figure S5,P4,Figure S5A,HIF1αΔODD,ATP5A1,30,,
+Figure S5,B8,Figure S5B,empty,scrLNA,46,,
+Figure S5,C8,Figure S5B,empty,scrLNA,46,,
+Figure S5,D8,Figure S5B,empty,scrLNA,55,,
+Figure S5,E8,Figure S5B,empty,scrLNA,67,,
+Figure S5,F8,Figure S5B,empty,scrLNA,56,,
+Figure S5,G8,Figure S5B,empty,miR-27b-5p LNA,50,,
+Figure S5,H8,Figure S5B,empty,miR-27b-5p LNA,45,,
+Figure S5,I8,Figure S5B,empty,miR-27b-5p LNA,55,,
+Figure S5,J8,Figure S5B,empty,miR-27b-5p LNA,71,,
+Figure S5,K8,Figure S5B,empty,miR-27b-5p LNA,62,,
+Figure S5,L8,Figure S5B,empty,ATP5A1,38,,
+Figure S5,M8,Figure S5B,empty,ATP5A1,55,,
+Figure S5,N8,Figure S5B,empty,ATP5A1,58,,
+Figure S5,O8,Figure S5B,empty,ATP5A1,61,,
+Figure S5,P8,Figure S5B,empty,ATP5A1,61,,
+Figure S5,B9,Figure S5B,HIF1αΔODD,scrLNA,84,,
+Figure S5,C9,Figure S5B,HIF1αΔODD,scrLNA,89,,
+Figure S5,D9,Figure S5B,HIF1αΔODD,scrLNA,93,,
+Figure S5,E9,Figure S5B,HIF1αΔODD,scrLNA,80,,
+Figure S5,F9,Figure S5B,HIF1αΔODD,scrLNA,72,,
+Figure S5,G9,Figure S5B,HIF1αΔODD,miR-27b-5p LNA,53,,
+Figure S5,H9,Figure S5B,HIF1αΔODD,miR-27b-5p LNA,55,,
+Figure S5,I9,Figure S5B,HIF1αΔODD,miR-27b-5p LNA,76,,
+Figure S5,J9,Figure S5B,HIF1αΔODD,miR-27b-5p LNA,70,,
+Figure S5,K9,Figure S5B,HIF1αΔODD,miR-27b-5p LNA,53,,
+Figure S5,L9,Figure S5B,HIF1αΔODD,ATP5A1,42,,
+Figure S5,M9,Figure S5B,HIF1αΔODD,ATP5A1,43,,
+Figure S5,N9,Figure S5B,HIF1αΔODD,ATP5A1,62,,
+Figure S5,O9,Figure S5B,HIF1αΔODD,ATP5A1,68,,
+Figure S5,P9,Figure S5B,HIF1αΔODD,ATP5A1,44,,
+Figure S5,A13,Figure S5C,,mock,31.9,,
+Figure S5,B13,Figure S5C,,miR-27b,17.9,,
+Figure S5,C13,Figure S5C,,ATP5A1,35.9,,
+Figure S5,D13,Figure S5C,,miR-27b+ATP5A1,29.1,,
+Figure S5,A14,Figure S5C,,mock,33.3,,
+Figure S5,B14,Figure S5C,,miR-27b,25,,
+Figure S5,C14,Figure S5C,,ATP5A1,53.8,,
+Figure S5,D14,Figure S5C,,miR-27b+ATP5A1,34.7,,
+Figure S5,A15,Figure S5C,,mock,33.6,,
+Figure S5,B15,Figure S5C,,miR-27b,27.3,,
+Figure S5,C15,Figure S5C,,ATP5A1,28.6,,
+Figure S5,D15,Figure S5C,,miR-27b+ATP5A1,30.7,,
+Figure S5,A16,Figure S5C,,mock,35.1,,
+Figure S5,B16,Figure S5C,,miR-27b,21.9,,
+Figure S5,C16,Figure S5C,,ATP5A1,38.6,,
+Figure S5,D16,Figure S5C,,miR-27b+ATP5A1,25.8,,
+Figure S5,A17,Figure S5C,,mock,38,,
+Figure S5,B17,Figure S5C,,miR-27b,24.7,,
+Figure S5,C17,Figure S5C,,ATP5A1,29.8,,
+Figure S5,D17,Figure S5C,,miR-27b+ATP5A1,37.3,,
+Figure S5,A21,Figure S5D,,mock,57.2,,
+Figure S5,B21,Figure S5D,,miR-27b,78.2,,
+Figure S5,C21,Figure S5D,,ATP5A1,50.4,,
+Figure S5,D21,Figure S5D,,miR-27b+ATP5A1,47,,
+Figure S5,A22,Figure S5D,,mock,53.8,,
+Figure S5,B22,Figure S5D,,miR-27b,75.8,,
+Figure S5,C22,Figure S5D,,ATP5A1,52.7,,
+Figure S5,D22,Figure S5D,,miR-27b+ATP5A1,59.1,,
+Figure S5,A23,Figure S5D,,mock,59,,
+Figure S5,B23,Figure S5D,,miR-27b,81,,
+Figure S5,C23,Figure S5D,,ATP5A1,60.9,,
+Figure S5,D23,Figure S5D,,miR-27b+ATP5A1,57.5,,
+Figure S5,A24,Figure S5D,,mock,60,,
+Figure S5,B24,Figure S5D,,miR-27b,69.9,,
+Figure S5,C24,Figure S5D,,ATP5A1,49.5,,
+Figure S5,D24,Figure S5D,,miR-27b+ATP5A1,54.9,,
+Figure S5,A25,Figure S5D,,mock,58.7,,
+Figure S5,B25,Figure S5D,,miR-27b,76.6,,
+Figure S5,C25,Figure S5D,,ATP5A1,70.2,,
+Figure S5,D25,Figure S5D,,miR-27b+ATP5A1,45.5,,
+Figure S6,B3,Figure S6A,mock,scrLNA,1.093577,,
+Figure S6,C3,Figure S6A,mock,scrLNA,0.947289,,
+Figure S6,D3,Figure S6A,mock,scrLNA,1.02954,,
+Figure S6,E3,Figure S6A,mock,scrLNA,0.92959,,
+Figure S6,F3,Figure S6A,mock,miR-27b-5p LNA,0.917888,,
+Figure S6,G3,Figure S6A,mock,miR-27b-5p LNA,1.191127,,
+Figure S6,H3,Figure S6A,mock,miR-27b-5p LNA,0.721804,,
+Figure S6,I3,Figure S6A,mock,miR-27b-5p LNA,0.986735,,
+Figure S6,B4,Figure S6A,T3,scrLNA,1.91843,,
+Figure S6,C4,Figure S6A,T3,scrLNA,1.82471,,
+Figure S6,D4,Figure S6A,T3,scrLNA,1.422142,,
+Figure S6,E4,Figure S6A,T3,scrLNA,1.790059,,
+Figure S6,F4,Figure S6A,T3,miR-27b-5p LNA,0.960498,,
+Figure S6,G4,Figure S6A,T3,miR-27b-5p LNA,1.380894,,
+Figure S6,H4,Figure S6A,T3,miR-27b-5p LNA,1.091007,,
+Figure S6,I4,Figure S6A,T3,miR-27b-5p LNA,1.236744,,
+Figure S6,B8,Figure S6B,mock,scrLNA,1.2062,Figure S6!B8,0
+Figure S6,C8,Figure S6B,mock,scrLNA,1.0471,Figure S6!B8,1
+Figure S6,D8,Figure S6B,mock,scrLNA,1.0071,Figure S6!B8,2
+Figure S6,E8,Figure S6B,mock,scrLNA,0.7765,Figure S6!B8,3
+Figure S6,F8,Figure S6B,mock,scrLNA,0.9631,Figure S6!B8,4
+Figure S6,G8,Figure S6B,mock,miR-27b-5p LNA,0.9567,Figure S6!G8,0
+Figure S6,H8,Figure S6B,mock,miR-27b-5p LNA,1.0399,Figure S6!G8,1
+Figure S6,I8,Figure S6B,mock,miR-27b-5p LNA,0.7629,Figure S6!G8,2
+Figure S6,J8,Figure S6B,mock,miR-27b-5p LNA,1.0758,Figure S6!G8,3
+Figure S6,K8,Figure S6B,mock,miR-27b-5p LNA,0.8699,Figure S6!G8,4
+Figure S6,B9,Figure S6B,T3,scrLNA,4.5455,Figure S6!B9,0
+Figure S6,C9,Figure S6B,T3,scrLNA,3.0318,Figure S6!B9,1
+Figure S6,D9,Figure S6B,T3,scrLNA,3.0884,Figure S6!B9,2
+Figure S6,E9,Figure S6B,T3,scrLNA,2.7196,Figure S6!B9,3
+Figure S6,F9,Figure S6B,T3,scrLNA,4.0318,Figure S6!B9,4
+Figure S6,G9,Figure S6B,T3,miR-27b-5p LNA,1.1369,Figure S6!G9,0
+Figure S6,H9,Figure S6B,T3,miR-27b-5p LNA,1.1577,Figure S6!G9,1
+Figure S6,I9,Figure S6B,T3,miR-27b-5p LNA,1.0377,Figure S6!G9,2
+Figure S6,J9,Figure S6B,T3,miR-27b-5p LNA,1.2557,Figure S6!G9,3
+Figure S6,K9,Figure S6B,T3,miR-27b-5p LNA,1.0575,Figure S6!G9,4
+Figure S6,B13,Figure S6C,mock,scrLNA,0.871,,
+Figure S6,C13,Figure S6C,mock,scrLNA,0.844,,
+Figure S6,D13,Figure S6C,mock,scrLNA,1.022,,
+Figure S6,E13,Figure S6C,mock,scrLNA,1.274,,
+Figure S6,F13,Figure S6C,mock,scrLNA,0.99,,
+Figure S6,G13,Figure S6C,mock,miR-27b-5p LNA,0.804,,
+Figure S6,H13,Figure S6C,mock,miR-27b-5p LNA,0.9067,,
+Figure S6,I13,Figure S6C,mock,miR-27b-5p LNA,1.182,,
+Figure S6,J13,Figure S6C,mock,miR-27b-5p LNA,1.149,,
+Figure S6,K13,Figure S6C,mock,miR-27b-5p LNA,1.271,,
+Figure S6,B14,Figure S6C,T3,scrLNA,2.544,,
+Figure S6,C14,Figure S6C,T3,scrLNA,1.8032,,
+Figure S6,D14,Figure S6C,T3,scrLNA,2.373,,
+Figure S6,E14,Figure S6C,T3,scrLNA,2.69,,
+Figure S6,F14,Figure S6C,T3,scrLNA,2.48,,
+Figure S6,G14,Figure S6C,T3,miR-27b-5p LNA,1.061,,
+Figure S6,H14,Figure S6C,T3,miR-27b-5p LNA,1.324,,
+Figure S6,I14,Figure S6C,T3,miR-27b-5p LNA,1.586,,
+Figure S6,J14,Figure S6C,T3,miR-27b-5p LNA,1.199,,
+Figure S6,K14,Figure S6C,T3,miR-27b-5p LNA,1.288,,
+Figure S6,B18,Figure S6G,[14C]glucose,"mock, scrLNA",0.882,,
+Figure S6,C18,Figure S6G,[14C]glucose,"mock, scrLNA",1.081,,
+Figure S6,D18,Figure S6G,[14C]glucose,"mock, scrLNA",1.008,,
+Figure S6,E18,Figure S6G,[14C]glucose,"mock, scrLNA",1.097,,
+Figure S6,F18,Figure S6G,[14C]glucose,"mock, scrLNA",0.932,,
+Figure S6,G18,Figure S6G,[14C]glucose,"mock, miR-27b-5p LNA",1,,
+Figure S6,H18,Figure S6G,[14C]glucose,"mock, miR-27b-5p LNA",0.928,,
+Figure S6,I18,Figure S6G,[14C]glucose,"mock, miR-27b-5p LNA",0.881,,
+Figure S6,J18,Figure S6G,[14C]glucose,"mock, miR-27b-5p LNA",0.993,,
+Figure S6,K18,Figure S6G,[14C]glucose,"mock, miR-27b-5p LNA",0.992,,
+Figure S6,L18,Figure S6G,[14C]glucose,"T3, scrLNA",1.578,,
+Figure S6,M18,Figure S6G,[14C]glucose,"T3, scrLNA",1.881,,
+Figure S6,N18,Figure S6G,[14C]glucose,"T3, scrLNA",1.877,,
+Figure S6,O18,Figure S6G,[14C]glucose,"T3, scrLNA",1.637,,
+Figure S6,P18,Figure S6G,[14C]glucose,"T3, scrLNA",1.326,,
+Figure S6,Q18,Figure S6G,[14C]glucose,"T3, miR-27b-5p LNA",0.374,,
+Figure S6,R18,Figure S6G,[14C]glucose,"T3, miR-27b-5p LNA",0.748,,
+Figure S6,S18,Figure S6G,[14C]glucose,"T3, miR-27b-5p LNA",0.609,,
+Figure S6,T18,Figure S6G,[14C]glucose,"T3, miR-27b-5p LNA",0.824,,
+Figure S6,U18,Figure S6G,[14C]glucose,"T3, miR-27b-5p LNA",0.675,,
+Figure S6,B19,Figure S6G,[14C]serine,"mock, scrLNA",1.215,,
+Figure S6,C19,Figure S6G,[14C]serine,"mock, scrLNA",0.792,,
+Figure S6,D19,Figure S6G,[14C]serine,"mock, scrLNA",1.012,,
+Figure S6,E19,Figure S6G,[14C]serine,"mock, scrLNA",0.948,,
+Figure S6,F19,Figure S6G,[14C]serine,"mock, scrLNA",1.133,,
+Figure S6,G19,Figure S6G,[14C]serine,"mock, miR-27b-5p LNA",0.704,,
+Figure S6,H19,Figure S6G,[14C]serine,"mock, miR-27b-5p LNA",0.896,,
+Figure S6,I19,Figure S6G,[14C]serine,"mock, miR-27b-5p LNA",1.003,,
+Figure S6,J19,Figure S6G,[14C]serine,"mock, miR-27b-5p LNA",1.198,,
+Figure S6,K19,Figure S6G,[14C]serine,"mock, miR-27b-5p LNA",1.011,,
+Figure S6,L19,Figure S6G,[14C]serine,"T3, scrLNA",2.688,,
+Figure S6,M19,Figure S6G,[14C]serine,"T3, scrLNA",1.875,,
+Figure S6,N19,Figure S6G,[14C]serine,"T3, scrLNA",2.246,,
+Figure S6,O19,Figure S6G,[14C]serine,"T3, scrLNA",1.912,,
+Figure S6,P19,Figure S6G,[14C]serine,"T3, scrLNA",2.35,,
+Figure S6,Q19,Figure S6G,[14C]serine,"T3, miR-27b-5p LNA",0.66,,
+Figure S6,R19,Figure S6G,[14C]serine,"T3, miR-27b-5p LNA",0.87,,
+Figure S6,S19,Figure S6G,[14C]serine,"T3, miR-27b-5p LNA",0.777,,
+Figure S6,T19,Figure S6G,[14C]serine,"T3, miR-27b-5p LNA",0.637,,
+Figure S6,U19,Figure S6G,[14C]serine,"T3, miR-27b-5p LNA",1.017,,
+Figure S6,B20,Figure S6G,[14C]glycine,"mock, scrLNA",0.875,,
+Figure S6,C20,Figure S6G,[14C]glycine,"mock, scrLNA",1.119,,
+Figure S6,D20,Figure S6G,[14C]glycine,"mock, scrLNA",0.92,,
+Figure S6,E20,Figure S6G,[14C]glycine,"mock, scrLNA",1.148,,
+Figure S6,F20,Figure S6G,[14C]glycine,"mock, scrLNA",0.939,,
+Figure S6,G20,Figure S6G,[14C]glycine,"mock, miR-27b-5p LNA",0.76,,
+Figure S6,H20,Figure S6G,[14C]glycine,"mock, miR-27b-5p LNA",0.891,,
+Figure S6,I20,Figure S6G,[14C]glycine,"mock, miR-27b-5p LNA",0.738,,
+Figure S6,J20,Figure S6G,[14C]glycine,"mock, miR-27b-5p LNA",0.95,,
+Figure S6,K20,Figure S6G,[14C]glycine,"mock, miR-27b-5p LNA",0.999,,
+Figure S6,L20,Figure S6G,[14C]glycine,"T3, scrLNA",1.37,,
+Figure S6,M20,Figure S6G,[14C]glycine,"T3, scrLNA",1.658,,
+Figure S6,N20,Figure S6G,[14C]glycine,"T3, scrLNA",1.599,,
+Figure S6,O20,Figure S6G,[14C]glycine,"T3, scrLNA",1.412,,
+Figure S6,P20,Figure S6G,[14C]glycine,"T3, scrLNA",1.172,,
+Figure S6,Q20,Figure S6G,[14C]glycine,"T3, miR-27b-5p LNA",0.812,,
+Figure S6,R20,Figure S6G,[14C]glycine,"T3, miR-27b-5p LNA",0.964,,
+Figure S6,S20,Figure S6G,[14C]glycine,"T3, miR-27b-5p LNA",1.021,,
+Figure S6,T20,Figure S6G,[14C]glycine,"T3, miR-27b-5p LNA",0.891,,
+Figure S6,U20,Figure S6G,[14C]glycine,"T3, miR-27b-5p LNA",1.214,,
+Figure S8,B3,Figure S8H,Acsl1,"sham, scrLNA",0.97034435,,
+Figure S8,C3,Figure S8H,Acsl1,"sham, scrLNA",0.89792267,,
+Figure S8,D3,Figure S8H,Acsl1,"sham, scrLNA",1.09196794,,
+Figure S8,E3,Figure S8H,Acsl1,"sham, scrLNA",1.01677501,,
+Figure S8,F3,Figure S8H,Acsl1,"sham, scrLNA",1.02299004,,
+Figure S8,J3,Figure S8H,Acsl1,"sham, miR-27b-5p LNA",0.92056982,,
+Figure S8,K3,Figure S8H,Acsl1,"sham, miR-27b-5p LNA",1.27582864,,
+Figure S8,L3,Figure S8H,Acsl1,"sham, miR-27b-5p LNA",1.10446134,,
+Figure S8,M3,Figure S8H,Acsl1,"sham, miR-27b-5p LNA",1.30249166,,
+Figure S8,N3,Figure S8H,Acsl1,"sham, miR-27b-5p LNA",1.35302662,,
+Figure S8,R3,Figure S8H,Acsl1,"TAC, scrLNA",0.5157991,,
+Figure S8,S3,Figure S8H,Acsl1,"TAC, scrLNA",0.57197653,,
+Figure S8,T3,Figure S8H,Acsl1,"TAC, scrLNA",0.60428638,,
+Figure S8,U3,Figure S8H,Acsl1,"TAC, scrLNA",0.63972899,,
+Figure S8,V3,Figure S8H,Acsl1,"TAC, scrLNA",0.58040978,,
+Figure S8,W3,Figure S8H,Acsl1,"TAC, scrLNA",0.39876248,,
+Figure S8,X3,Figure S8H,Acsl1,"TAC, scrLNA",0.45928208,,
+Figure S8,Z3,Figure S8H,Acsl1,"TAC, miR-27b-5p LNA",1.41374159,,
+Figure S8,AA3,Figure S8H,Acsl1,"TAC, miR-27b-5p LNA",1.94946013,,
+Figure S8,AB3,Figure S8H,Acsl1,"TAC, miR-27b-5p LNA",0.85528363,,
+Figure S8,AC3,Figure S8H,Acsl1,"TAC, miR-27b-5p LNA",1.26990939,,
+Figure S8,AD3,Figure S8H,Acsl1,"TAC, miR-27b-5p LNA",0.58756541,,
+Figure S8,AE3,Figure S8H,Acsl1,"TAC, miR-27b-5p LNA",0.57953504,,
+Figure S8,AF3,Figure S8H,Acsl1,"TAC, miR-27b-5p LNA",1.03789162,,
+Figure S8,AG3,Figure S8H,Acsl1,"TAC, miR-27b-5p LNA",0.98306855,,
+Figure S8,B4,Figure S8H,Slc27a1,"sham, scrLNA",0.81865803,,
+Figure S8,C4,Figure S8H,Slc27a1,"sham, scrLNA",0.97024673,,
+Figure S8,D4,Figure S8H,Slc27a1,"sham, scrLNA",1.28439906,,
+Figure S8,E4,Figure S8H,Slc27a1,"sham, scrLNA",0.83233184,,
+Figure S8,F4,Figure S8H,Slc27a1,"sham, scrLNA",1.09436434,,
+Figure S8,J4,Figure S8H,Slc27a1,"sham, miR-27b-5p LNA",0.9805838,,
+Figure S8,K4,Figure S8H,Slc27a1,"sham, miR-27b-5p LNA",1.61228679,,
+Figure S8,L4,Figure S8H,Slc27a1,"sham, miR-27b-5p LNA",1.23897476,,
+Figure S8,M4,Figure S8H,Slc27a1,"sham, miR-27b-5p LNA",1.40062778,,
+Figure S8,N4,Figure S8H,Slc27a1,"sham, miR-27b-5p LNA",1.75218949,,
+Figure S8,R4,Figure S8H,Slc27a1,"TAC, scrLNA",0.48384932,,
+Figure S8,S4,Figure S8H,Slc27a1,"TAC, scrLNA",0.26389211,,
+Figure S8,T4,Figure S8H,Slc27a1,"TAC, scrLNA",0.48638683,,
+Figure S8,U4,Figure S8H,Slc27a1,"TAC, scrLNA",0.49639408,,
+Figure S8,V4,Figure S8H,Slc27a1,"TAC, scrLNA",0.88240126,,
+Figure S8,W4,Figure S8H,Slc27a1,"TAC, scrLNA",0.63248737,,
+Figure S8,X4,Figure S8H,Slc27a1,"TAC, scrLNA",0.07798936,,
+Figure S8,Z4,Figure S8H,Slc27a1,"TAC, miR-27b-5p LNA",1.57706037,,
+Figure S8,AA4,Figure S8H,Slc27a1,"TAC, miR-27b-5p LNA",1.33126222,,
+Figure S8,AB4,Figure S8H,Slc27a1,"TAC, miR-27b-5p LNA",0.72201082,,
+Figure S8,AC4,Figure S8H,Slc27a1,"TAC, miR-27b-5p LNA",0.95138471,,
+Figure S8,AD4,Figure S8H,Slc27a1,"TAC, miR-27b-5p LNA",0.75849715,,
+Figure S8,AE4,Figure S8H,Slc27a1,"TAC, miR-27b-5p LNA",0.33743171,,
+Figure S8,AF4,Figure S8H,Slc27a1,"TAC, miR-27b-5p LNA",0.55255062,,
+Figure S8,AG4,Figure S8H,Slc27a1,"TAC, miR-27b-5p LNA",0.7165722,,
+Figure S8,B5,Figure S8H,Cpt1b,"sham, scrLNA",0.765387,,
+Figure S8,C5,Figure S8H,Cpt1b,"sham, scrLNA",0.78559902,,
+Figure S8,D5,Figure S8H,Cpt1b,"sham, scrLNA",1.19574931,,
+Figure S8,E5,Figure S8H,Cpt1b,"sham, scrLNA",0.83945855,,
+Figure S8,F5,Figure S8H,Cpt1b,"sham, scrLNA",1.41380613,,
+Figure S8,J5,Figure S8H,Cpt1b,"sham, miR-27b-5p LNA",1.01897045,,
+Figure S8,K5,Figure S8H,Cpt1b,"sham, miR-27b-5p LNA",1.30035087,,
+Figure S8,L5,Figure S8H,Cpt1b,"sham, miR-27b-5p LNA",0.87708807,,
+Figure S8,M5,Figure S8H,Cpt1b,"sham, miR-27b-5p LNA",0.99479117,,
+Figure S8,N5,Figure S8H,Cpt1b,"sham, miR-27b-5p LNA",1.25172857,,
+Figure S8,R5,Figure S8H,Cpt1b,"TAC, scrLNA",0.65778833,,
+Figure S8,S5,Figure S8H,Cpt1b,"TAC, scrLNA",0.45795615,,
+Figure S8,T5,Figure S8H,Cpt1b,"TAC, scrLNA",0.5428041,,
+Figure S8,U5,Figure S8H,Cpt1b,"TAC, scrLNA",0.71840072,,
+Figure S8,V5,Figure S8H,Cpt1b,"TAC, scrLNA",0.6322877,,
+Figure S8,W5,Figure S8H,Cpt1b,"TAC, scrLNA",0.26735499,,
+Figure S8,X5,Figure S8H,Cpt1b,"TAC, scrLNA",0.54730562,,
+Figure S8,Z5,Figure S8H,Cpt1b,"TAC, miR-27b-5p LNA",1.19608768,,
+Figure S8,AA5,Figure S8H,Cpt1b,"TAC, miR-27b-5p LNA",1.72837224,,
+Figure S8,AB5,Figure S8H,Cpt1b,"TAC, miR-27b-5p LNA",1.08593351,,
+Figure S8,AC5,Figure S8H,Cpt1b,"TAC, miR-27b-5p LNA",1.1150875,,
+Figure S8,AD5,Figure S8H,Cpt1b,"TAC, miR-27b-5p LNA",0.82229015,,
+Figure S8,AE5,Figure S8H,Cpt1b,"TAC, miR-27b-5p LNA",0.56010586,,
+Figure S8,AF5,Figure S8H,Cpt1b,"TAC, miR-27b-5p LNA",0.96660434,,
+Figure S8,AG5,Figure S8H,Cpt1b,"TAC, miR-27b-5p LNA",0.8899629,,
+Figure S8,B6,Figure S8H,Acox1,"sham, scrLNA",0.89412424,,
+Figure S8,C6,Figure S8H,Acox1,"sham, scrLNA",0.96714848,,
+Figure S8,D6,Figure S8H,Acox1,"sham, scrLNA",0.99612631,,
+Figure S8,E6,Figure S8H,Acox1,"sham, scrLNA",0.89859873,,
+Figure S8,F6,Figure S8H,Acox1,"sham, scrLNA",1.24400225,,
+Figure S8,J6,Figure S8H,Acox1,"sham, miR-27b-5p LNA",0.89694521,,
+Figure S8,K6,Figure S8H,Acox1,"sham, miR-27b-5p LNA",1.13720676,,
+Figure S8,L6,Figure S8H,Acox1,"sham, miR-27b-5p LNA",0.86095191,,
+Figure S8,M6,Figure S8H,Acox1,"sham, miR-27b-5p LNA",1.11254148,,
+Figure S8,N6,Figure S8H,Acox1,"sham, miR-27b-5p LNA",1.14227532,,
+Figure S8,R6,Figure S8H,Acox1,"TAC, scrLNA",0.53537522,,
+Figure S8,S6,Figure S8H,Acox1,"TAC, scrLNA",0.33512591,,
+Figure S8,T6,Figure S8H,Acox1,"TAC, scrLNA",0.73109944,,
+Figure S8,U6,Figure S8H,Acox1,"TAC, scrLNA",0.76796687,,
+Figure S8,V6,Figure S8H,Acox1,"TAC, scrLNA",0.45012352,,
+Figure S8,W6,Figure S8H,Acox1,"TAC, scrLNA",0.64947848,,
+Figure S8,X6,Figure S8H,Acox1,"TAC, scrLNA",0.51193964,,
+Figure S8,Z6,Figure S8H,Acox1,"TAC, miR-27b-5p LNA",1.35811761,,
+Figure S8,AA6,Figure S8H,Acox1,"TAC, miR-27b-5p LNA",2.1111984,,
+Figure S8,AB6,Figure S8H,Acox1,"TAC, miR-27b-5p LNA",1.3815814,,
+Figure S8,AC6,Figure S8H,Acox1,"TAC, miR-27b-5p LNA",1.15459536,,
+Figure S8,AD6,Figure S8H,Acox1,"TAC, miR-27b-5p LNA",1.26865551,,
+Figure S8,AE6,Figure S8H,Acox1,"TAC, miR-27b-5p LNA",0.68352941,,
+Figure S8,AF6,Figure S8H,Acox1,"TAC, miR-27b-5p LNA",1.36829636,,
+Figure S8,AG6,Figure S8H,Acox1,"TAC, miR-27b-5p LNA",1.03260984,,
+Figure S8,B10,Figure S8I,sham,scrLNA,898.287197,,
+Figure S8,C10,Figure S8I,sham,scrLNA,720.207241,,
+Figure S8,D10,Figure S8I,sham,scrLNA,1072.55847,,
+Figure S8,E10,Figure S8I,sham,scrLNA,1043.93249,,
+Figure S8,F10,Figure S8I,sham,scrLNA,845.545438,,
+Figure S8,H10,Figure S8I,sham,miR-27b-5p-LNA,1008.65495,,
+Figure S8,I10,Figure S8I,sham,miR-27b-5p-LNA,905.542338,,
+Figure S8,J10,Figure S8I,sham,miR-27b-5p-LNA,844.670932,,
+Figure S8,K10,Figure S8I,sham,miR-27b-5p-LNA,929.47474,,
+Figure S8,L10,Figure S8I,sham,miR-27b-5p-LNA,831.762416,,
+Figure S8,B11,Figure S8I,TAC,scrLNA,395.72818,,
+Figure S8,C11,Figure S8I,TAC,scrLNA,331.51153,,
+Figure S8,D11,Figure S8I,TAC,scrLNA,415.624247,,
+Figure S8,E11,Figure S8I,TAC,scrLNA,326.553885,,
+Figure S8,F11,Figure S8I,TAC,scrLNA,452.551511,,
+Figure S8,G11,Figure S8I,TAC,scrLNA,497.381428,,
+Figure S8,H11,Figure S8I,TAC,miR-27b-5p-LNA,747.039482,,
+Figure S8,I11,Figure S8I,TAC,miR-27b-5p-LNA,793.412944,,
+Figure S8,J11,Figure S8I,TAC,miR-27b-5p-LNA,1019.28135,,
+Figure S8,K11,Figure S8I,TAC,miR-27b-5p-LNA,670.759677,,
+Figure S8,L11,Figure S8I,TAC,miR-27b-5p-LNA,689.964247,,
+Figure S8,M11,Figure S8I,TAC,miR-27b-5p-LNA,733.571587,,
