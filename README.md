@@ -73,6 +73,45 @@ Figure 1G sham, Hif1α f/f (`B26:F26`, seed 3333, draws 0–4, block mean 4.923,
 
 Reproduced cells per sheet: Figure 1 206 of 370 numeric cells, Figure 2 142 of 298, Figure 3 0 of 154, Figure 4 10 of 200, Figure 5 15 of 150, Figure 6 0 of 231, Figure S1 108 of 158, Figure S3 16 of 98, Figure S5 0 of 100, Figure S6 20 of 116, Figure S8 0 of 122.
 
+## Blocks by seed
+
+All 106 blocks use the same generator, NumPy's legacy normal generator (`np.random.RandomState(seed).standard_normal`), with 29 different seeds. Each row lists one seed's blocks in stream order; draws are 0-based positions in that seed's stream. `groups.csv` has each block's row and column labels, mean, SD and precision.
+
+| seed | blocks | cells | draws used | panels and cells (* absolute values) |
+|---|---|---|---|---|
+| 3333 | 6 | 30 | 0–19 | 1G B26:F26, G26:K26, B27:F27, G27:K27; S1E B25:F25, G25:K25 |
+| 5555 | 4 | 20 | 0–9 | 1H A31:A35, B31:B35; S1F B30:F30, G30:K30 |
+| 42 | 3 | 18 | 0–12 | 1L A53:A57, B53:B60; 5A B3:F3 |
+| 789 | 6 | 39 | 0–38 | 1M B64:F64, J64:Q64, B65:F65, J65:Q65, B66:F66, J66:Q66 |
+| 987 | 6 | 39 | 0–38 | 1N B70:F70, J70:Q70, B71:F71, J71:Q71*, B72:F72, J72:Q72* |
+| 909 | 2 | 10 | 0–9 | 1O A76:A80, B76:B80 |
+| 2025 | 5 | 25 | 0–4, 10–29 | 1P B84:F84, B85:F85, G85:K85, B86:F86, G86:K86 |
+| 606 | 1 | 5 | 5–9 | 1P G84:K84 |
+| 333 | 5 | 25 | 0–4, 10–29 | 1Q B90:F90, B91:F91, G91:K91, B92:F92, G92:K92 |
+| 505 | 1 | 5 | 5–9 | 1Q G90:K90 |
+| 111 | 5 | 15 | 0–11, 15–17 | 1V B108:D108, E108:G108, B109:D109, E109:G109, E110:G110 |
+| 7777 | 6 | 33 | 0–22 | 2J B36:G36, I36:M36, B37:H37, I37:M37; S1F B32:F32, G32:K32 |
+| 8888 | 4 | 23 | 0–22 | 2L B46:G46, I46:M46, P46:V46, W46:AA46 |
+| 9999 | 4 | 23 | 0–22 | 2L B47:G47, I47:M47, P47:V47, W47:AA47 |
+| 10101 | 4 | 23 | 0–22 | 2L B48:G48, I48:M48, P48:V48, W48:AA48 |
+| 1212 | 4 | 20 | 0–19 | 2N A52:A56, B52:B56, C52:C56, D52:D56 |
+| 1717 | 6 | 30 | 0–29 | 2O B60:F60, G60:K60, B61:F61, G61:K61, L60:P60, L61:P61 |
+| 123 | 4 | 20 | 0–9 | 4K B18:F18, J18:N18; 5D A17:E17, F17:J17 |
+| 2026 | 6 | 26 | 0–15 | S1E B24:F24, G24:K24; S3I B27:E27, F27:I27, B28:E28, F28:I28 |
+| 4444 | 2 | 10 | 0–9 | S1E B26:F26, G26:K26 |
+| 6666 | 2 | 10 | 0–9 | S1F B31:F31, G31:K31 |
+| 4242 | 4 | 12 | 0–11 | S1G B36:D36, E36:G36, H36:J36, K36:M36 |
+| 9090 | 4 | 12 | 0–11 | S1G B37:D37, E37:G37, H37:J37, K37:M37 |
+| 9213 | 4 | 12 | 0–11 | S1G B38:D38, E38:G38, H38:J38, K38:M38 |
+| 12345 | 4 | 12 | 0–11 | S1G B39:D39, E39:G39, H39:J39, K39:M39 |
+| 3 | 1 | 5 | 0–4 | S6B B8:F8 |
+| 4 | 1 | 5 | 0–4 | S6B G8:K8 |
+| 1 | 1 | 5 | 0–4 | S6B B9:F9 |
+| 2 | 1 | 5 | 0–4 | S6B G9:K9 |
+| **total** | **106** | **517** | | |
+
+**The same draws in two figures.** Six seeds (42, 123, 2026, 3333, 5555, 7777) start again from draw 0 in a second sheet, so blocks in different figures take the same draws. For example, Figure 1G sham Hif1α f/f (`B26:F26`) and Figure S1E miR-23b mock (`B25:F25`) are both seed 3333 draws 0–4: rescaled to different means and SDs, but the same pattern once standardised. The same holds, block for block, for Figure 1H with Figure S1F (seed 5555), Figure 4K with Figure 5D (seed 123) and the first block of Figure 1L with Figure 5A (seed 42). In Figure 2J with Figure S1F (seed 7777) and Figure S1E with Figure S3I (seed 2026) the blocks have different sizes, so they share only part of their draws.
+
 ## Supporting observations (`python checks.py`)
 
 1. **Controls.** 36 of 106 blocks have mean 1.0 (largest departure 3.3e-07 from rounding). This is expected from the captions and is not evidence by itself.
