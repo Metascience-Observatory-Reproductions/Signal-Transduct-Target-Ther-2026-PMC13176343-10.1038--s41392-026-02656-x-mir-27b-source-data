@@ -22,109 +22,210 @@ Supplementary Data 2 is listed in the article as "Raw data". It has one sheet pe
 
 ## Finding
 
-The complete program below regenerates all 517 cells. Each `run(seed, panel, ...)` call seeds NumPy's legacy generator once and draws that panel's blocks in order; each block is standardised and rescaled to its own mean and SD. There are 35 calls for 29 seeds: six seeds are set again, from draw 0, for a panel in another figure. A bare number skips that many draws.
+The program below regenerates all 517 cells, written the way the values could have been typed: set a seed, draw a block of standard normals, rescale the block to a mean and SD, and move on to the next block. Each line names the cells it fills and, in the comment, the row and column labels. A seed is set once per panel; six seeds are set again later for a panel in another figure, which reuses the same draws. A bare `np.random.randn(k)` marks draws that no published cell uses.
 
 ```python
-import re
+"""Regenerates the 517 reproduced cells of Supplementary Data 2 (41392_2026_2656_MOESM2_ESM.xlsx).
+
+Each block of cells: draw n standard normals, then rescale them so the block has exactly the
+given mean and SD (population SD, ddof=0). Values are rounded to 6 decimals (4 in Figure S6).
+"""
 import numpy as np
 
-values = {}                                   # (sheet, cell) -> generated value
 
-def col(s):                                   # "AB" -> 28
-    return sum(26 ** i * (ord(ch) - 64) for i, ch in enumerate(reversed(s)))
+def rescale(z, mean, sd):
+    return mean + sd * (z - z.mean()) / z.std()
 
-def letters(n):                               # 28 -> "AB"
-    return letters((n - 1) // 26) + chr(65 + (n - 1) % 26) if n else ""
 
-def cells(rng):                               # "B26:F26" -> B26, C26, D26, E26, F26 (a row or a column)
-    (c0, r0), (c1, r1) = re.findall(r"([A-Z]+)(\d+)", rng)
-    if r0 == r1:
-        return [f"{letters(c)}{r0}" for c in range(col(c0), col(c1) + 1)]
-    return [f"{c0}{r}" for r in range(int(r0), int(r1) + 1)]
+# one dict per sheet of the workbook: cell range -> generated values
+fig1, fig2, fig4, fig5, figS1, figS3, figS6 = {}, {}, {}, {}, {}, {}, {}
 
-def run(seed, panel, *blocks):
-    """Seed NumPy once, then draw the panel's blocks in order. A block is (cells, mean, sd), plus
-    "abs" when the published cells are absolute values; a bare number k skips k draws."""
-    rs = np.random.RandomState(seed)          # same stream as np.random.seed(seed)
-    sheet = "Figure " + panel[:-1]
-    for b in blocks:
-        if isinstance(b, int):
-            rs.standard_normal(b)
-            continue
-        rng, mean, sd, *flag = b
-        where = cells(rng)
-        z = rs.standard_normal(len(where))
-        v = mean + sd * (z - z.mean()) / z.std()        # rescaled to the block's mean and SD
-        if flag:
-            v = np.abs(v)
-        for cell, x in zip(where, v):
-            values[(sheet, cell)] = round(float(x), 4 if sheet == "Figure S6" else 6)
+np.random.seed(3333)                                                    # Figure 1G
+fig1["B26:F26"] = rescale(np.random.randn(5), 4.923, 0.98)              # sham, Hif1α f/f
+fig1["G26:K26"] = rescale(np.random.randn(5), 4.612, 0.8)               # sham, Hif1α cKO
+fig1["B27:F27"] = rescale(np.random.randn(5), 0.6986, 0.07)             # TAC, Hif1α f/f
+fig1["G27:K27"] = rescale(np.random.randn(5), 3.8047, 1.19)             # TAC, Hif1α cKO
 
-run(3333, "1G", ("B26:F26", 4.923, 0.98), ("G26:K26", 4.612, 0.8), ("B27:F27", 0.6986, 0.07),
-    ("G27:K27", 3.8047, 1.19))
-run(5555, "1H", ("A31:A35", 6.2104, 1.3204), ("B31:B35", 1.28, 0.44))
-run(42, "1L", ("A53:A57", 1.0, 0.0943675), ("B53:B60", 1.2858371, 0.1673483))
-run(789, "1M", ("B64:F64", 1.0, 0.080603), ("J64:Q64", 2.406899, 0.621713),
-    ("B65:F65", 1.0, 0.445487), ("J65:Q65", 1.0147246, 0.246621), ("B66:F66", 1.0, 0.2964212),
-    ("J66:Q66", 0.9404825, 0.396571))
-run(987, "1N", ("B70:F70", 1.0, 0.180126), ("J70:Q70", 2.553307, 0.7641406),
-    ("B71:F71", 1.0, 0.3228112), ("J71:Q71", 1.1943546, 1.2892472, "abs"),
-    ("B72:F72", 1.0, 0.3285264), ("J72:Q72", 1.154577, 1.2695571, "abs"))
-run(909, "1O", ("A76:A80", 1.0, 0.1232459), ("B76:B80", 0.7083797, 0.087487))
-run(2025, "1P", ("B84:F84", 1.0, 0.1378473), 5, ("B85:F85", 1.0, 0.206365),
-    ("G85:K85", 1.035512, 0.1433996), ("B86:F86", 1.0, 0.0875582), ("G86:K86", 0.810946, 0.067983))
-run(606, "1P", 5, ("G84:K84", 2.276612, 0.378475))
-run(333, "1Q", ("B90:F90", 1.0, 0.193259), 5, ("B91:F91", 1.0, 0.2575113),
-    ("G91:K91", 0.9988384, 0.13016), ("B92:F92", 1.0, 0.217777), ("G92:K92", 0.928017, 0.240708))
-run(505, "1Q", 5, ("G90:K90", 1.8428193, 0.4194386))
-run(111, "1V", ("B108:D108", 1.0, 0.045946), ("E108:G108", 0.893458, 0.033572),
-    ("B109:D109", 1.0979572, 0.108869), ("E109:G109", 6.0280037, 0.486552), 3,
-    ("E110:G110", 24.159205, 1.8665971))
-run(7777, "2J", ("B36:G36", 1.0, 0.1403245), ("I36:M36", 1.1, 0.1399463),
-    ("B37:H37", 2.587051, 0.1624723), ("I37:M37", 2.7, 0.3))
-run(8888, "2L", ("B46:G46", 1.0, 0.1248454), ("I46:M46", 0.949961, 0.1664371),
-    ("P46:V46", 1.785824, 0.2355435), ("W46:AA46", 1.837449, 0.24466))
-run(9999, "2L", ("B47:G47", 1.0, 0.0870343), ("I47:M47", 0.5528924, 0.0134054),
-    ("P47:V47", 1.584444, 0.078476), ("W47:AA47", 1.003431, 0.1046357))
-run(10101, "2L", ("B48:G48", 1.0, 0.0942348), ("I48:M48", 1.456645, 0.1943676),
-    ("P48:V48", 0.2342607, 0.1046358), ("W48:AA48", 2.176616, 0.4935456))
-run(1212, "2N", ("A52:A56", 1.0, 0.0925367), ("B52:B56", 0.458984, 0.07092),
-    ("C52:C56", 1.0, 0.06), ("D52:D56", 0.2868504, 0.015039))
-run(1717, "2O", ("B60:F60", 1.0, 0.0581612), ("G60:K60", 0.9008765, 0.101223),
-    ("B61:F61", 0.3880744, 0.043327), ("G61:K61", 0.686705, 0.0736137),
-    ("L60:P60", 1.186904, 0.0750686), ("L61:P61", 1.2509308, 0.144715))
-run(123, "4K", ("B18:F18", 1.0, 0.0870825), ("J18:N18", 1.0375803, 0.1096126))
-# seed 42 again, from draw 0: the same stream as Figure 1L
-run(42, "5A", ("B3:F3", 1.0089915, 0.012409))
-# seed 123 again, from draw 0: the same stream as Figure 4K
-run(123, "5D", ("A17:E17", 1.0, 0.0209924), ("F17:J17", 1.786189, 0.1709094))
-run(2026, "S1E", ("B24:F24", 1.0, 0.104382), ("G24:K24", 1.9569714, 0.0798756))
-# seed 3333 again, from draw 0: the same stream as Figure 1G
-run(3333, "S1E", ("B25:F25", 1.0, 0.0687593), ("G25:K25", 0.8674214, 0.109876))
-run(4444, "S1E", ("B26:F26", 1.0, 0.050775), ("G26:K26", 0.965589, 0.1100861))
-# seed 5555 again, from draw 0: the same stream as Figure 1H
-run(5555, "S1F", ("B30:F30", 1.0, 0.0809257), ("G30:K30", 1.924696, 0.1874437))
-run(6666, "S1F", ("B31:F31", 1.0, 0.1016), ("G31:K31", 1.0191775, 0.2249255))
-# seed 7777 again, from draw 0: the same stream as Figure 2J
-run(7777, "S1F", ("B32:F32", 1.0, 0.078856), ("G32:K32", 1.0880818, 0.240036))
-run(4242, "S1G", ("B36:D36", 1.0, 0.0666523), ("E36:G36", 0.44405, 0.02714),
-    ("H36:J36", 1.859113, 0.3106135), ("K36:M36", 0.340764, 0.0204417))
-run(9090, "S1G", ("B37:D37", 1.0, 0.1070584), ("E37:G37", 0.558432, 0.1410611),
-    ("H37:J37", 2.121857, 0.4887062), ("K37:M37", 0.744347, 0.0632101))
-run(9213, "S1G", ("B38:D38", 1.0, 0.185206), ("E38:G38", 1.12522, 0.327154),
-    ("H38:J38", 2.783383, 0.608643), ("K38:M38", 0.9872417, 0.035378))
-run(12345, "S1G", ("B39:D39", 1.0, 0.1686155), ("E39:G39", 0.614479, 0.0219307),
-    ("H39:J39", 2.277638, 0.5406947), ("K39:M39", 0.955976, 0.0726702))
-# seed 2026 again, from draw 0: the same stream as Figure S1E
-run(2026, "S3I", ("B27:E27", 1.0, 0.0697831), ("F27:I27", 1.043615, 0.22839),
-    ("B28:E28", 1.4573402, 0.077829), ("F28:I28", 1.134979, 0.1784804))
-run(3, "S6B", ("B8:F8", 1.0, 0.13861))
-run(4, "S6B", ("G8:K8", 0.94102, 0.114))
-run(1, "S6B", ("B9:F9", 3.4834, 0.6888))
-run(2, "S6B", ("G9:K9", 1.1291, 0.07795))
+np.random.seed(5555)                                                    # Figure 1H
+fig1["A31:A35"] = rescale(np.random.randn(5), 6.2104, 1.3204)           # Vhl f/f
+fig1["B31:B35"] = rescale(np.random.randn(5), 1.28, 0.44)               # Vhl cKO
 
-print(len(values), "cells")                   # 517 cells
-print(values[("Figure 1", "B64")], values[("Figure 1", "J64")])   # 0.893777 1.663036
+np.random.seed(42)                                                      # Figure 1L
+fig1["A53:A57"] = rescale(np.random.randn(5), 1.0, 0.0943675)           # sham
+fig1["B53:B60"] = rescale(np.random.randn(8), 1.2858371, 0.1673483)     # TAC
+
+np.random.seed(789)                                                     # Figure 1M
+fig1["B64:F64"] = rescale(np.random.randn(5), 1.0, 0.080603)            # miR-27b, sham
+fig1["J64:Q64"] = rescale(np.random.randn(8), 2.406899, 0.621713)       # miR-27b, TAC
+fig1["B65:F65"] = rescale(np.random.randn(5), 1.0, 0.445487)            # miR-23b, sham
+fig1["J65:Q65"] = rescale(np.random.randn(8), 1.0147246, 0.246621)      # miR-23b, TAC
+fig1["B66:F66"] = rescale(np.random.randn(5), 1.0, 0.2964212)           # miR-24, sham
+fig1["J66:Q66"] = rescale(np.random.randn(8), 0.9404825, 0.396571)      # miR-24, TAC
+
+np.random.seed(987)                                                     # Figure 1N
+fig1["B70:F70"] = rescale(np.random.randn(5), 1.0, 0.180126)            # miR-27b, sham
+fig1["J70:Q70"] = rescale(np.random.randn(8), 2.553307, 0.7641406)      # miR-27b, TAC
+fig1["B71:F71"] = rescale(np.random.randn(5), 1.0, 0.3228112)           # miR-23b, sham
+fig1["J71:Q71"] = np.abs(rescale(np.random.randn(8), 1.1943546, 1.2892472))# miR-23b, TAC
+fig1["B72:F72"] = rescale(np.random.randn(5), 1.0, 0.3285264)           # miR-24, sham
+fig1["J72:Q72"] = np.abs(rescale(np.random.randn(8), 1.154577, 1.2695571))# miR-24, TAC
+
+np.random.seed(909)                                                     # Figure 1O
+fig1["A76:A80"] = rescale(np.random.randn(5), 1.0, 0.1232459)           # empty
+fig1["B76:B80"] = rescale(np.random.randn(5), 0.7083797, 0.087487)      # HIF1αΔODD
+
+np.random.seed(2025)                                                    # Figure 1P
+fig1["B84:F84"] = rescale(np.random.randn(5), 1.0, 0.1378473)           # miR-27b, empty
+np.random.randn(5)                                                      # draws 5-9: not used
+fig1["B85:F85"] = rescale(np.random.randn(5), 1.0, 0.206365)            # miR-23b, empty
+fig1["G85:K85"] = rescale(np.random.randn(5), 1.035512, 0.1433996)      # miR-23b, HIF1αΔODD
+fig1["B86:F86"] = rescale(np.random.randn(5), 1.0, 0.0875582)           # miR-24, empty
+fig1["G86:K86"] = rescale(np.random.randn(5), 0.810946, 0.067983)       # miR-24, HIF1αΔODD
+
+np.random.seed(606)                                                     # Figure 1P
+np.random.randn(5)                                                      # draws 0-4: not used
+fig1["G84:K84"] = rescale(np.random.randn(5), 2.276612, 0.378475)       # miR-27b, HIF1αΔODD
+
+np.random.seed(333)                                                     # Figure 1Q
+fig1["B90:F90"] = rescale(np.random.randn(5), 1.0, 0.193259)            # miR-27b, empty
+np.random.randn(5)                                                      # draws 5-9: not used
+fig1["B91:F91"] = rescale(np.random.randn(5), 1.0, 0.2575113)           # miR-23b, empty
+fig1["G91:K91"] = rescale(np.random.randn(5), 0.9988384, 0.13016)       # miR-23b, HIF1α ΔODD
+fig1["B92:F92"] = rescale(np.random.randn(5), 1.0, 0.217777)            # miR-24, empty
+fig1["G92:K92"] = rescale(np.random.randn(5), 0.928017, 0.240708)       # miR-24, HIF1α ΔODD
+
+np.random.seed(505)                                                     # Figure 1Q
+np.random.randn(5)                                                      # draws 0-4: not used
+fig1["G90:K90"] = rescale(np.random.randn(5), 1.8428193, 0.4194386)     # miR-27b, HIF1α ΔODD
+
+np.random.seed(111)                                                     # Figure 1V
+fig1["B108:D108"] = rescale(np.random.randn(3), 1.0, 0.045946)          # IP:Ig ctrl, nsRNA
+fig1["E108:G108"] = rescale(np.random.randn(3), 0.893458, 0.033572)     # IP:Ig ctrl, shVhl
+fig1["B109:D109"] = rescale(np.random.randn(3), 1.0979572, 0.108869)    # IP:Hif1α, nsRNA
+fig1["E109:G109"] = rescale(np.random.randn(3), 6.0280037, 0.486552)    # IP:Hif1α, shVhl
+np.random.randn(3)                                                      # draws 12-14: not used
+fig1["E110:G110"] = rescale(np.random.randn(3), 24.159205, 1.8665971)   # Input, shVhl
+
+np.random.seed(7777)                                                    # Figure 2J
+fig2["B36:G36"] = rescale(np.random.randn(6), 1.0, 0.1403245)           # mock, scrLNA
+fig2["I36:M36"] = rescale(np.random.randn(5), 1.1, 0.1399463)           # mock, miR-27b-5p LNA
+fig2["B37:H37"] = rescale(np.random.randn(7), 2.587051, 0.1624723)      # T3, scrLNA
+fig2["I37:M37"] = rescale(np.random.randn(5), 2.7, 0.3)                 # T3, miR-27b-5p LNA
+
+np.random.seed(8888)                                                    # Figure 2L
+fig2["B46:G46"] = rescale(np.random.randn(6), 1.0, 0.1248454)           # Hif1α, mock + scrLNA
+fig2["I46:M46"] = rescale(np.random.randn(5), 0.949961, 0.1664371)      # Hif1α, mock + miR-27b-5p LNA
+fig2["P46:V46"] = rescale(np.random.randn(7), 1.785824, 0.2355435)      # Hif1α, T3 + scrLNA
+fig2["W46:AA46"] = rescale(np.random.randn(5), 1.837449, 0.24466)       # Hif1α, T3 + miR-27b-5p LNA
+
+np.random.seed(9999)                                                    # Figure 2L
+fig2["B47:G47"] = rescale(np.random.randn(6), 1.0, 0.0870343)           # miR-27b, mock + scrLNA
+fig2["I47:M47"] = rescale(np.random.randn(5), 0.5528924, 0.0134054)     # miR-27b, mock + miR-27b-5p LNA
+fig2["P47:V47"] = rescale(np.random.randn(7), 1.584444, 0.078476)       # miR-27b, T3 + scrLNA
+fig2["W47:AA47"] = rescale(np.random.randn(5), 1.003431, 0.1046357)     # miR-27b, T3 + miR-27b-5p LNA
+
+np.random.seed(10101)                                                   # Figure 2L
+fig2["B48:G48"] = rescale(np.random.randn(6), 1.0, 0.0942348)           # Atp5a1, mock + scrLNA
+fig2["I48:M48"] = rescale(np.random.randn(5), 1.456645, 0.1943676)      # Atp5a1, mock + miR-27b-5p LNA
+fig2["P48:V48"] = rescale(np.random.randn(7), 0.2342607, 0.1046358)     # Atp5a1, T3 + scrLNA
+fig2["W48:AA48"] = rescale(np.random.randn(5), 2.176616, 0.4935456)     # Atp5a1, T3 + miR-27b-5p LNA
+
+np.random.seed(1212)                                                    # Figure 2N
+fig2["A52:A56"] = rescale(np.random.randn(5), 1.0, 0.0925367)           # mock
+fig2["B52:B56"] = rescale(np.random.randn(5), 0.458984, 0.07092)        # miR-27b
+fig2["C52:C56"] = rescale(np.random.randn(5), 1.0, 0.06)                # nsRNA
+fig2["D52:D56"] = rescale(np.random.randn(5), 0.2868504, 0.015039)      # shAtp5a1
+
+np.random.seed(1717)                                                    # Figure 2O
+fig2["B60:F60"] = rescale(np.random.randn(5), 1.0, 0.0581612)           # empty, scrLNA
+fig2["G60:K60"] = rescale(np.random.randn(5), 0.9008765, 0.101223)      # empty, miR-27b-5p LNA
+fig2["B61:F61"] = rescale(np.random.randn(5), 0.3880744, 0.043327)      # HIF1αΔODD, scrLNA
+fig2["G61:K61"] = rescale(np.random.randn(5), 0.686705, 0.0736137)      # HIF1αΔODD, miR-27b-5p LNA
+fig2["L60:P60"] = rescale(np.random.randn(5), 1.186904, 0.0750686)      # empty, ATP5A1
+fig2["L61:P61"] = rescale(np.random.randn(5), 1.2509308, 0.144715)      # HIF1αΔODD, ATP5A1
+
+np.random.seed(123)                                                     # Figure 4K
+fig4["B18:F18"] = rescale(np.random.randn(5), 1.0, 0.0870825)           # Nppb, sham, scrLNA
+fig4["J18:N18"] = rescale(np.random.randn(5), 1.0375803, 0.1096126)     # Nppb, sham, miR-27b-5p LNA
+
+np.random.seed(42)                                                      # Figure 5A: seed 42 again, same draws as Figure 1L
+fig5["B3:F3"] = rescale(np.random.randn(5), 1.0089915, 0.012409)        # empty, scrLNA
+
+np.random.seed(123)                                                     # Figure 5D: seed 123 again, same draws as Figure 4K
+fig5["A17:E17"] = rescale(np.random.randn(5), 1.0, 0.0209924)           # mock
+fig5["F17:J17"] = rescale(np.random.randn(5), 1.786189, 0.1709094)      # miR-27b
+
+np.random.seed(2026)                                                    # Figure S1E
+figS1["B24:F24"] = rescale(np.random.randn(5), 1.0, 0.104382)           # miR-27b, mock
+figS1["G24:K24"] = rescale(np.random.randn(5), 1.9569714, 0.0798756)    # miR-27b, T3
+
+np.random.seed(3333)                                                    # Figure S1E: seed 3333 again, same draws as Figure 1G
+figS1["B25:F25"] = rescale(np.random.randn(5), 1.0, 0.0687593)          # mirR-23b, mock
+figS1["G25:K25"] = rescale(np.random.randn(5), 0.8674214, 0.109876)     # mirR-23b, T3
+
+np.random.seed(4444)                                                    # Figure S1E
+figS1["B26:F26"] = rescale(np.random.randn(5), 1.0, 0.050775)           # miR-24, mock
+figS1["G26:K26"] = rescale(np.random.randn(5), 0.965589, 0.1100861)     # miR-24, T3
+
+np.random.seed(5555)                                                    # Figure S1F: seed 5555 again, same draws as Figure 1H
+figS1["B30:F30"] = rescale(np.random.randn(5), 1.0, 0.0809257)          # miR-27b, mock
+figS1["G30:K30"] = rescale(np.random.randn(5), 1.924696, 0.1874437)     # miR-27b, T3
+
+np.random.seed(6666)                                                    # Figure S1F
+figS1["B31:F31"] = rescale(np.random.randn(5), 1.0, 0.1016)             # mirR-23b, mock
+figS1["G31:K31"] = rescale(np.random.randn(5), 1.0191775, 0.2249255)    # mirR-23b, T3
+
+np.random.seed(7777)                                                    # Figure S1F: seed 7777 again, same draws as Figure 2J
+figS1["B32:F32"] = rescale(np.random.randn(5), 1.0, 0.078856)           # miR-24, mock
+figS1["G32:K32"] = rescale(np.random.randn(5), 1.0880818, 0.240036)     # miR-24, T3
+
+np.random.seed(4242)                                                    # Figure S1G
+figS1["B36:D36"] = rescale(np.random.randn(3), 1.0, 0.0666523)          # Hif1α, mock + nsRNA
+figS1["E36:G36"] = rescale(np.random.randn(3), 0.44405, 0.02714)        # Hif1α, mock + shHif1α
+figS1["H36:J36"] = rescale(np.random.randn(3), 1.859113, 0.3106135)     # Hif1α, T3 + nsRNA
+figS1["K36:M36"] = rescale(np.random.randn(3), 0.340764, 0.0204417)     # Hif1α, T3 + shHif1α
+
+np.random.seed(9090)                                                    # Figure S1G
+figS1["B37:D37"] = rescale(np.random.randn(3), 1.0, 0.1070584)          # miR-27b, mock + nsRNA
+figS1["E37:G37"] = rescale(np.random.randn(3), 0.558432, 0.1410611)     # miR-27b, mock + shHif1α
+figS1["H37:J37"] = rescale(np.random.randn(3), 2.121857, 0.4887062)     # miR-27b, T3 + nsRNA
+figS1["K37:M37"] = rescale(np.random.randn(3), 0.744347, 0.0632101)     # miR-27b, T3 + shHif1α
+
+np.random.seed(9213)                                                    # Figure S1G
+figS1["B38:D38"] = rescale(np.random.randn(3), 1.0, 0.185206)           # Slc2a1, mock + nsRNA
+figS1["E38:G38"] = rescale(np.random.randn(3), 1.12522, 0.327154)       # Slc2a1, mock + shHif1α
+figS1["H38:J38"] = rescale(np.random.randn(3), 2.783383, 0.608643)      # Slc2a1, T3 + nsRNA
+figS1["K38:M38"] = rescale(np.random.randn(3), 0.9872417, 0.035378)     # Slc2a1, T3 + shHif1α
+
+np.random.seed(12345)                                                   # Figure S1G
+figS1["B39:D39"] = rescale(np.random.randn(3), 1.0, 0.1686155)          # Vegfa, mock + nsRNA
+figS1["E39:G39"] = rescale(np.random.randn(3), 0.614479, 0.0219307)     # Vegfa, mock + shHif1α
+figS1["H39:J39"] = rescale(np.random.randn(3), 2.277638, 0.5406947)     # Vegfa, T3 + nsRNA
+figS1["K39:M39"] = rescale(np.random.randn(3), 0.955976, 0.0726702)     # Vegfa, T3 + shHif1α
+
+np.random.seed(2026)                                                    # Figure S3I: seed 2026 again, same draws as Figure S1E
+figS3["B27:E27"] = rescale(np.random.randn(4), 1.0, 0.0697831)          # empty, scrLNA
+figS3["F27:I27"] = rescale(np.random.randn(4), 1.043615, 0.22839)       # empty, miR-27b-5p LNA
+figS3["B28:E28"] = rescale(np.random.randn(4), 1.4573402, 0.077829)     # HIF1αΔODD, scrLNA
+figS3["F28:I28"] = rescale(np.random.randn(4), 1.134979, 0.1784804)     # HIF1αΔODD, miR-27b-5p LNA
+
+np.random.seed(3)                                                       # Figure S6B
+figS6["B8:F8"] = rescale(np.random.randn(5), 1.0, 0.13861)              # mock, scrLNA
+
+np.random.seed(4)                                                       # Figure S6B
+figS6["G8:K8"] = rescale(np.random.randn(5), 0.94102, 0.114)            # mock, miR-27b-5p LNA
+
+np.random.seed(1)                                                       # Figure S6B
+figS6["B9:F9"] = rescale(np.random.randn(5), 3.4834, 0.6888)            # T3, scrLNA
+
+np.random.seed(2)                                                       # Figure S6B
+figS6["G9:K9"] = rescale(np.random.randn(5), 1.1291, 0.07795)           # T3, miR-27b-5p LNA
+
+
+for name, fig in [("Figure 1", fig1), ("Figure 2", fig2), ("Figure 4", fig4), ("Figure 5", fig5),
+                  ("Figure S1", figS1), ("Figure S3", figS3), ("Figure S6", figS6)]:
+    for cells, values in fig.items():
+        print(name, cells, np.round(values, 4 if name == "Figure S6" else 6))
 ```
 
 - **Layout.** `groups.csv` lists the same 106 blocks with their row and column labels, stream offsets and precision; `replay.py` reads it and compares every cell. Within a panel the blocks follow each other in the stream without a gap, except five skips (Figure 1P, 1Q and 1V; for example seed 2025 skips draws 5–9, and seed 606 starts at draw 5).
