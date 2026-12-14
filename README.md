@@ -5,6 +5,7 @@
 - 517 of the 1,997 numeric cells in the paper's supplementary workbook (Supplementary Data 2, labelled "Raw data", `41392_2026_2656_MOESM2_ESM.xlsx`) equal the output of NumPy's legacy `RandomState` normal generator. They form 106 blocks of 3–8 adjacent cells (a sham, TAC, knockout or treatment group in one panel) across sheets Figure 1, 2, 4, 5, S1, S3 and S6.
 - Recipe: one stream per seed (29 seeds, e.g. 789, 987, 3333); each block is a consecutive slice of `standard_normal`, standardised and rescaled to the block's mean and SD. 516 cells equal the generated value rounded to the block's precision (6 decimals; 4 in Figure S6); one (Figure 1 `K27`) agrees only at its own 4-decimal precision.
 - The paper presents these cells as per-animal or per-replicate measurements ("Data is normalized to sham-operated control mice (set as 1.0). n = 5 for sham and n = 8 for TAC; data shown is mean ± SD"). It does not say they were simulated or generated.
+- Independent values: 284. Each block's mean and SD were fitted (2 numbers per block), and 35 cells in 7 blocks reuse draws already counted in another panel, so the 517 cells carry 284 values that nothing was fitted to (see the section on the chance of a coincidental match).
 - The mean and SD of each block were fitted to the published cells. In 9 blocks they are round numbers (for example mean 4.923 and SD 0.98 for five values with six decimals), which a measured sample would not give.
 - 1,480 numeric cells, including every cell of Figures 3 and 6, S5 and S8, are not reproduced (see "Not explained").
 
@@ -373,6 +374,21 @@ cover the rest of the reproduction.
   consistent with one run of the generator drawing them in order.
 - **Normal draws** count standard-normal values (NumPy's legacy polar method, generated in pairs).
 <!-- rngdetect-kit:end -->
+
+## Chance of a coincidental match
+
+The screen compared about 1.3 billion published number sequences with 32,038 generator streams. The figures below are the chance that a match this close turns up by coincidence somewhere in that whole screen, after charging for the search over streams, stream positions and places in the workbook.
+
+- **Counting.** 517 cells in 106 blocks are reproduced. 7 blocks (35 cells; seeds 42, 123, 3333 and 5555) use draws that another panel already uses and are not counted again. Each of the other 99 blocks (482 cells) has a fitted mean and SD, which leaves 482 − 2 × 99 = **284 independent values**. A block of three cells contributes one.
+- **The paper as a whole.** The two seeds the screen itself found, 789 and 987 (39 cells and 27 independent values each), each give a chance of about 1 in 10^76.
+- **Seeds that would pass alone (18).** Treated as a fresh hit that pays the whole search again, 18 seeds each stay below 1 in 10,000: 42, 123, 333, 789, 909, 987, 1212, 1717, 2025, 2026, 3333, 4444, 5555, 6666, 7777, 8888, 9999 and 10101.
+- **Seeds that rely on the rest (11; 93 cells).** These would not pass alone and count only because the paper's use of seeded draws is already established:
+  - 505 and 606: one block of five each, at draws 5–9, the slot that seeds 333 and 2025 leave unused in the same panels. With the position given, about 1 in 10^12 each.
+  - 1, 2, 3 and 4: one block of five each at 4 decimals, in four adjacent groups of Figure S6B, all starting at draw 0. One block alone is weak (about 1 in 200 that some seed fits some block of the workbook); the four together are about 1 in 10^23.
+  - 111, 4242, 9090, 9213 and 12345: four or five consecutive blocks of three cells each; about 1 in 10^15 or less per seed.
+- **Decoy test.** Every seed's blocks were refitted with 200,000 other seeds (0 to 199,999) at the same stream positions. No other seed came within a factor of 10 of the listed seed's fit; the closest case (seed 2) was 70 times worse.
+
+Method: a value counts as matched within 1.5 × half a unit of the last stored decimal (6 decimals; 4 in Figure S6); the chance of one independent value matching is 2 × tolerance / (block SD × √(2π)). These are estimates, approximate for blocks of five or fewer cells. They say how unlikely a coincidence is, not how or why the values entered the workbook.
 
 ## Files
 
